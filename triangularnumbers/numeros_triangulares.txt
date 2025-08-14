@@ -1,0 +1,42 @@
+[Quadro 1: Alice e Bob estão sentados em uma mesa com livros didáticos abertos, parecendo empolgados enquanto leem sobre números triangulares.]
+
+Alice: "Você sabia que Gauss, quando era apenas uma criança, descobriu uma maneira simples de calcular números triangulares?"
+
+Bob: "Sério? Isso é incrível. Vamos ver o que nosso professor nos pediu para fazer com eles."
+
+[Quadro 2: Alice e Bob leem a tarefa do professor, que escreveu no quadro-negro: "Calcule o número de toras que empilharíamos se começarmos com 10, 20 ou 40 na primeira camada."]
+
+Alice: "Então, precisamos usar números triangulares para resolver este problema. A fórmula é T_n = n(n + 1) / 2, certo?"
+
+Bob: "Exatamente. Vamos começar com 10 toras na primeira camada."
+
+[Quadro 3: Alice e Bob estão calculando os números triangulares para 10, 20 e 40 toras.]
+
+Alice: "Para 10 toras, T_10 = 10(10 + 1) / 2 = 55 toras."
+
+Bob: "Para 20 toras, T_20 = 20(20 + 1) / 2 = 210 toras."
+
+Alice: "E para 40 toras, T_40 = 40(40 + 1) / 2 = 820 toras."
+
+[Quadro 4: Alice e Bob estão discutindo outro exemplo mencionado pelo professor, envolvendo apertos de mão em uma festa.]
+
+Alice: "O professor também disse que poderíamos usar números triangulares para descobrir o número de apertos de mão em uma festa."
+
+Bob: "Ah, sim! Se houver n participantes, o número de apertos de mão é T_(n-1) porque cada pessoa aperta a mão com n-1 outras."
+
+Alice: "Então, se houver 10 pessoas na festa, o número de apertos de mão é T_9 = 9(9 + 1) / 2 = 45."
+
+Bob: "Para 20 pessoas, é T_19 = 19(19 + 1) / 2 = 190."
+
+Alice: "E para 40 pessoas, é T_39 = 39(39 + 1) / 2 = 780."
+
+[Quadro 5: Alice e Bob estão parecendo surpresos enquanto pensam em outra aplicação dos números triangulares.]
+
+Alice: "Sabe, outra aplicação interessante é descobrir o número de objetos necessários para formar um arranjo triangular. Como arrumar pinos de boliche ou empilhar balas de canhão em forma de pirâmide."
+
+Bob: "Isso é incrível! Os números triangulares são tão úteis de tantas maneiras."
+
+[Quadro 6: A cena se afasta, mostrando Alice e Bob envolvidos em seus estudos, com anotações e livros espalhados ao redor.]
+
+Narrador: "Enquanto Alice e Bob exploram o fascinante mundo dos números triangulares, eles descobrem suas aplicações práticas em problemas do dia a dia, desde empilhar toras até contar apertos de mão e muito mais."
+

@@ -1,0 +1,115 @@
+\epigraph{``Two may keep counsel, putting one away.''}{William Shakespeare, \textit{Romeo and Juliet}}
+
+
+Have you ever drawn a straight line between two points? What about a curve that smoothly passes through three or more points? Believe it or not, you were already using the basic idea behind \emph{polynomials}!
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.6\textwidth]{images/cpoly.jpg}
+  \caption{Stunning visualizations of the roots of complex polynomials created by Simone Conradi.}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{polynomials/polynomials.en.pdf}
+
+
+\section*{Polynomials}
+
+Think of a polynomial as a mathematical expression made up of variables and coefficients, combined using only addition, subtraction, multiplication, and non-negative integer exponents. The equation $x+1$ or $x^2 +2x +1$ are two examples of simple polynomials, a straight line and a parabola, respectively. The \emph{degree} of a polynomial is the highest power of the variable in the expression. The degrees for the previous examples are 1 and 2, respectively.
+
+\begin{itemize}
+\item Two points uniquely define a straight line, which is a first-degree polynomial (like $y = mx + b$).
+\item Three points uniquely define a parabola, which is a second-degree polynomial (like $y = ax^2 + bx + c$).
+\item In general, $n+1$ points uniquely define a polynomial of degree $n$.
+\end{itemize}
+
+This idea of finding a polynomial that passes through a given set of points is called \emph{polynomial interpolation}. It's like finding the perfect curve that connects all the dots you've laid out. But why is this "dot-connecting" so important? Because it's the secret sauce behind some incredibly cool applications, from hiding sensitive information to fixing errors in digital streaming!
+
+
+
+\section*{What is Polynomial Interpolation?}
+
+At its heart, \emph{polynomial interpolation} is the process of constructing a polynomial that goes through a specific set of data points. Imagine you have a few scattered points on a graph, and you want to find a single, smooth curve that touches every single one of them. That's exactly what polynomial interpolation does!
+
+For example, if you have two points $(x_1, y_1)$ and $(x_2, y_2)$, you can always find a unique straight line (a first-degree polynomial) that connects them. If you add a third point $(x_3, y_3)$ (and it's not on the same line as the first two), you can find a unique parabola (a second-degree polynomial) that passes through all three. The more points you have, the higher the degree of the polynomial you'll need to perfectly connect them all.
+
+Let's illustrate this with the points $(-2, -1)$, $(0, -1)$, and $(1, 2)$. 
+If you have two points $(-2, -1)$ and $(1, 2)$, you can always find a unique straight line (a first-degree polynomial) that connects them.
+The unique straight line passing through these two points is $y = x + 1$.
+If you add a third point $(0, -1)$ (and it's not on the same line as the first two), you can find a unique parabola (a second-degree polynomial) that passes through all three.
+The unique parabola passing through these three points is $y = x^2 + 2x - 1$.
+The more points you have, the higher the degree of the polynomial you'll need to perfectly connect them all. 
+
+\begin{figure}[h!]
+    \centering
+    \input{polynomials/polyinterpfig.tex}
+    \caption{A straight line (1st degree) defined by two points, and a parabola (2nd degree) defined by three non-collinear points.}
+    \label{fig:interpolation_examples}
+\end{figure}
+
+
+The magic of this is that once you have the polynomial, you can use it to estimate values between your known points (interpolation) or even outside your known points (extrapolation, though that can be less reliable). But more importantly for our applications, if you have enough points, you can fully reconstruct the unique polynomial that generated them.
+
+
+
+
+
+\section*{Shamir's Secret Split: Polynomial Magic for Hiding Secrets}
+
+Ever wanted to hide a secret so well that no single person could betray you, but a small group could reveal it together? That's exactly what \emph{Shamir's Secret Sharing Scheme} (invented by Adi Shamir in 1979) achieves, using the power of polynomial interpolation!
+
+Here's how it works:
+\begin{enumerate}
+
+\item The Secret is a Polynomial: Imagine you have a secret, let's call it $S$. To hide it, you choose a degree $t-1$ polynomial. For instance, if you want any 3 people out of a group to be able to reconstruct the secret (meaning $t=3$), you'd use a second-degree polynomial ($t-1 = 2$), something like $f(x) = S + a_1 x + a_2 x^2$. The crucial part is that the secret $S$ is the constant term of this polynomial ($f(0) = S$). The other coefficients ($a_1, a_2$, etc.) are chosen randomly.
+
+\item Creating Shares (Points): Now, you generate several points on this polynomial. You pick different $x$ values (e.g., $x=1, x=2, x=3, \dots$) and calculate the corresponding $y$ values using your polynomial $f(x)$. Each pair $(x_i, y_i)$ is a "share" of the secret.
+
+\item Distributing Shares: You give each share $(x_i, y_i)$ to a different person.
+
+\item Reconstructing the Secret: The amazing part is that if any $t$ people come together with their shares, they effectively have $t$ points. Since $t$ points uniquely define a polynomial of degree $t-1$ (the same degree as your secret polynomial), they can use polynomial interpolation to reconstruct the entire polynomial. Once they have the polynomial, they just need to calculate $f(0)$, and \textit{voilà}, they've got the secret $S$! If fewer than $t$ people try to pool their shares, they won't have enough information to uniquely determine the polynomial, and thus the secret remains safe.
+
+\end{enumerate}
+
+This scheme is incredibly robust and is used in various security applications, such as securing cryptographic keys, managing access to sensitive systems, and even in some cryptocurrency wallets.
+
+
+\section*{Reed-Solomon Rescue: Error Correction for Flawless Data}
+
+Have you ever wondered how a scratched CD can still play music, or how a QR code with a smudge can still be scanned? The answer often lies in \emph{Reed-Solomon codes}, a brilliant application of polynomial interpolation for error correction! Developed in 1960 by Irving S. Reed and Gustave Solomon, these codes are vital for reliable data storage and transmission.
+
+Here's the basic idea:
+\begin{enumerate}
+\item Data as Polynomial Coefficients: Instead of thinking of data as just a string of bits, Reed-Solomon codes treat your data as the coefficients of a polynomial. For example, if your data is a sequence of numbers like $(d_0, d_1, d_2)$, you could form a polynomial $P(x) = d_0 + d_1 x + d_2 x^2$.
+
+\item Adding Redundancy (More Points): To make the data resilient to errors, the system doesn't just send the coefficients. It calculates additional points on this polynomial. These extra points are called parity symbols or redundancy. If you have $k$ data symbols, you'll choose to send $n$ total symbols, where $n > k$. The difference $n-k$ determines how many errors the code can fix.
+
+\item Transmission/Storage: The $n$ points (data points and parity points) are then transmitted or stored.
+
+\item Detecting and Correcting Errors (Interpolation to the Rescue!): When the data is received or read, some of the points might be corrupted due to noise, scratches, or other interference. The brilliant part is that as long as the number of corrupted points is below a certain threshold (which depends on the amount of redundancy added), the original polynomial can still be reconstructed!
+
+\end{enumerate}
+
+How? Remember that $k$ points define a polynomial of degree $k-1$. Even if some points are wrong, there are sophisticated algorithms that use polynomial interpolation principles to find the most likely polynomial that passes through the majority of the received points, effectively ignoring the erroneous ones. Once the correct polynomial is identified, the original data coefficients can be extracted, and \textit{presto}, your data is restored, error-free!
+
+Reed-Solomon codes are everywhere:
+\begin{itemize}
+\item CDs and DVDs: They're crucial for recovering music and video data from discs with scratches.
+\item QR Codes: They ensure that these codes can still be scanned even if they're partially damaged.
+\item Digital Communication: Used in spacecraft communication, DSL, and satellite TV to mitigate signal interference.
+\item Data Storage: Employed in hard drives and solid-state drives (SSDs) to maintain data integrity.
+\end{itemize}
+
+
+
+\section*{Why This Matters}
+
+Polynomials might seem like abstract math concepts, but as you've seen, \emph{polynomial interpolation} is a fundamental tool that powers incredible real-world applications. From safeguarding top-secret information and ensuring financial security with Shamir's Secret Sharing to making our digital world reliable and robust through Reed-Solomon error correction, these mathematical ideas are constantly at work behind the scenes.
+
+Learning about these applications not only shows you the practical power of mathematics but also opens your eyes to how clever algorithms can solve complex problems. So, the next time you stream a video without glitches or scan a slightly crumpled QR code, remember the humble polynomial – it's more of a superhero than you might think!
+

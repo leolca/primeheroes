@@ -1,0 +1,69 @@
+Números Primos
+==============
+
+---
+
+[Quadro 1: Alice e Bob estão sentados em uma mesa bagunçada, cercados por livros e papéis de matemática. Alice, uma garota de olhos brilhantes com óculos, segura um livro intitulado "Os Átomos da Aritmética" com um sorriso no rosto.]
+
+Alice: "Ei Bob, você sabia que os números primos são como os super-heróis da matemática?"
+
+[Quadro 1: Bob, um menino curioso com uma expressão cética, levanta uma sobrancelha diante da afirmação de Alice.]
+
+Bob: "Super-heróis? Como assim?"
+
+---
+
+[Quadro 2: Alice se inclina, os olhos brilhando de excitação, apontando para uma lista de números primos em uma folha de papel.]
+
+Alice: "Pense nisso! Eles são como os rebeldes da matemática - únicos, destacando-se em meio a um mar de números, e se recusam a ser divididos por qualquer um além de si mesmos e do 1! Eles são os garotos descolados que não precisam da ajuda de ninguém!"
+
+---
+
+[Quadro 3: Bob coça a cabeça, tentando entender o conceito, enquanto Alice segura uma capa de papel adornada com o número 2.]
+
+Bob: "Hmm, nunca pensei assim. Então, qual número primo você seria, Alice?"
+
+[Quadro 3: Alice se levanta orgulhosamente, colocando a capa de papel sobre os ombros, fazendo uma pose heroica.]
+
+Alice: "Eu seria o destemido 2! É um primo tão ímpar que não há outro igual."
+
+--- 
+
+[Quadro 4: Bob sorri travesso, levantando-se e levantando a mão até o nível do ombro, dedos abertos em um gesto telepático.]
+
+Bob: "Então eu serei Onze, como a personagem Eleven de Stranger Things! Ela tem um verdadeiro poder primo."
+
+---
+
+[Quadro 5: Os dois amigos trocam um toque de mão animado (high five), evidenciando seu entusiasmo enquanto embarcam em sua aventura matemática imaginária.]
+
+Alice e Bob juntos: "Ao infinito e além!"
+
+---
+
+Nota: O teorema de Euclides afirma que a sequência de números primos nunca termina.
+
+Utilizando um método conhecido como prova por contradição, Euclides demonstrou que a sequência dos números primos é infinita. Veja como funciona: Imagine que temos um conjunto finito de primos, denotados como \( p_1, p_2, \ldots, p_n \). Agora, vamos construir um novo número, \( d \), que é igual ao produto de todos esses primos, mais um. Este \( d \) será nosso candidato a um novo número primo.
+
+A essência da contradição reside no fato de que \( d \) não é divisível por nenhum dos primos em nosso conjunto finito, já que deixa um resto de 1 quando dividido por qualquer um deles. Isso tornaria \( d \) ou um primo em si mesmo ou divisível por um primo que não está em nosso conjunto original. Em ambos os casos, isso contradiz nossa suposição inicial de que nosso conjunto de primos era finito.
+
+Em termos mais simples, o truque inteligente de Euclides nos mostra que, não importa quantos primos pensamos ter encontrado, sempre haverá mais esperando para serem descobertos, provando assim a infinitude da sequência de primos.
+
+
+
+
+
+https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/c95a8f3337131b100debe6d7a2c04b6e_MIT18_783S21_notes11.pdf
+
+Como verificar se um número N é primo?
+- abordagem simples: fatorar N, se seus fatores forem 1 e N, então N é primo
+- abordagem mais elaborada: tentar dividir N por todo inteiro p ≤ √N, já que um fator de N não seria maior que √N
+- essas abordagens são computacionalmente custosas para números grandes, na prática
+- se uma boa estimativa no teste de primos de N for aceitável: o método de Miller-Rabin, que é um algoritmo de Monte Carlo, pode ser usado.
+- Se N for primo, o algoritmo sempre retornará corretamente verdadeiro, e se N for composto, o algoritmo retornará corretamente falso com probabilidade de pelo menos 3/4.
+- se precisarmos ter certeza de que N é primo, por exemplo, em aplicações criptográficas, então usamos a Prova de Primalidade de Curva Elíptica
+
+polinômios irredutíveis 
+criptografia
+
+

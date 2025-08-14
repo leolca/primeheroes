@@ -1,0 +1,170 @@
+\epigraph{``It was a town of red brick, or of brick that would have been red if the smoke and ashes had allowed
+it; but as matters stood, it was a town of unnatural red and black like the painted face of a savage. It
+was a town of machinery and tall chimneys, out of which interminable serpents of smoke trailed
+themselves for ever and ever, and never got uncoiled.''}{Charles Dickens, \textit{Hard Times}}
+
+Ever arranged your game tokens in a neat triangle? Or maybe stacked logs for campfire, where each layer has one less log than the last? 
+The number of items in these triangular arrangements often turns out to be a \emph{triangular number}!
+Those are numbers like 1, 3, 6, 10 that come from adding up consecutive integers. 
+\begin{itemize}
+    \item The first triangular number, $T_1$, is just $1$.
+    \item The second, $T_2$, is $1 + 2 = 3$.
+    \item The third, $T_3$, is $1 + 2 + 3 = 6$.
+    \item The fourth, $T_4$, is $1 + 2 + 3 + 4 = 10$.
+\end{itemize}
+You can visualize $T_4 = 10$ as a stack of logs, where each layer has one less log than the one below it, forming a perfect triangle, as seen in Figure \ref{fig-triangular-logs}.
+
+These fascinating numbers pop up in all sorts of unexpected places -- from how we connect with each other online to patterns in art and even in complex computer science problems!
+
+
+%\begin{wrapfigure}{l}{0.5\textwidth}
+\begin{figure}[htbp]
+\begin{center}
+\begin{tikzpicture}
+  % Triangular stack of logs (4 layers: 1, 2, 3, 4 circles)
+  % Layer 1: 1 circle
+  \node[circle, draw, minimum size=6pt] at (0,0) {};
+  % Layer 2: 2 circles
+  \node[circle, draw, minimum size=6pt] at (-0.2,-0.3) {};
+  \node[circle, draw, minimum size=6pt] at (0.2,-0.3) {};
+  % Layer 3: 3 circles
+  \node[circle, draw, minimum size=6pt] at (-0.4,-0.6) {};
+  \node[circle, draw, minimum size=6pt] at (0,-0.6) {};
+  \node[circle, draw, minimum size=6pt] at (0.4,-0.6) {};
+  % Layer 4: 4 circles
+  \node[circle, draw, minimum size=6pt] at (-0.6,-0.9) {};
+  \node[circle, draw, minimum size=6pt] at (-0.2,-0.9) {};
+  \node[circle, draw, minimum size=6pt] at (0.2,-0.9) {};
+  \node[circle, draw, minimum size=6pt] at (0.6,-0.9) {};
+\end{tikzpicture}
+\end{center}
+\caption{Triangular number $T_4 = 10$ as a stack of 4 layers of logs (1, 2, 3, 4).}
+\label{fig-triangular-logs}
+\end{figure}
+%\end{wrapfigure}
+
+
+
+\clearpage
+\newpage
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{triangularnumbers/triangularnumbers.en.pdf}
+
+
+\newpage
+\section*{Networking}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{images/triangularnumbers.png}
+  \caption{Connections in a network with 1 up to 8 nodes.}
+\end{figure}
+
+Imagine you and your friends decide to create a new social media app where everyone wants to be mutually connected with everyone else. If you have 5 friends (let's call them A, B, C, D, E), how many unique connections are needed so that everyone is linked to everyone else? This is a perfect problem for triangular numbers!
+
+Let's break it down:
+\begin{itemize}
+    \item Friend A needs to connect with B, C, D, E (4 connections).
+    \item Friend B has already connected with A, so they only need to connect with C, D, E (3 new connections).
+    \item Friend C has connected with A and B, so they need to connect with D, E (2 new connections).
+    \item Friend D has connected with A, B, C, so they only need to connect with E (1 new connection).
+    \item Friend E has already connected with everyone! (0 new connections).
+\end{itemize}
+Adding these up: $4 + 3 + 2 + 1 = 10$. This is exactly $T_4 = 10$. See the representation of the points and connections in Figure \ref{fig-triangular}.
+
+Another way to think about it is this: If you have $n$ friends, each friend
+needs to connect with $n-1$ other friends. So, initially, you might think it's
+$n \times (n-1)$ connections. However, since the connection between Friend A
+and Friend B is the same as the connection between Friend B and Friend A, we've
+counted each connection twice. So, we divide by 2:
+
+$$ \text{Total connections} = \frac{n \times (n-1)}{2} $$
+
+This formula is precisely the general formula for the $(n-1)^{th}$ triangular
+number, $T_{n-1}$. For 5 friends, we're looking at the number of connections
+between them, which corresponds to $T_{5-1} = T_4 = \frac{5 \times (5-1)}{2} =
+\frac{5 \times 4}{2} = 10$.
+
+You can visualize these connections as points (friends) and lines (connections)
+forming a complete graph, like in Figure \ref{fig-triangular}. This
+principle applies to all sorts of networks, from computer networks to
+communication systems.
+
+
+
+
+%\begin{wrapfigure}{r}{0.4\textwidth}
+\begin{figure}[htbp]
+\begin{center}
+\begin{tikzpicture}
+  % Vertices (5 friends)
+  \node[circle, draw, minimum size=6pt, inner sep=0pt, label=90:A] (A) at (0,2) {};
+  \node[circle, draw, minimum size=6pt, inner sep=0pt, label=90:B] (B) at (1.9,0.62) {};
+  \node[circle, draw, minimum size=6pt, inner sep=0pt, label=0:C] (C) at (1.18,-1.62) {};
+  \node[circle, draw, minimum size=6pt, inner sep=0pt, label=180:D] (D) at (-1.18,-1.62) {};
+  \node[circle, draw, minimum size=6pt, inner sep=0pt, label=90:E] (E) at (-1.9,0.62) {};
+  % Edges (connections)
+  \draw (A) -- (B); \draw (A) -- (C); \draw (A) -- (D); \draw (A) -- (E);
+  \draw (B) -- (C); \draw (B) -- (D); \draw (B) -- (E);
+  \draw (C) -- (D); \draw (C) -- (E);
+  \draw (D) -- (E);
+\end{tikzpicture}
+\end{center}
+\caption{Triangular number $T_4 = 10$ as connections among 5 friends (A, B, C, D, E).}
+\label{fig-triangular}
+\end{figure}
+%\end{wrapfigure}
+
+
+
+
+
+\newpage
+\section*{Sums of Triangular Numbers: Making Squares}
+
+
+Here's a cool fact: if you add two consecutive triangular numbers, you get a perfect square! 
+That means $T_{n-1} + T_{n}$ is always a square number. 
+%You can even see this by arranging the two triangles in opposite directions to form a square.
+
+
+Take two consecutive triangular numbers:
+\begin{itemize}
+  \item $T_1 = \frac{1 \times 2}{2} = 1$, $T_2 = \frac{2 \times 3}{2} = 3$. Sum: $1 + 3 = 4 = 2^2$.
+  \item $T_2 = 3$, $T_3 = \frac{3 \times 4}{2} = 6$. Sum: $3 + 6 = 9 = 3^2$.
+  \item $T_3 = 6$, $T_4 = \frac{4 \times 5}{2} = 10$. Sum: $6 + 10 = 16 = 4^2$.
+\end{itemize}
+
+Mathematically:
+\[
+T_{n-1} + T_{n} = \frac{n(n-1)}{2} + \frac{(n+1)n}{2} = \frac{1}{2} n((n-1)+(n+1)) = n^2
+\]
+
+You can even visualize this by taking two triangular arrangements and fitting them together to form a square. 
+Imagine $T_3$ (6 dots) and $T_4$ (10 dots). If you arrange them cleverly, you can form a perfect $4 \times 4$ square! Check out Figure \ref{fig-triangular-sum1} to see how these triangles beautifully combine to form a square. In Figure \ref{fig-triangular-sum2} see how $T_4$ and $T_5$ combine, and in Figure \ref{fig-triangular-sum3} see how $T_5$ and $T_6$ combine.
+
+
+\input{triangularnumbers/squarednumbers.tex}
+
+
+
+
+
+
+\section*{Why This Matters?}
+
+
+Triangular numbers are fascinating, with applications that go well beyond
+stacking objects or counting handshakes! In fact, whenever we calculate the
+number of ways to choose 2 elements from $n$, represented by the binomial
+coefficient $\binom{n}{2}$, it corresponds exactly to the $(n-1)$-th triangular
+number, $T(n-1)$. This connection reveals their presence in numerous fields,
+including Combinatorial Problems, Graph Theory, Algorithm Analysis, Coding
+Theory, and beyond.
+
+

@@ -1,0 +1,56 @@
+Afinação Pitagórica
+===================
+
+[Quadro 1: Alice e Bob estão sentados em frente a um piano de cauda, cada um com as mãos nas teclas, explorando diferentes combinações de notas.]
+
+Alice: "Então, nós devemos observar quais pares de notas soam agradáveis e quais soam tensas?"
+
+Bob: "Sim, é a tarefa. Vamos experimentar diferentes combinações e ver o que descobrimos."
+
+---
+
+[Quadro 2: Alice e Bob estão discutindo suas descobertas, experimentando várias intervalos e ouvindo atentamente os sons.]
+
+Alice: "Parece que quando tocamos notas uma oitava acima, ou uma quinta, ou uma terça, elas se misturam muito bem."
+
+Bob: "Com certeza. Mas quando tentamos outros intervalos, como segundas ou sétimas, eles criam mais tensão."
+
+---
+
+[Quadro 3: Alice e Bob estão agora lendo sobre o sistema de afinação pitagórica em um livro aberto sobre o piano.]
+
+Alice: "De acordo com isso, Pitágoras acreditava que a beleza do universo poderia ser explicada através da geometria e da matemática."
+
+Bob: "Certo. Ele pensava que a harmonia na música era um reflexo da ordem matemática do cosmos."
+
+[Quadro 3: Alice e Bob estão discutindo o conceito de razões simples e sua relação com intervalos consonantes agradáveis, ainda sentados ao piano.]
+
+Alice: "Diz aqui que os intervalos consonantes agradáveis são alcançados por razões simples, como 2:1 para a oitava, 3:2 para a quinta e 5:4 para a terça maior."
+
+Bob: "Isso faz sentido. Então, o sistema de afinação pitagórica é baseado nessas razões entre as frequências das notas para criar música harmoniosa. Mas há um problema..."
+
+---
+
+[Quadro 4: Alice e Bob continuam sua discussão, consultando o livro para mais informações.]
+
+Alice: "Exatamente. Este livro menciona que o tratado musical de Simon Stevin, intitulado 'Vande spiegeling der Singconst', escrito por volta de 1600, foi uma das primeiras obras europeias a definir o temperamento igual com precisão matemática, introduzindo a razão 2^(1/12) para semitons e passos cromáticos."
+
+Bob: "Ah, entendi. Isso estabeleceu as bases para o entendimento e implementação do temperamento igual na música ocidental."
+
+--- 
+
+[Quadro 5: Alice e Bob continuam sua discussão, refletindo sobre a importância desses desenvolvimentos.]
+
+Alice: "Exatamente. Então, embora Johann Sebastian Bach tenha contribuído significativamente para a popularização do temperamento igual com obras como 'O Cravo Bem Temperado', o conceito já estava estabelecido antes de seu tempo, graças ao trabalho pioneiro de Simon Stevin e outros."
+
+Bob: "Fascinante como a teoria musical e a prática evoluíram ao longo do tempo para superar desafios e aprimorar a beleza da música."
+
+[Quadro 5: A cena desvanece, deixando Alice e Bob imersos em pensamentos enquanto ponderam a rica história e evolução dos sistemas de afinação musical.]
+
+Narrador: "À medida que Alice e Bob exploram as complexidades da afinação musical, eles ganham uma nova apreciação pela engenhosidade dos músicos ao longo da história, que continuaram a buscar o pleno potencial da harmonia na música."
+
+
+Nota:
+O "Cravo bem temperado" é uma coleção de dois conjuntos de prelúdios e fugas em todas as tonalidades maiores e menores para teclado solo, composta por Johann Sebastian Bach. Bach compôs essa obra monumental para mostrar a versatilidade e as possibilidades do sistema de afinação temperada, que foi um avanço significativo na afinação musical.
+
+

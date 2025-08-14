@@ -1,0 +1,176 @@
+\epigraph{``Here is my secret. It is very simple. It is only with the heart that one can see rightly; What is essential is invisible to the eye.''}{Antoine de Saint Exupéry, \textit{The Little Prince}}
+
+
+Ready to crack the code of numbers? We're about to explore one of the oldest
+and most powerful tools in mathematics: the \emph{Euclidean Algorithm}. At
+its core, this amazing algorithm helps us find the \emph{greatest common
+divisor (GCD)} of two integers. Think of it like finding the biggest common
+measuring stick for two different lengths. But don't let its ancient origins
+fool you---it has epic applications in our modern world!
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{euclideanalgorithm/euclideanalgorithm.en.pdf}
+
+
+\section*{Ancient Roots: Before Euclid}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/euclid.png}
+\caption{This comic-style adaptation of ``The School of Athens'' captures the essence of Raphael's famous fresco located in the Vatican, which features various classical philosophers and scholars. Among them is a figure widely believed to represent the ancient mathematician Euclid, depicted demonstrating a geometric principle, highlighting the significance of mathematics in the pursuit of knowledge.}
+% https://craftofcoding.wordpress.com/tag/greatest-common-divisor/
+\end{wrapfigure}
+
+The ideas behind the Euclidean Algorithm are incredibly old, stretching back
+long before Euclid himself. Ancient civilizations like the Babylonians
+and the Egyptians developed clever, intuitive methods to find common
+divisors, even if they didn't write them down as formal `algorithms'. Perhaps
+they were also facing practical problems that required finding common measures
+for quantities, and they used this clever method to solve their problems.
+
+Around 300 BCE, comes along Euclid, the legendary Greek mathematician.
+In his monumental work, \textit{Elements} (a foundational text in mathematics
+for over two millennia!), Euclid didn't just use these methods; he
+revolutionized them. He presented the algorithm in a systematic and logical
+way, breaking it down into clear, repeatable steps. Even more importantly,
+Euclid provided a rigorous proof of its correctness. This means he didn't just
+show how it worked, but also why it always works. This groundbreaking approach
+made the concept of the GCD a cornerstone of number theory, laying the
+groundwork for countless mathematical discoveries that followed.
+
+
+
+
+\section*{GCD and Beyond}
+
+The Euclidean Algorithm's primary job is to compute the \emph{greatest common
+divisor (GCD)} of two integers. For example, the GCD of 12 and 18 is 6, because
+6 is the largest number that divides both 12 and 18 evenly. Once you have the
+GCD, finding the \emph{least common multiple (LCM)} is straight forward. The
+LCM is the smallest positive integer that is a multiple of both numbers. For
+instance, the LCM of 12 and 18 is 36. These two concepts are fundamental in
+understanding how numbers relate to each other.
+
+But the algorithm's influence reaches far, far beyond just GCDs and LCMs. It's
+a true mathematical workhorse with diverse and critical applications:
+
+\begin{itemize}
+
+    \item Modular Inverses and RSA Cryptography: The Euclidean Algorithm is
+essential for finding \emph{modular inverses}. These inverses are crucial for
+the \emph{RSA encryption system}, one of the most widely used methods for
+securing online communications. Every time you send a secure message, make an
+online purchase, or log into a website with a password, the Euclidean Algorithm
+is quietly working behind the scenes, ensuring your data remains private and
+protected. 
+
+    \item Solving Linear Diophantine Equations: An equation like $ax + by = c$,
+where you're looking for integer solutions for $x$ and $y$, is called
+\emph{linear Diophantine equations}. They often appear in engineering problems,
+and computer science. The Extended Euclidean Algorithm provides a direct and
+efficient way to find these integer solutions, or to determine if no such
+solutions exist.
+
+    \item Generating Continued Fractions: The Euclidean Algorithm is also
+intimately connected to \emph{continued fractions}, which are expressions
+that represent numbers as a sum of an integer and a fraction, where the
+denominator is also an integer plus a fraction, and so on. These fascinating
+representations have applications in number theory, approximation theory, and
+even the study of chaotic systems.
+
+    \item Rasterization Techniques in Computer Graphics: Rasterization
+techniques in computer graphics refer to the process of converting vector
+graphics (which are defined in terms of geometric shapes) into raster images
+(which are composed of pixels). This is a crucial step in rendering images on
+screens, ensuring that lines and objects appear smooth and accurate. 
+
+\end{itemize}
+
+
+\section*{How It Works}
+
+So, how does this ancient algorithm actually find the GCD? It's surprisingly
+simple and elegant! The core idea is based on a clever property of the greatest
+common divisor. Let's say $d$ is the GCD of two numbers, $a$ and $b$. This
+means:
+
+\begin{itemize}
+    \item $d$ divides $a$ (we write this as $d \mid a$), so $a$ can be written as $a = k \cdot d$ for some integer $k$.
+    \item $d$ divides $b$ (we write this as $d \mid b$), so $b$ can be written as $b = m \cdot d$ for some integer $m$.
+\end{itemize}
+
+Now, consider the difference between $a$ and $b$:
+$$ a - b = (k \cdot d) - (m \cdot d) = (k - m) \cdot d $$
+Since $(k - m)$ is also an integer, this equation clearly shows that $d$ also
+divides $(a-b)$, or $d \mid (a-b)$. This property is key: it tells us that any
+common divisor of $a$ and $b$ is also a common divisor of $b$ and $(a-b)$. (And
+a more detailed proof, which we won't show here to keep things simple, confirms
+that the \emph{greatest} common divisor also remains the same: $\text{GCD}(a,b) = \text{GCD}(b, a-b)$).
+
+Euclid's genius was to realize that repeatedly subtracting (which is what $a-b$
+represents) is the same as repeatedly finding remainders through division. This
+makes the process much faster and more efficient to find that GCD!
+
+Here's the step-by-step process:
+
+\begin{enumerate}
+    \item Start with two positive integers: Let's call them $a$ and $b$, where $a$ is the larger number.
+    \item Divide and find the remainder: Divide $a$ by $b$. You'll get a quotient and a remainder.
+        $a = q \cdot b + r$ (where $q$ is the quotient and $r$ is the remainder)
+    \item Check the remainder:
+    \begin{itemize}
+        \item If the remainder ($r$) is 0, then $b$ (the number you just divided by) is the GCD. You're done!
+        \item If the remainder ($r$) is not 0, then you repeat the process. You replace $a$ with $b$, and $b$ with $r$ (the non-zero remainder).
+    \end{itemize}
+    \item Repeat: Keep repeating steps 2 and 3 until you get a remainder of 0. The last non-zero remainder you had before getting 0 is the GCD.
+\end{enumerate}
+
+Let's see this in action with an example:
+
+\subsubsection*{Example: Finding the GCD of 48 and 18}
+
+\begin{enumerate}
+    \item We start with $a = 48$ and $b = 18$.
+    \item Divide 48 by 18: \\
+        $48 = 2 \cdot 18 + 12$ \\
+        The remainder is 12 (not 0).
+    \item Now, we replace $a$ with $b$ (18) and $b$ with the remainder (12). \\
+        Our new pair is $a = 18$ and $b = 12$.
+    \item Divide 18 by 12: \\
+        $18 = 1 \cdot 12 + 6$ \\
+        The remainder is 6 (not 0).
+    \item Again, replace $a$ with $b$ (12) and $b$ with the remainder (6). \\
+        Our new pair is $a = 12$ and $b = 6$.
+    \item Divide 12 by 6: \\
+        $12 = 2 \cdot 6 + 0$ \\
+        The remainder is 0! We're done.
+\end{enumerate}
+
+Since the last non-zero remainder was 6, the GCD of 48 and 18 is 6.
+
+This process always works because each step reduces the numbers involved while
+preserving their common divisors. Eventually, one number will perfectly divide
+the other, and that divisor will be the greatest common divisor of the original
+pair.
+
+
+
+
+
+
+
+\section*{Why It Matters}
+
+From its ancient origins in measuring fields to securing your online
+information, the Euclidean Algorithm is a testament to the timeless power and
+unexpected reach of mathematics. It shows us that math isn't just about
+numbers; it's about solving real-world problems and creating the world around
+us. 
+
+
+
+

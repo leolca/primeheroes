@@ -1,0 +1,148 @@
+Goldbach Conjecture
+===================
+
+
+[Panel 1: Alice and Bob are sitting at their desks, textbooks open in front of them. They both have a puzzled expression as they read the assignment written on the chalkboard.]
+
+Teacher (off-panel): "Your next assignment is to tackle the Goldbach Conjecture: express even numbers up to 70 as a sum of primes."
+
+[Panel 1: Alice and Bob are scratching their heads, clearly puzzled by the task.]
+
+Alice: "Goldbach Conjecture? What's that?"
+
+Bob: "I'm not sure, but it sounds important. Let's look it up."
+
+---
+
+[Panel 2: Alice and Bob are on their laptops, searching for information about the Goldbach Conjecture.]
+
+Alice: "Ah, here it is. The Goldbach Conjecture is a statement proposed by Christian Goldbach in 1742."
+
+Bob: "It states that every even number greater than 2 can be expressed as the sum of two prime numbers."
+
+[Panel 2: Alice and Bob look at each other, impressed by the concept.]
+
+Alice: "That's fascinating! But wait, if it's a conjecture, does that mean it's proven?"
+
+Bob: "Not exactly. A conjecture is a proposition that is believed to be true based on evidence or intuition, but it has not been formally proven."
+
+[Panel 2: Alice and Bob are now discussing the implications of the conjecture.]
+
+Alice: "So, even though we've found examples where it works, there's no guarantee it holds true for every even number?"
+
+Bob: "Exactly. Mathematicians have tested it extensively and found it to be true for many cases, but until someone proves it for every even number, it remains a conjecture."
+
+---
+
+[Panel 3: Alice and Bob share a determined look, ready to take on the challenge of the Goldbach Conjecture.]
+
+Alice: "Well, let's get started. We might not prove the conjecture ourselves, but we can certainly explore its validity for these numbers."
+
+Bob: "Agreed. Let's see what we can discover!"
+
+[Panel 3: The scene zooms out, showing Alice and Bob diving into their assignment with enthusiasm.]
+
+Narrator: "Armed with curiosity and determination, Alice and Bob set out to explore the mysteries of the Goldbach Conjecture, eager to uncover its secrets."
+
+[Panel 3: Alice and Bob are now seen writing on a paper sheet, jotting down their findings.]
+
+Alice: "Let's start with the smaller even numbers and see if we can find prime pairs that sum up to them."
+
+---
+
+Bob: "Good idea. Here's what we have so far..."
+
+[Panel 4: The paper sheet is shown, with their calculations written down.]
+
+4 = 2 + 2
+6 = 3 + 3
+8 = 3 + 5
+10 = 5 + 5 or 5 + 7
+12 = 5 + 7
+14 = 7 + 7 or 3 + 11
+
+---
+
+[Panel 5: Alice and Bob exchange looks of realization.]
+
+Alice: "Look, Bob! For some even numbers, there's more than one solution!"
+
+Bob: "That's fascinating! It seems like the Goldbach Conjecture is even more complex than we thought."
+
+[Panel 5: Alice and Bob continue to work on their assignment, excited by their discovery.]
+
+Narrator: "As they delve deeper into the Goldbach Conjecture, Alice and Bob are amazed by the complexity and beauty of mathematical patterns, propelling them further into their exploration."
+
+
+
+
+
+
+
+
+
+Sketch: "Adding Primes?"
+
+[Panel 1: Alice and Bob are in the school library, surrounded by math books. Alice is writing on a whiteboard.]
+
+Alice:
+So… every number is either a prime or a product of primes. That’s pretty cool!
+
+Bob:
+Yeah! Like prime numbers are the “atoms” of math.
+
+Alice:
+But now I’m wondering… if every number can be multiplied from primes — can every number also be added from them?
+
+[Panel 2: Alice writes a few examples on the board:
+2 = 2
+3 = ?
+4 = 2 + 2
+5 = 2 + 3
+6 = 3 + 3
+7 = 2 + 5
+8 = 3 + 5]
+
+Alice:
+Hmm… besides 2, all primes are odd. And odd + odd = even. So… two primes always sum to an even number.
+
+Bob:
+Which means… we can’t write odd numbers as the sum of two primes!
+
+[Panel 3: Bob is staring at the board, deep in thought. Alice circles some even numbers.]
+
+Bob:
+But maybe — just maybe — every even number is a sum of two primes?
+
+Alice:
+That’s exactly what Goldbach's Conjecture says!
+
+Bob:
+Wait, that’s a real thing?
+
+[Panel 4: The teacher walks by and joins in the discussion.]
+
+Teacher:
+Yes, Goldbach proposed it in 1742. It’s still unproven for all even numbers, though it's been checked for very, very large ones.
+
+Bob:
+So no one has found a counterexample?
+
+Teacher:
+Not so far. It’s one of those simple ideas that turns out to be incredibly deep.
+
+[Panel 5: Alice and Bob are now eagerly writing even numbers and trying to split them into primes.]
+
+Alice:
+4 = 2 + 2
+6 = 3 + 3
+8 = 3 + 5
+10 = 5 + 5 or 3 + 7
+12 = 5 + 7
+14 = 7 + 7 or 3 + 11...
+
+Bob:
+Look — some even numbers have more than one way!
+
+Alice:
+Let’s keep going! Who knows — maybe we’ll find the missing proof!

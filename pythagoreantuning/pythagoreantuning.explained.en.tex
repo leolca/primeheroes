@@ -1,0 +1,161 @@
+\epigraph{``There is geometry in the humming of the strings, there is music in the spacing of the spheres.''}{Pythagoras}
+
+Music and mathematics have been intertwined for centuries, and one of the
+earliest and most fascinating examples is \emph{Pythagorean tuning}. This
+system for adjusting musical notes reveals a deep connection between simple
+numerical ratios and the harmonious sounds we perceive. Tuning is all about
+adjusting notes to make tunes vibe together, like setting the pitch of a guitar
+or piano. For the ancient Greek mathematician and philosopher Pythagoras, the
+universe's inherent beauty was found in geometry and numbers, and he saw music
+as a direct reflection of this cosmic harmony.
+
+\vfill 
+\begin{figure}[htbp] 
+  \centering 
+  \includegraphics[width=0.5\textwidth]{images/cosmic-harmony.png} 
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{pythagoreantuning/pythagoreantuning.en.pdf}
+
+
+\section*{Pythagoras' Vision}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/pitagoras.png}
+\end{wrapfigure}
+
+Pythagoras and his followers believed that the order and beauty of the cosmos
+were intrinsically linked to geometry and mathematics. They observed that
+pleasant musical intervals could be described by simple whole-number ratios of
+string lengths (and thus, frequencies). Here are some simple ratios:
+
+\begin{itemize}
+
+    \item Octave (2:1): When you double a note's frequency, you get an octave.
+For example, if a string vibrates at 440 Hz (A4), doubling its frequency to 880
+Hz gives you the A5, one octave higher. This 2:1 ratio is the most fundamental
+interval in music.
+\end{itemize}
+
+\begin{itemize}
+    \item Perfect Fifth (3:2): This interval is incredibly stable and
+consonant. If a note has a frequency of 440 Hz (A4), a perfect fifth above it would
+have a frequency of $440 \text{ Hz} \times (3/2) = 660 \text{ Hz}$ (E5).
+
+    \item Perfect Fourth (4:3): The inverse of a perfect fifth, a
+perfect fourth also creates a very harmonious sound. If a note is 440 Hz (A4),
+a perfect fourth above it would be $440 \text{ Hz} \times (4/3) \approx 586.67
+\text{ Hz}$ (D5).
+
+    \item Major Third (5:4): While not purely Pythagorean, this ratio became
+significant later on. A major third above 440 Hz would be $440 \text{ Hz}
+\times (5/4) = 550 \text{ Hz}$ (C\#5).
+
+\end{itemize}
+
+These simple ratios demonstrate how the Pythagoreans used basic arithmetic to
+define musical relationships, reflecting their belief that numerical order was
+the foundation of the universe.
+
+
+\section*{Building the Scale}
+
+The Pythagoreans constructed their musical scales primarily by stacking
+\emph{perfect fifths} (the 3:2 ratio). They would start from a base note and
+generate other notes by repeatedly multiplying its frequency by $3/2$.
+
+Let's illustrate this with an example. If we start with a note C:
+
+\begin{itemize}
+    \item C to G is a perfect fifth: $C \times (3/2)$
+    \item G to D is a perfect fifth: $D = G \times (3/2) = C \times (3/2) \times (3/2) = C \times (3/2)^2$
+    \item D to A is a perfect fifth: $A = D \times (3/2) = C \times (3/2)^3$
+\end{itemize}
+
+This process continues for twelve steps, aiming to eventually land on a note
+that is seven octaves above the starting note. In other words, if you go up
+twelve perfect fifths, you would theoretically arrive at the same note class
+(e.g., C again) but seven octaves higher.
+
+Mathematically, raising a frequency by a perfect fifth twelve times means
+multiplying the original frequency by $(3/2)^{12}$.
+$$ \left(\frac{3}{2}\right)^{12} = \frac{3^{12}}{2^{12}} = \frac{531441}{4096} \approx 129.746 $$
+On the other hand, going up seven octaves means multiplying the original frequency by $2^7$.
+$$ 2^7 = 128 $$
+Notice the problem? $129.746$ is not equal to $128$. This small but significant discrepancy is known as the \emph{Pythagorean comma}.
+$$ \text{Pythagorean comma} = \left(\frac{3}{2}\right)^{12} \div 2^7 \approx \frac{129.746}{128} \approx 1.0136 $$
+This means that if you tune a scale purely by stacking perfect fifths, the
+twelfth fifth will be slightly higher than seven perfect octaves. This ``clash''
+creates an audibly out-of-tune interval, particularly noticeable on instruments
+with fixed pitches like pianos. Musicians encountered this problem constantly;
+some intervals, especially major thirds (which in Pythagorean tuning are
+derived as $ (3/2)^4 \div 2^2 = 81/64 \approx 1.2656 $, significantly different
+from the pure 5:4 or 1.25 ratio), sounded particularly dissonant.
+
+
+\section*{The Fix: Equal Temperament}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/bach.png}
+\end{wrapfigure}
+
+The challenges of Pythagorean tuning, particularly the Pythagorean comma and
+the dissonant nature of certain intervals, led to the gradual development of a
+new system: equal temperament. This revolutionary tuning system, which gained
+prominence from the 16th century and was formalized by pioneers such as Simon
+Stevin in 1585 and Andreas Werckmeister in 1691, truly consolidated with the
+popularization of Johann Sebastian Bach through his work \emph{The Well-Tempered
+Clavier} in 1722.
+
+Equal temperament solves the tuning dilemma by making a critical compromise: it
+divides the octave into exactly 12 equal semitones. This means that the ratio
+between the frequencies of any two adjacent notes (a semitone apart) is always
+the same. To find this ratio, we can think of it this way: if we multiply this
+ratio by itself 12 times, we must get an octave (2:1). So, if $r$ is the ratio
+for one semitone, then:
+$$ r^{12} = 2 $$
+To find $r$, we take the twelfth root of 2:
+$$ r = 2^{1/12} $$
+This value, $2^{1/12}$, is an \emph{irrational number}, approximately
+$1.0594635$. This means that no interval in equal temperament (except for the
+octave itself) is perfectly in tune with the simple whole-number ratios of
+Pythagorean tuning. However, the beauty of equal temperament is that all
+intervals are equally slightly out of tune, making it possible to play
+music in any key without jarring dissonances. This "compromise" was essential
+for the flourishing of polyphonic music during the Renaissance and Baroque
+periods, where multiple melodic lines needed to sound harmonious together in
+all keys.
+
+%The widespread adoption of equal temperament took centuries. Part of the delay
+%was due to the deep-seated preference for the pure, simple ratios of
+%Pythagorean tuning. Another significant factor was the mathematical challenge
+%of working with irrational numbers; for a long time, precise calculations
+%involving values like $2^{1/12}$ were difficult. Finally, the necessary
+%technological advancements in instrument building and tuning precision were
+%also crucial for its eventual widespread implementation.
+
+The widespread adoption of equal temperament took centuries. Part of the delay
+was due to the deeply rooted preference for the pure and simple ratios of
+Pythagorean tuning. Another significant factor was the practical difficulty of
+precisely applying equal divisions of the octave before the development of more
+advanced methods and measuring tools; values such as $2^{1/12}$ were known but
+rarely calculated directly by musicians, who mostly relied on auditory and
+empirical methods. Finally, the technological advances in instrument making and
+tuning precision were also crucial for its eventual widespread implementation.
+
+\section*{Why This Matters}
+
+Pythagorean tuning stands as a monumental testament to the ancient connection
+between mathematics and music. It illustrates how early thinkers sought to
+understand and quantify the harmony they heard in the world around them. While
+equal temperament is the dominant tuning system today, understanding
+Pythagorean tuning provides insight into the historical development of music
+and the mathematical challenges that shaped it.
+
+

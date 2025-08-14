@@ -1,0 +1,186 @@
+\epigraph{``A bright idea came into Alice's head. `Is that the reason so many tea-things are put out here?' she asked.
+
+`Yes, that's it,' said the Hatter with a sigh: `it's always tea-time, and we've no time to wash the things between whiles.'
+
+`Then you keep moving round, I suppose?' said Alice.
+
+`Exactly so,' said the Hatter: `as the things get used up.'
+
+`But what happens when you come to the beginning again?' Alice ventured to ask.''}{Lewis Carroll, \textit{Alice's Adventures in Wonderland}}
+
+
+
+Ever wondered why 14 o'clock becomes 2 on a standard 12-hour clock, or why if
+it's currently 10 AM, 5 hours from now it will be 3 PM? It is
+\emph{modular arithmetic}, a fascinating branch of mathematics where numbers
+``wrap around'' after reaching a certain value. 
+
+This concept was formally introduced by the brilliant mathematician Carl
+Friedrich Gauss in 1801. At its core, modular arithmetic is all about
+\emph{remainders} when you divide one number by another. These patterns might
+seem simple, but they're incredibly powerful, secretly powering everything from
+how we tell time to how our computers keep information secure.
+
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{modulararithmetic/modulararithmetic.en.pdf}
+
+
+\section*{The Clock Code: Basics of Modulo}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/hyperbolic.png}
+% https://en.wikipedia.org/wiki/File:Hyperbolic_domains_642.png
+\caption{The (6,4,2) triangular hyperbolic tiling, inspiring Escher's Circle Limit III,
+shows shapes repeating endlessly within a finite space. Like numbers ``wrapping around'' in modular arithmetic.}
+\end{wrapfigure}
+
+Let's break down how this ``clock arithmetic'' actually works. In modular
+arithmetic, we're always working with respect to a \emph{modulus}, which is a
+specific number that defines our ``loop.'' We write this relationship using a
+special symbol: if two numbers, say $a$ and $b$, have the same remainder when
+divided by a modulus $m$, we say they are \emph{congruent modulo $m$}. This
+is written as $a \equiv b \pmod{m}$.
+
+Think of it like this: if you have a 12-hour clock, your modulus is 12.
+\begin{itemize}
+
+    \item When you say ``14 o'clock becomes 2 o'clock,'' what you're really
+doing is finding the remainder when 14 is divided by 12. Since $14 = 1 \times
+12 + 2$, the remainder is 2. So, $14 \equiv 2 \pmod{12}$.
+
+    \item If it's 9 o'clock and you add 7 hours, you get 16 o'clock. On a
+12-hour clock, 16 becomes 4 because $16 = 1 \times 12 + 4$. So, $9 + 7 = 16
+\equiv 4 \pmod{12}$.
+
+\end{itemize}
+
+These remainders are called \emph{residues}. The set of possible residues for
+a modulus $m$ will always be the numbers from 0 to $m-1$. For our 12-hour
+clock, the residues are 0, 1, 2, ..., 11. Understanding residues is key to
+unlocking the power of modular arithmetic!
+
+
+
+\section*{Stepping Through Cycles}
+
+Modular arithmetic isn't just about remainders; it's also about creating
+fascinating number structures called \emph{cyclic groups}. Imagine a group of
+numbers where you can start at one number and, by repeatedly applying an
+operation (like addition, but modulo $m$), you can reach every other number in
+the group before eventually looping back to where you started. That ``starting''
+number is called a \emph{generator} of the group.
+
+The set of integers modulo $n$, denoted as $\mathbb{Z}_n$, forms a cyclic group under addition modulo $n$.
+Let's look at our clock example: $\mathbb{Z}_{12}$. The elements are $\{0, 1, 2, \dots, 11\}$.
+If you start at $1$ and keep adding $1 \pmod{12}$:
+$1 \to 1+1=2 \to 2+1=3 \to \dots \to 11+1 \equiv 0 \pmod{12}$.
+You can generate all numbers from $0$ to $11$. So, $1$ is a generator of $\mathbb{Z}_{12}$. What about other numbers?
+Try starting at $5$:
+$5 \to 5+5 \equiv 10 \to 10+5 \equiv 3 \to 3+5 \equiv 8 \to 8+5 \equiv 1 \to 1+5 \equiv 6 \to 6+5 \equiv 11 \to 11+5 \equiv 4 \to 4+5 \equiv 9 \to 9+5 \equiv 2 \to 2+5 \equiv 7 \to 7+5 \equiv 0 \pmod{12}$.
+Wow! $5$ is also a generator of $\mathbb{Z}_{12}$! Not all numbers are generators. For example, if you start at $2$:
+$2 \to 4 \to 6 \to 8 \to 10 \to 0 \to 2 \dots$. You only get even numbers!
+
+Another great example is the days of the week, which can be thought of as
+$\mathbb{Z}_7$, with elements $\{0, 1, 2, 3, 4, 5, 6\}$ (e.g., 0 for Sunday, 1
+for Monday, etc.). If today is Monday (1), and you want to know what day it
+will be in 3 days, it's $1+3=4$ (Thursday). If you want to know what day it
+will be in 10 days, it's $1+10 = 11 \equiv 4 \pmod{7}$ (Thursday).
+
+In $\mathbb{Z}_7$, every non-zero element is actually a generator! For
+instance, start with $1$: $1, 2, 3, 4, 5, 6, 0$. (Generates all elements) Start
+with $2$: $2, 4, 6, 1, 3, 5, 0$. (Generates all elements) This is a special
+property: when the modulus $n$ is a prime number, every non-zero element in
+$\mathbb{Z}_n$ is a generator. This means you can pick any non-zero number,
+repeatedly add it to itself (modulo $n$), and you will ``visit'' every other
+number in the group before returning to zero.
+
+This ``generator'' property is incredibly important in advanced applications of modular arithmetic, especially in:
+\begin{itemize}
+    \item Cryptography: Many modern encryption schemes, like those used to
+secure your online banking, rely on the difficulty of finding generators or
+determining how many times a generator needs to be added to itself to reach a
+specific number in large cyclic groups. The fact that certain elements can
+``generate'' the entire group provides the underlying structure for these
+secure systems.
+    \item Error Detection and Correction: Concepts related to cyclic groups and
+their generators are fundamental to designing error-detecting codes,
+such as Cyclic Redundancy Checks (CRCs) used in networking and storage, and
+even more complex error-correcting codes. These codes add ``redundant''
+information based on the cyclic properties of the data, allowing systems to
+detect and even fix errors that occur during transmission or storage. The ISBN
+check digit, for example, is a simpler form of error detection that leverages
+modular arithmetic.
+\end{itemize}
+
+
+
+\section*{Applications}
+
+Modular arithmetic isn't just a cool math trick; it's a fundamental concept
+with tons of real-world uses. Here are just a few examples of how it's used
+every day:
+
+\begin{itemize}
+\item Time Calculation:
+We already touched on this! Whether you're
+converting 24-hour time to 12-hour time, figuring out what day of the week a
+future date will be, or even calculating time zones, modular arithmetic is at
+play.
+
+\item Cryptography (Secret Codes):
+This is one of the most important
+applications! Modular arithmetic is the backbone of modern encryption methods
+that keep your online communications, banking, and personal information secure.
+For example, the famous \emph{RSA algorithm}, which protects countless
+transactions on the internet, relies heavily on modular exponentiation
+(calculating $a^e \pmod{n}$). Without modular arithmetic, our digital world
+would be far less safe.
+
+\item Error Detection and Correction (Coding Theory):
+Ever wondered how
+your computer knows when a file download is corrupted or how barcodes are
+checked? Systems like \emph{ISBN (International Standard Book Number)} or
+credit card validation numbers use modular arithmetic to ensure the numbers are
+valid. A single incorrect digit will be flagged because the sum of its digits
+(with specific weights) modulo 11 (or another number) won't match the check
+digit. This helps identify errors quickly and efficiently.
+
+\item Computer Science:
+Beyond cryptography and error checking, modular
+arithmetic is crucial in computer algorithms for tasks like hashing (organizing
+data), generating pseudo-random numbers, and even creating graphical patterns.
+
+\item Games and Puzzles:
+Many games, especially those with repeating
+patterns or board movements that loop, use modular arithmetic. Think about
+board games where you move a certain number of spaces, and if you go past the
+end, you loop back to the beginning.
+
+\item Music Theory:
+Believe it or not, modular arithmetic even explains
+musical harmony! An octave in music is divided into 12 semitones. When you go
+up or down an octave, you're essentially adding or subtracting 12 semitones,
+bringing you back to the ``same'' note but at a higher or lower pitch. This is an
+example of modulo 12 in action! See a bit more on page \pageref{sec-dozensystem}.
+
+\end{itemize}
+
+
+
+
+\section*{Why This Matters}
+
+Modular arithmetic might seem like an abstract concept, but as you can see,
+it's incredibly practical and pervasive. It's the secret ingredient that
+unlocks everything from time-telling tricks and creating secret codes to
+ensuring your digital data is accurate and even understanding the structure of
+music. By understanding modular arithmetic, you gain a powerful tool for
+thinking about numbers in a new way and appreciating the hidden mathematical
+structures all around us.
+

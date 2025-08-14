@@ -1,0 +1,328 @@
+\epigraph{``(...) o acaso também é corregedor de mentiras. Um homem que começa mentindo disfarçada ou descaradamente acaba muita vez exato e sincero.''}{Machado de Assis, \textit{Memorial de Aires}}
+
+
+%Ever wondered how your phone magically suggests the next word you're about to
+%type, or how meteorologists forecast tomorrow's weather with surprising
+%accuracy? What about the thrill of trying to predict the outcome of a game or
+%understanding the ups and downs of the stock market? The answer to all these
+%questions lies in a fascinating branch of mathematics called
+%\emph{Probability}. It's the use of math for predicting the
+%unpredictable! From guiding decisions in complex financial markets to unlocking
+%the secrets of data compression and even helping computers understand human
+%languages, probability is everywhere. 
+Já se perguntou como o seu telefone sugere magicamente a próxima palavra que você
+vai digitar, ou como os meteorologistas preveem o tempo de amanhã com uma
+precisão surpreendente? E a emoção de tentar prever o resultado de um jogo ou
+entender os altos e baixos do mercado de ações? A resposta para todas estas
+perguntas reside num fascinante ramo da matemática chamado
+\emph{Probabilidade}. É o uso da matemática para prever o imprevisível! Desde
+orientar decisões em mercados financeiros complexos até desvendar os segredos da
+compressão de dados e até ajudar os computadores a entender línguas humanas, a
+probabilidade está em todo o lado.
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{probability/probability.pt.pdf}
+
+
+%\section*{The Prediction Game: Probability Basics}
+\section*{O Jogo da Previsão: Noções Básicas de Probabilidade}
+
+%At its heart, probability is simply a way to measure the \emph{chance} of
+%something happening. Think about rolling a standard six-sided die. There's only
+%one way to roll a `3', and there are six possible outcomes in total. So, the
+%probability of rolling a `3' is $1/6$. Probabilities are always numbers between
+%0 and 1, where 0 means an event is \emph{impossible} (like rolling a `7' on a
+%six-sided die) and 1 means an event is \emph{certain} to happen (like the sun
+%rising tomorrow).
+Na sua essência, a probabilidade é simplesmente uma forma de medir a
+\emph{chance} de algo acontecer. Pense em rolar um dado de seis lados padrão. Há
+apenas uma maneira de tirar um `3', e há seis resultados possíveis no total.
+Portanto, a probabilidade de tirar um `3' é de $1/6$. As probabilidades são
+sempre números entre 0 e 1, onde 0 significa que um evento é
+\emph{impossível} (como tirar um `7' num dado de seis lados) e 1 significa que
+um evento é \emph{certo} de acontecer (como o sol nascer amanhã).
+
+
+%Probability isn't just for games; it's a fundamental tool that powers countless
+%decisions in the real world. From predicting the likelihood of rain to
+%calculating the odds in a card game, understanding probability helps us make
+%informed choices. One of the most powerful tools in a probabilist's toolkit is
+%something called a \emph{Markov chain}. Imagine a system where the future
+%only depends on its current state, not on how it got there. That's a Markov
+%chain! It's like being on a journey where your next step only depends on where
+%you are right now, or just the recent past, not on all the steps you took to get to your
+%current spot. This seemingly simple idea has profound implication.
+A probabilidade não é apenas para jogos; é uma ferramenta fundamental que
+alimenta inúmeras decisões no mundo real. Desde prever a probabilidade de chuva
+até calcular as chances num jogo de cartas, entender a probabilidade ajuda-nos a
+fazer escolhas informadas. Uma das ferramentas mais primorosas no conjunto de
+ferramentas de um probabilista é algo chamado de \emph{cadeia de Markov}.
+Imagine um sistema onde o futuro só depende do seu estado atual, e não de como
+ele chegou lá. Isso é uma cadeia de Markov! É como estar numa viagem onde o seu
+próximo passo só depende de onde você está agora, ou apenas do passado recente,
+e não de todos os passos que você deu para chegar ao seu local atual. Esta ideia
+aparentemente simples tem implicações profundas.
+
+
+%\subsection*{Getting a Little Philosophical about Certainty}
+\subsection*{Um pouco de filosofia sobre a certeza}
+
+\begin{wrapfigure}[12]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/alanturing.png}
+\end{wrapfigure}
+
+%You know, when we say a probability of 1 means an event is absolutely certain,
+%it opens up a interesting philosophical debate! Eighteenth-century mathematician
+%Pierre-Simon Laplace famously wrote about the probability of the sun rising
+%tomorrow. Even he, a brilliant mind, wouldn't assign it a perfect 1, because,
+%well, what if it doesn't? (Don't worry, it almost certainly will!)
+Sabe, quando dizemos que um evento tem probabilidade igual 1, ou seja, é
+absolutamente certo, isso abre um interessante debate filosófico! O matemático
+do século XVIII Pierre-Simon Laplace escreveu sobre a
+probabilidade de o sol nascer amanhã. Mesmo ele, uma mente brilhante, não 
+atribuiria um 1 perfeito a este evento, porque, bem, e se não nascer? (Não se preocupe, é
+quase certo que nascerá!)
+
+%This idea, that even seemingly certain events should be treated with a pinch of
+%uncertainty, became incredibly important in the real world. In fact, these
+%probabilistic ideas were absolutely crucial to winning World War II! How? Think
+%about codebreaking. At Bletchley Park, brilliant minds like Alan Turing used
+%advanced probabilistic and statistical techniques (including concepts related
+%to what we now call Bayesian inference) to break the seemingly unbreakable
+%German Enigma codes. They understood that even if a specific letter sequence
+%had never appeared before, it didn't mean its probability was zero. By
+%assigning tiny, non-zero probabilities to all possibilities, and then updating
+%those probabilities as new information came in, they could deduce the most
+%likely settings for the Enigma machine. This work helped the Allies anticipate
+%enemy movements, significantly shortening the war and saving millions of lives.
+Esta ideia, de que mesmo eventos aparentemente certos devem ser tratados com uma
+pitada de incerteza, tornou-se incrivelmente importante no mundo real. Na
+verdade, estas ideias probabilísticas foram absolutamente cruciais para vencer a
+Segunda Guerra Mundial! Como? Pense na quebra de códigos. Em Bletchley Park,
+mentes brilhantes como Alan Turing usaram técnicas probabilísticas e
+estatísticas avançadas (incluindo conceitos relacionados com o que agora
+chamamos de inferência Bayesiana) para quebrar os códigos da máquina Enigma alemã, que
+pareciam inquebráveis. Eles entenderam que mesmo que uma sequência de letras
+específica nunca tivesse aparecido antes, isso não significava que a sua
+probabilidade fosse zero. Ao atribuir probabilidades minúsculas e não nulas a
+todas as possibilidades, e depois atualizar essas probabilidades à medida que
+chegavam novas informações, eles podiam deduzir as configurações mais prováveis
+para a máquina Enigma. Este trabalho ajudou os Aliados a antecipar os movimentos
+do inimigo, encurtando significativamente a guerra e salvando milhões de vidas.
+
+%This practical approach to uncertainty even leads to a clever technique called
+%\emph{Laplace Smoothing} (or ``add-one smoothing''). Imagine you're building a
+%text prediction model, and you've never seen the word ``flumph'' before. If your
+%model assigns it a probability of 0, it would never predict ``flumph,'' even if
+%it becomes common later! Laplace Smoothing helps by adding a tiny little bit to
+%the count of every possible event, even those you haven't seen. It's like
+%saying, ``Hey, maybe that unseen event could happen, so let's give it a tiny
+%chance, just in case.''
+
+Esta abordagem prática da incerteza até leva a uma hábil técnica chamada
+\emph{Suavização de Laplace} (ou ``suavização de adicionar um''). Imagine que
+você está construindo um modelo de previsão de texto e nunca viu a palavra
+``xefa'' antes. Se o seu modelo lhe atribuir uma probabilidade de 0, ele nunca
+preverá ``xefa'', mesmo que se torne comum mais tarde! A Suavização de Laplace
+ajuda ao adicionar um pequeno incremento à contagem de cada evento possível, mesmo
+aqueles que você não viu. É como dizer, ``Ei, talvez esse evento não visto
+possa acontecer, então vamos dar-lhe uma pequena chance, só para garantir.''
+
+
+
+
+
+%\section*{Real-World Odds: Amazing Applications}
+\section*{Chances no Mundo Real: aplicações incríveis}
+
+\begin{wrapfigure}[13]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/chineseroom.png}
+\end{wrapfigure}
+
+%Let's explore some of the exciting ways probability and Markov chains are put
+%to use every single day:
+Vamos explorar algumas das formas empolgantes como a probabilidade e as cadeias
+de Markov são usadas todos os dias:
+
+\begin{itemize}
+%\subsection*{Text Prediction and Autocomplete}
+\item Previsão de Texto e Preenchimento Automático:
+%Have you ever noticed how your smartphone or tablet seems to know what you're
+%going to type next? This isn't magic; it's a brilliant application of
+%\emph{Markov chains}! When you type, your device analyzes sequences of words
+%you've used before and, based on the probability of one word following another,
+%suggests the most likely next word. For example, after ``How are,'' the
+%probability of ``you'' following is very high. This makes typing faster and more
+%efficient, showcasing how probability helps streamline our digital lives.
+Já notou como o seu smartphone ou tablet parece saber o que você vai digitar a
+seguir? Isto não é magia; é uma aplicação brilhante de \emph{cadeias de
+Markov}! Quando você digita, o seu dispositivo analisa sequências de palavras
+que você usou antes e, com base na probabilidade de uma palavra seguir outra,
+sugere a próxima palavra mais provável. Por exemplo, depois de ``Como você,'' a
+probabilidade de ``está'' se seguir é muito alta. Isso torna a digitação mais
+rápida e eficiente, mostrando como a probabilidade ajuda a otimizar as nossas
+vidas digitais.
+
+\end{itemize}
+
+
+\begin{itemize}
+%\subsection*{Stock Market Predictions}
+\item Previsões do Mercado de Ações:
+%The stock market can seem incredibly complex and unpredictable, but probability
+%plays a crucial role in trying to understand its behavior. Financial analysts
+%use \emph{Markov chains} and other probabilistic models to analyze historical
+%stock price movements. While no one can predict the market with absolute
+%certainty, these models help identify trends, estimate the likelihood of prices
+%going up or down, and assess risk. This information is vital for investors to
+%make informed decisions about buying, selling, or holding stocks.
+O mercado de ações pode parecer incrivelmente complexo e imprevisível, mas a
+probabilidade desempenha um papel crucial na tentativa de entender o seu
+comportamento. Analistas financeiros usam \emph{cadeias de Markov} e outros
+modelos probabilísticos para analisar os movimentos históricos dos preços das
+ações. Embora ninguém possa prever o mercado com certeza absoluta, estes modelos
+ajudam a identificar tendências, estimar a probabilidade de os preços subirem ou
+descerem e avaliar o risco. Esta informação é vital para os investidores
+tomarem decisões informadas sobre comprar, vender ou manter ações.
+
+%\subsection*{Language Translation}
+\item Tradução de Idiomas:
+%When you use an online translator to convert text from one language to another,
+%probability is working behind the scenes. \emph{Language translation models}
+%often use sophisticated probabilistic methods, including variations of Markov
+%chains, to determine the most likely translation of a word or phrase in a given
+%context. They analyze vast amounts of text in different languages to understand
+%the statistical relationships between words and sentences, allowing them to
+%make intelligent guesses about the best translation.
+Quando você usa um tradutor online para converter texto de uma língua para outra,
+a probabilidade está trabalhando nos bastidores. Os \emph{modelos de tradução de
+idiomas} usam frequentemente métodos probabilísticos sofisticados, incluindo
+variações de cadeias de Markov, para determinar a tradução mais provável de uma
+palavra ou frase num dado contexto. Eles analisam vastas quantidades de texto
+em diferentes línguas para entender as relações estatísticas entre palavras e
+frases, permitindo-lhes fazer suposições inteligentes sobre a melhor tradução.
+
+%\subsection*{Data Compression: Arithmetic Coding and Dasher}
+\item Compressão de Dados: Codificação Aritmética e Dasher:
+%Imagine trying to send a huge file over the internet. You want it to be as
+%small as possible to save time and bandwidth. This is where \emph{data
+%compression} comes in, and probability is at its core. \emph{Arithmetic
+%coding} is a powerful compression technique that assigns shorter codes to more
+%probable symbols (like common letters or words) and longer codes to less
+%probable ones. This is a bit like Morse code, where common letters like `E'
+%have shorter dot-dash sequences, but even more efficient!
+Imagine tentar enviar um arquivo enorme pela internet. Você quer que ele seja
+o menor possível para poupar tempo e largura de banda. É aqui que entra a
+\emph{compressão de dados}, e a probabilidade está na sua essência. A
+\emph{codificação aritmética} é uma excelente técnica de compressão que atribui
+códigos mais curtos a fluxos de símbolos mais prováveis (como sentenças comuns) e
+códigos mais longos a fluxos de símbolos menos prováveis. Isso é um pouco como o código
+Morse, onde letras comuns como `E' têm sequências de pontos e traços mais
+curtas, mas considera-se fluxos de símbolos, ao invés de símbolos isolados, e ainda
+de forma mais eficiente!
+
+%You encounter this kind of compression daily, even if you don't realize it!
+%Probability-based compression techniques, including arithmetic coding (or
+%closely related methods like \emph{Huffman coding} and \emph{Context-Adaptive
+%Binary Arithmetic Coding}), are fundamental to how many digital files are made
+%smaller. They are used in: \emph{JPEG files} for images (though Huffman coding
+%is more common due to historical patent issues); \emph{PDF files} for
+%documents; Video compression standards like \emph{HEVC} (High Efficiency Video
+%Coding, also known as H.265), which is what makes high-quality streaming of 4K
+%and 8K video possible without constantly buffering. These standards rely
+%heavily on probabilistic models to efficiently encode the vast amount of data
+%in video.
+Você encontra este tipo de compressão diariamente, mesmo que não aperceba!
+As técnicas de compressão baseadas em probabilidade, incluindo a codificação
+aritmética (ou métodos intimamente relacionados como a \emph{codificação de
+Huffman} e a \emph{Codificação Aritmética Binária Adaptativa ao Contexto}),
+são fundamentais para tornarem os arquivos digitais menores. Elas
+são usadas em: \emph{ficheiros JPEG} para imagens (embora a codificação de
+Huffman seja mais comum devido a questões de patente históricas);
+\emph{ficheiros PDF} para documentos; padrões de compressão de vídeo como o
+\emph{HEVC} (High Efficiency Video Coding, também conhecido como H.265), que é
+o que torna possível o streaming de alta qualidade de vídeos 4K e 8K sem
+ficar constantemente carregando. Estes padrões dependem fortemente de modelos
+probabilísticos para codificar eficientemente a vasta quantidade de dados em
+vídeo.
+
+
+%Another fantastic example of this is \emph{Dasher}, a text entry system created by David
+%MacKay. Dasher uses probability to predict what you're likely to type next and
+%then presents those options prominently, allowing you to ``zoom'' towards the
+%desired characters. The more probable a character or word, the larger its
+%``target'' becomes. This design makes it incredibly efficient for rapid text
+%input, and it was particularly designed to be an effective communication tool
+%for individuals who might have difficulty with traditional keyboards or speech,
+%such as those with motor disabilities. It's a brilliant demonstration of how
+%understanding the probabilities of language can revolutionize how we interact
+%with computers and make technology more accessible for everyone.
+Outro exemplo fantástico disso é o \emph{Dasher}, um sistema de entrada de
+texto criado por David MacKay. O Dasher usa a probabilidade para prever o que
+você provavelmente vai digitar a seguir e, em seguida, apresenta essas opções
+de forma proeminente, permitindo que você dê ``zoom'' em direção aos caracteres
+desejados. Quanto mais provável for um caractere ou palavra, maior se torna o
+seu ``alvo''. Este design torna-o incrivelmente eficiente para a entrada rápida
+de texto, e foi particularmente projetado para ser uma ferramenta de
+comunicação eficaz para indivíduos que possam ter dificuldade com teclados
+tradicionais ou fala, como aqueles com deficiências motoras. É uma demonstração
+brilhante de como a compreensão das probabilidades da linguagem pode
+revolucionar a forma como interagimos com os computadores e tornar a tecnologia
+mais acessível para todos.
+
+
+
+
+%\subsection*{Weather Forecasting}
+\item Previsão do Tempo:
+%Have you ever checked the weather forecast before heading out? Meteorologists
+%use complex probabilistic models to predict everything from temperature and
+%rainfall to wind speed and hurricane paths. They analyze vast amounts of
+%historical weather data and current atmospheric conditions, using probability
+%to estimate the likelihood of different weather events occurring. This allows
+%them to provide us with valuable information that helps us plan our days.
+Já verificou a previsão do tempo antes de sair? Meteorologistas usam modelos
+probabilísticos complexos para prever tudo, desde temperatura e chuva até a
+velocidade do vento e caminhos de furacões. Eles analisam vastas quantidades de
+dados meteorológicos históricos e condições atmosféricas atuais, usando a
+probabilidade para estimar a probabilidade de diferentes eventos meteorológicos
+ocorrerem. Isso permite-lhes fornecer-nos informações valiosas que nos ajudam
+a planejar os nossos dias.
+
+%\subsection*{Sports Analytics}
+\item Análise Desportiva:
+%In the world of sports, probability is a game-changer. Coaches and analysts use
+%it to evaluate player performance, predict game outcomes, and even develop
+%strategies. For example, in baseball, probability helps calculate a player's
+%batting average or the likelihood of a team winning a game based on various
+%factors. In basketball, teams analyze the probability of a shot going in from
+%different parts of the court. This data-driven approach helps teams make
+%smarter decisions and gain a competitive edge.
+No mundo dos esportes, a probabilidade é um divisor de águas. Treinadores e
+analistas usam-na para avaliar o desempenho dos jogadores, prever os resultados
+dos jogos e até desenvolver estratégias. Por exemplo, no basebol, a
+probabilidade ajuda a calcular a média de rebatidas de um jogador ou a
+probabilidade de uma equipe ganhar uma partida com base em vários fatores. No
+basquetebol, as equipes analisam a probabilidade de um arremesso entrar a
+partir de diferentes partes do campo. Esta abordagem baseada em dados ajuda as
+equipes a tomarem decisões mais inteligentes e a ganharem uma vantagem competitiva.
+\end{itemize}
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Probability isn't just a theoretical concept; it's a powerful tool that unlocks
+%incredible possibilities in games, technology, and real-life decision-making.
+%By understanding the basics of probability and how tools like Markov chains
+%work, you're gaining insight into how many modern technologies function.
+A probabilidade não é apenas um conceito teórico; é uma ferramenta valiosa que
+abre possibilidades incríveis em jogos, tecnologia e tomada de decisões
+na vida real. Ao entender o básico da probabilidade e como ferramentas como as
+cadeias de Markov funcionam, você estará obtendo informações sobre como muitas
+tecnologias modernas funcionam.
+

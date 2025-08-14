@@ -1,0 +1,263 @@
+\epigraph{``Há geometria no murmúrio das cordas, há música no espaçamento das esferas.''}{Pythagoras}
+
+%Music and mathematics have been intertwined for centuries, and one of the
+%earliest and most fascinating examples is \emph{Pythagorean tuning}. This
+%system for adjusting musical notes reveals a deep connection between simple
+%numerical ratios and the harmonious sounds we perceive. Tuning is all about
+%adjusting notes to make tunes vibe together, like setting the pitch of a guitar
+%or piano. For the ancient Greek mathematician and philosopher Pythagoras, the
+%universe's inherent beauty was found in geometry and numbers, and he saw music
+%as a direct reflection of this cosmic harmony.
+A música e a matemática estão interligadas há séculos, e um dos exemplos mais
+antigos e fascinantes é a \emph{afinação pitagórica}. Este sistema para ajustar
+notas musicais revela uma profunda conexão entre razões numéricas simples e os
+sons harmoniosos que percebemos. Afinação consiste em ajustar notas para
+fazer com que elas combinem, como acertar o tom de um violão ou piano. Para o
+antigo matemático e filósofo Pitágoras, a beleza inerente do universo era
+encontrada na geometria e nos números, e ele via a música como um reflexo
+direto dessa harmonia cósmica.
+
+
+\vfill
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{images/cosmic-harmony.png}
+\end{figure}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{pythagoreantuning/pythagoreantuning.pt.pdf}
+
+
+%\section*{Pythagoras' Vision}
+\section*{A Visão de Pitágoras}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/pitagoras.png}
+\end{wrapfigure}
+
+%Pythagoras and his followers believed that the order and beauty of the cosmos
+%were intrinsically linked to geometry and mathematics. They observed that
+%pleasant musical intervals could be described by simple whole-number ratios of
+%string lengths (and thus, frequencies). Here are some simple ratios:
+Pitágoras e os seus discípulos acreditavam que a ordem e a beleza do cosmos
+estavam intrinsecamente ligadas à geometria e à matemática. Eles observaram
+que intervalos musicais agradáveis podiam ser descritos por razões de números
+inteiros simples de comprimentos de cordas (e, portanto, frequências). Aqui
+estão algumas razões simples:
+
+\begin{itemize}
+
+%    \item Octave (2:1): When you double a note's frequency, you get an octave.
+%For example, if a string vibrates at 440 Hz (A4), doubling its frequency to 880
+%Hz gives you the A5, one octave higher. This 2:1 ratio is the most fundamental
+%interval in music.
+    \item Oitava (2:1): Quando se duplica a frequência de uma nota, obtém-se
+uma oitava. Por exemplo, se uma corda vibra a 440 Hz (Lá4), duplicar a sua
+frequência para 880 Hz dá-nos o Lá5, uma oitava acima. Esta razão de 2:1 é o
+intervalo mais fundamental na música.
+\end{itemize}
+
+\begin{itemize}
+%    \item Perfect Fifth (3:2): This interval is incredibly stable and
+%consonant. If a note has a frequency of 440 Hz (A4), a perfect fifth above it would
+%have a frequency of $440 \text{ Hz} \times (3/2) = 660 \text{ Hz}$ (E5).
+    \item Quinta Perfeita (3:2): Este intervalo é incrivelmente estável e
+consonante. Se uma nota tem uma frequência de 440 Hz (Lá4), uma quinta perfeita (ou quinta justa)
+acima dela teria uma frequência de $440 \text{ Hz} \times (3/2) = 660 \text{ Hz}$
+(Mi5).
+
+%    \item Perfect Fourth (4:3): The inverse of a perfect fifth, a
+%perfect fourth also creates a very harmonious sound. If a note is 440 Hz (A4),
+%a perfect fourth above it would be $440 \text{ Hz} \times (4/3) \approx 586.67
+%\text{ Hz}$ (D5).
+   \item Quarta Perfeita (4:3): O inverso de uma quinta perfeita, uma
+quarta perfeita também cria um som muito harmonioso. Se uma nota é 440 Hz (Lá4),
+uma quarta perfeita (ou quarta justa) acima dela seria $440 \text{ Hz} \times (4/3) \approx 586{,}67 \text{ Hz}$ (Ré5).
+
+%    \item Major Third (5:4): While not purely Pythagorean, this ratio became
+%significant later on. A major third above 440 Hz would be $440 \text{ Hz}
+%\times (5/4) = 550 \text{ Hz}$ (C\#5).
+    \item Terça Maior (5:4): Embora não seja puramente pitagórica, esta razão
+tornou-se significativa mais tarde. Uma terça maior acima de 440 Hz seria
+$440 \text{ Hz} \times (5/4) = 550 \text{ Hz}$ (Dó\#5).
+
+\end{itemize}
+
+%These simple ratios demonstrate how the Pythagoreans used basic arithmetic to
+%define musical relationships, reflecting their belief that numerical order was
+%the foundation of the universe.
+Estas razões simples demonstram como os pitagóricos usavam aritmética básica
+para definir relações musicais, refletindo a sua crença de que a ordem numérica
+era o fundamento do universo.
+
+
+
+%\section*{Building the Scale}
+\section*{Construindo a Escala}
+
+
+%The Pythagoreans constructed their musical scales primarily by stacking
+%\emph{perfect fifths} (the 3:2 ratio). They would start from a base note and
+%generate other notes by repeatedly multiplying its frequency by $3/2$.
+Os pitagóricos construíram as suas escalas musicais principalmente empilhando
+\emph{quintas perfeitas} (a razão de 3:2). Eles começariam de uma nota base e
+gerariam outras notas multiplicando repetidamente a sua frequência por $3/2$.
+
+
+
+%Let's illustrate this with an example. If we start with a note C:
+Vamos ilustrar isso com um exemplo. Se começarmos com uma nota Dó:
+
+\begin{itemize}
+    %\item C to G is a perfect fifth: $C \times (3/2)$
+    \item Dó a Sol é uma quinta perfeita: $C \times (3/2)$
+    %\item G to D is a perfect fifth: $D = G \times (3/2) = C \times (3/2) \times (3/2) = C \times (3/2)^2$
+    \item Sol a Ré é uma quinta perfeita: $D = G \times (3/2) = C \times (3/2) \times (3/2) = C \times (3/2)^2$
+    %\item D to A is a perfect fifth: $A = D \times (3/2) = C \times (3/2)^3$
+     \item Ré a Lá é uma quinta perfeita: $A = D \times (3/2) = C \times (3/2)^3$ 
+\end{itemize}
+
+%This process continues for twelve steps, aiming to eventually land on a note
+%that is seven octaves above the starting note. In other words, if you go up
+%twelve perfect fifths, you would theoretically arrive at the same note class
+%(e.g., C again) but seven octaves higher.
+Este processo continua por doze passos, com o objetivo de eventualmente chegar
+a uma nota que é sete oitavas acima da nota inicial. Em outras palavras, ao
+se subir doze quintas perfeitas, teoricamente chegaria à mesma classe de nota
+(por exemplo, Dó novamente) mas sete oitavas acima.
+
+
+%Mathematically, raising a frequency by a perfect fifth twelve times means
+%multiplying the original frequency by $(3/2)^{12}$.
+Matematicamente, aumentar uma frequência por uma quinta perfeita doze vezes
+significa multiplicar a frequência original por $(3/2)^{12}$.
+$$ \left(\frac{3}{2}\right)^{12} = \frac{3^{12}}{2^{12}} = \frac{531441}{4096} \approx 129{,}746 $$
+%On the other hand, going up seven octaves means multiplying the original frequency by $2^7$.
+Por outro lado, subir sete oitavas significa multiplicar a frequência
+original por $2^7$.
+$$ 2^7 = 128 $$
+%Notice the problem? $129.746$ is not equal to $128$. This small but significant discrepancy is known as the \emph{Pythagorean comma}.
+Reparou no problema? $129{,}746$ não é igual a 128. Esta pequena mas
+significativa discrepância é conhecida como a \emph{coma pitagórica}.
+$$ \text{Pythagorean comma} = \left(\frac{3}{2}\right)^{12} \div 2^7 \approx \frac{129{,}746}{128} \approx 1{,}0136 $$
+%This means that if you tune a scale purely by stacking perfect fifths, the
+%twelfth fifth will be slightly higher than seven perfect octaves. This ``clash''
+%creates an audibly out-of-tune interval, particularly noticeable on instruments
+%with fixed pitches like pianos. Musicians encountered this problem constantly;
+%some intervals, especially major thirds (which in Pythagorean tuning are
+%derived as $ (3/2)^4 \div 2^2 = 81/64 \approx 1.2656 $, significantly different
+%from the pure 5:4 or 1.25 ratio), sounded particularly dissonant.
+Isto significa que ao se afinar uma escala puramente empilhando quintas
+perfeitas, a décima segunda quinta será ligeiramente mais alta do que sete
+oitavas perfeitas. Este ``desajuste'' cria um intervalo audivelmente
+desafinado, particularmente perceptível em instrumentos com tons fixos como
+pianos. Músicos encontravam este problema constantemente; alguns intervalos,
+especialmente terças maiores (que na afinação pitagórica são derivadas como 
+$(3/2)^4 \div 2^2 = 81/64 \approx 1{,}2656 $, significativamente diferente da razão
+pura de 5:4 ou $1{,}25$), soavam particularmente dissonantes.
+
+
+%\section*{The Fix: Equal Temperament}
+\section*{A Solução: temperamento igual}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/bach.png}
+\end{wrapfigure}
+
+%The challenges of Pythagorean tuning, particularly the Pythagorean comma and
+%the dissonant nature of certain intervals, led to the gradual development of a
+%new system: equal temperament. This revolutionary tuning system, which gained
+%prominence from the 16th century and was formalized by pioneers such as Simon
+%Stevin in 1585 and Andreas Werckmeister in 1691, truly consolidated with the
+%popularization of Johann Sebastian Bach through his work \emph{The Well-Tempered
+%Clavier} in 1722.
+Os desafios da afinação pitagórica, em particular a coma pitagórica e a
+natureza dissonante de alguns intervalos, levaram ao desenvolvimento gradual
+de um novo sistema: o \emph{temperamento igual}. Este revolucionário sistema
+de afinação, que ganhou proeminência a partir do século XVI e foi formalizado
+por pioneiros como Simon Stevin em 1585 e Andreas Werckmeister em 1691,
+consolidou-se verdadeiramente com a popularização de Johann Sebastian Bach
+através da sua obra \emph{O Cravo Bem Temperado} em 1722.
+
+%Equal temperament solves the tuning dilemma by making a critical compromise: it
+%divides the octave into exactly 12 equal semitones. This means that the ratio
+%between the frequencies of any two adjacent notes (a semitone apart) is always
+%the same. To find this ratio, we can think of it this way: if we multiply this
+%ratio by itself 12 times, we must get an octave (2:1). So, if $r$ is the ratio
+%for one semitone, then:
+O temperamento igual resolve o dilema da afinação fazendo um compromisso
+crítico: ele divide a oitava em exatamente 12 semitons iguais. Isso significa
+que a razão entre as frequências de quaisquer duas notas adjacentes (com um
+semitom de diferença) é sempre a mesma. Para encontrar esta razão, podemos
+pensar da seguinte forma: se multiplicarmos esta razão por si mesma 12 vezes,
+temos de obter uma oitava (2:1). Então, se $r$ é a razão para um semitom,
+então:
+$$ r^{12} = 2 $$
+%To find $r$, we take the twelfth root of 2:
+Para encontrar $r$, tiramos a raiz décima segunda de 2:
+$$ r = 2^{1/12} $$
+%This value, $2^{1/12}$, is an \emph{irrational number}, approximately
+%$1.0594635$. This means that no interval in equal temperament (except for the
+%octave itself) is perfectly in tune with the simple whole-number ratios of
+%Pythagorean tuning. However, the beauty of equal temperament is that all
+%intervals are equally slightly out of tune, making it possible to play
+%music in any key without jarring dissonances. This "compromise" was essential
+%for the flourishing of polyphonic music during the Renaissance and Baroque
+%periods, where multiple melodic lines needed to sound harmonious together in
+%all keys.
+Este valor, $2^{1/12}$, é um \emph{número irracional}, aproximadamente
+$1{,}0594635$. Isso significa que nenhum intervalo no temperamento igual (exceto
+a própria oitava) está perfeitamente afinado com as razões de números
+inteiros simples da afinação pitagórica. No entanto, a beleza do temperamento
+igual é que todos os intervalos estão igualmente ligeiramente desafinados,
+tornando possível tocar música em qualquer tonalidade sem dissonâncias. Este
+``compromisso'' foi essencial para o florescimento da música polifónica
+durante os períodos renascentista e barroco, onde múltiplas linhas melódicas
+precisavam de soar harmoniosamente juntas em todas as tonalidades.
+
+
+%The widespread adoption of equal temperament took centuries. Part of the delay
+%was due to the deep-seated preference for the pure, simple ratios of
+%Pythagorean tuning. Another significant factor was the mathematical challenge
+%of working with irrational numbers; for a long time, precise calculations
+%involving values like $2^{1/12}$ were difficult. Finally, the necessary
+%technological advancements in instrument building and tuning precision were
+%also crucial for its eventual widespread implementation.
+%A adoção generalizada do temperamento igual demorou séculos. Parte do atraso
+%deveu-se à preferência enraizada pelas razões puras e simples da afinação
+%pitagórica. Outro fator significativo foi o desafio matemático de trabalhar
+%com números irracionais; por muito tempo, os cálculos precisos envolvendo
+%valores como $2^{1/12}$ eram difíceis. Finalmente, os avanços tecnológicos
+%necessários na construção de instrumentos e na precisão da afinação também
+%foram cruciais para a sua eventual implementação generalizada.
+
+A adoção generalizada do temperamento igual demorou séculos. Parte do atraso
+deveu-se à preferência enraizada pelas razões puras e simples da afinação
+pitagórica. Outro fator significativo foi a dificuldade prática de aplicar, com
+precisão, divisões iguais da oitava antes da existência de métodos e
+ferramentas de medição mais avançados; valores como $2^{1/12}$ eram conhecidos,
+mas raramente calculados diretamente pelos músicos, que recorriam sobretudo a
+métodos auditivos e empíricos. Finalmente, os avanços tecnológicos necessários
+na construção de instrumentos e na precisão da afinação também foram cruciais
+para a sua eventual implementação generalizada.
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Pythagorean tuning stands as a monumental testament to the ancient connection
+%between mathematics and music. It illustrates how early thinkers sought to
+%understand and quantify the harmony they heard in the world around them. While
+%equal temperament is the dominant tuning system today, understanding
+%Pythagorean tuning provides insight into the historical development of music
+%and the mathematical challenges that shaped it.
+
+A afinação pitagórica é um testemunho monumental da antiga conexão entre a
+matemática e a música. Ilustra como os primeiros pensadores procuraram
+entender e quantificar a harmonia que ouviam no mundo à sua volta. Embora o
+temperamento igual seja o sistema de afinação dominante hoje, a compreensão da
+afinação pitagórica proporciona uma visão do desenvolvimento histórico da
+música e dos desafios matemáticos que a moldaram.

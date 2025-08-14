@@ -1,0 +1,4 @@
+jogo da forca
+dasher - codificação aritmética
+bolar algum paralelo de jogo similar ao jogo da forca com o dasher
+talvez uma "escrita secreta" que seria uma codificação aritmética

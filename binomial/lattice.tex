@@ -1,0 +1,48 @@
+% Path 1
+\begin{tikzpicture}
+    % Grid
+    \draw[help lines, dashed] (0,0) grid (3,2);
+    % Nodes
+    \foreach \x in {0,...,3} {
+        \foreach \y in {0,...,2} {
+            \node[circle, fill, inner sep=1.5pt] at (\x,\y) {};
+        }
+    }
+    % Path
+    \draw[line width=1.5pt] (0,0) -- (1,0) -- (1,1) -- (2,1) -- (2,2) -- (3,2);
+    % Labels
+    \node[anchor=north east] at (0,0) {(0,0)};
+    \node[anchor=south west] at (3,2) {(3,2)};
+\end{tikzpicture}
+% Path 2
+\begin{tikzpicture}
+    % Grid
+    \draw[help lines, dashed] (0,0) grid (3,2);
+    % Nodes
+    \foreach \x in {0,...,3} {
+        \foreach \y in {0,...,2} {
+            \node[circle, fill, inner sep=1.5pt] at (\x,\y) {};
+        }
+    }
+    % Path
+    \draw[line width=1.5pt] (0,0) -- (0,1) -- (1,1) -- (2,1) -- (2,2) -- (3,2);
+    % Labels
+    \node[anchor=north east] at (0,0) {(0,0)};
+    \node[anchor=south west] at (3,2) {(3,2)};
+\end{tikzpicture}
+% Path 3
+\begin{tikzpicture}
+    % Grid
+    \draw[help lines, dashed] (0,0) grid (3,2);
+    % Nodes
+    \foreach \x in {0,...,3} {
+        \foreach \y in {0,...,2} {
+            \node[circle, fill, inner sep=1.5pt] at (\x,\y) {};
+        }
+    }
+    % Path
+    \draw[line width=1.5pt] (0,0) -- (0,1) -- (0,2) -- (1,2) -- (2,2) -- (3,2);
+    % Labels
+    \node[anchor=north east] at (0,0) {(0,0)};
+    \node[anchor=south west] at (3,2) {(3,2)};
+\end{tikzpicture}

@@ -1,0 +1,357 @@
+\epigraph{``A singularidade é quase invariavelmente uma pista. Quanto mais sem traços e comum um crime é, mais difícil é trazê-lo para casa.''}{Arthur Conan Doyle, \textit{O Mistério do Vale Boscombe}}
+
+%Prime numbers are like the building blocks of math--super special numbers that
+%can't be split into smaller pieces. They are arithmetic atoms! Primes are the
+%cornerstone of modern cryptography, securing your online chats, and play a role
+%in random number generators for video games. Let's explore what makes primes
+%awesome, how many there are, and how we check if a number is prime. 
+Números primos são como os blocos de construção da matemática -- números
+super especiais que não podem ser divididos em pedaços menores. Eles são os
+átomos aritméticos! Primos são a pedra angular da criptografia moderna,
+protegendo os seus chats online, e desempenham um papel na geração de números
+aleatórios para videojogos. Vamos explorar o que torna os primos incríveis,
+quantos existem, e como verificamos se um número é primo.
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.55\textwidth]{images/Sacks_spiral.pdf}
+    \caption{A espiral de Sacks: Uma visualização hipnotizante de números primos plotados em uma espiral de Arquimedes, revelando padrões ocultos em sua distribuição.}
+    \label{fig:sacks_spiral}
+\end{figure}
+
+
+
+
+\newpage
+%\section*{What Are Prime Numbers?}
+\section*{O Que São Números Primos?}
+
+%A prime number is a whole number greater than 1 that can only be divided by 1
+%and itself--like 2, 3, 5, 7, or 11. If a number has other factors, it's called
+%composite (like $4 = 2 \times 2$). Think of primes as the ``atoms'' of numbers
+%because every number can be broken down into primes (e.g., $6 = 2 \times 3$,
+%$12 = 2 \times 2 \times 3$, or $210 = 2 \times 3 \times 5 \times 7$). This is
+%called the fundamental theorem of arithmetic.
+Um número primo é um número inteiro maior que 1 que só pode ser dividido por 1
+e por si mesmo -- como 2, 3, 5, 7, ou 11. Se um número tem outros fatores, é
+chamado de composto (como $4 = 2 \times 2$). Pense nos primos como os
+``átomos'' dos números, porque cada número pode ser decomposto em primos (por
+exemplo, $6 = 2 \times 3$, $12 = 2 \times 2 \times 3$, ou $210 = 2 \times 3 \times 5 \times 7$).
+Isto é chamado de teorema fundamental da aritmética.
+
+%Is 7 prime? Its factors are 1 and 7--no others, so it's prime! But $9 = 3
+%\times 3$, so it's composite. Check Figure \ref{fig:all_factor_trees} for a factor tree
+%of 7, 9 and 900!
+Será que 7 é primo? Os seus fatores são 1 e 7 -- nenhuns outros, então é primo!
+Mas $9 = 3 \times 3$, então é composto. Verifique a Figura \ref{fig:all_factor_trees}
+para uma árvore de fatores de 7, 9 e 900!
+
+
+\begin{figure}[htbp]
+    \centering
+    \input{primenumbers/factortrees.tex}
+    %\caption{Factor Trees for 7, 9, and 900}
+    \caption{Árvores de Fatores para 7, 9, e 900}
+    \label{fig:all_factor_trees}
+\end{figure}
+
+
+
+
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{primenumbers/primenumbers.pt.pdf}
+
+
+%\section*{How Many Primes Are There?}
+\section*{Quantos Primos Existem?}
+
+%Just like the 118 known elements in the periodic table make up all matter, you
+%might think there's a finite number of primes, right? While we might discover
+%new elements in the future, primes are different--they go on forever! Way back,
+%a Greek mathematician named Euclid proved there are infinitely many
+%primes--meaning the list (2, 3, 5, 7, \ldots) never ends! His trick, called
+%proof by contradiction, is super clever.
+Embora possamos descobrir novos elementos no futuro, os 118 elementos
+conhecidos na tabela periódica compõem toda a matéria. Da mesma forma, você
+pode pensar que há um número finito de números primos, certo? Mas os primos são
+diferentes -- eles nunca terminam!
+Há muito tempo, um matemático grego chamado Euclides
+provou que existem infinitos primos -- o que significa que a lista (2, 3, 5, 7,
+\ldots) nunca acaba! O seu truque, chamado prova por contradição, é super
+inteligente.
+
+
+%It goes like this: Imagine someone says, ``The list of primes is finite!'' Then
+%Euclid comes and says, ``Let's multiply all those primes in the list and add
+%one. Well, we've just found a new number that's not on your list!'' This
+%contradiction proves Euclid showed there are infinitely many primes!
+É assim: Imagine que alguém diz, ``A lista de primos é finita!'' Então 
+Euclides chega e diz, ``Vamos multiplicar todos esses primos da lista e somar um.
+Vamos chamar esse novo número de $N$.''
+$$
+N=(p_1 \times p_2 \times p_3 \times \ldots \times p_n)+1
+$$
+Euclides continua, ``Este novo número, $N$, não é divisível por nenhum dos
+primos da sua lista. Se você dividir $N$ por qualquer um desses primos, sempre
+terá um resto de 1. Por causa disso, $N$ deve ser um novo número primo ou ser
+divisível por um primo que não estava na sua lista original. Em qualquer um dos
+casos, sua lista inicial não poderia ter contido todos os primos. Bem, acabamos
+de encontrar um novo número que não está na sua lista!'' Esta
+contradição prova que Euclides mostrou que existem infinitos primos!
+
+%For example, suppose one says the list of primes is 2, 3, 5, and 7. Multiply
+%them: $2 \times 3 \times 5 \times 7 = 210$, add one: $210 + 1 = 211$, and now
+%we have a new number that is not divisible by the so-called primes. So, 211 is
+%either prime or divisible by a new prime not in your list. This shows there’s
+%always another prime!
+Por exemplo, suponha que se diga que a lista de primos é 2, 3, 5, e 7.
+Multiplique-os: $2 \times 3 \times 5 \times 7 = 210$, some um: $N = 210 + 1 = 211$,
+e agora temos um novo número que não é divisível pelos chamados primos.
+Portanto, 211 é primo ou divisível por um novo primo que não está na sua lista.
+Isto mostra que há sempre outro primo!
+
+%Primes get rarer as numbers get bigger, but they never run out. The Prime
+%Number Theorem gives a rough count of how many primes are less than a number
+%$x$. It says the number of primes up to $x$ is about $\frac{x}{\ln x}$ (where
+%$\ln x$ is the natural logarithm). For $x=100$, the theorem estimates it's
+%around $\frac{100}{\ln 100} \approx 22$ primes--pretty close to the actual
+%count! There are actually 25 primes (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31,
+%37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97).
+Os primos tornam-se mais raros à medida que os números ficam maiores, mas
+nunca se esgotam. O Teorema do Número Primo dá uma contagem aproximada de
+quantos primos são menores que um número $x$. Ele diz que o número de primos
+até $x$ é cerca de $\frac{x}{\ln x}$ (onde $\ln x$ é o logaritmo natural). Para
+$x=100$, o teorema estima que são cerca de $\frac{100}{\ln 100} \approx 22$
+primos -- muito perto da contagem real! Existem de facto 25 primos (2, 3, 5, 7,
+11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83,
+89, 97).
+
+
+
+
+%%%% figure
+%%%% prime sieve? Sacks_spiral?
+
+
+
+
+
+%\section*{Finding Primes: The Sieve of Eratosthenes}
+\section*{Encontrando Primos: o Crivo de Eratóstenes}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/prime-sieve.png}
+\end{wrapfigure}
+
+
+%A simple way to find primes is the Sieve of Eratosthenes, an ancient Greek
+%method. You list numbers, cross out multiples of each prime, and what's left
+%are primes!
+Uma forma simples de encontrar primos é o Crivo de Eratóstenes, um antigo
+método grego. Você lista números, risca os múltiplos de cada primo, e o que
+sobrar são os primos!
+
+
+%Let's use this method to find the primes up to 20. Start with 2, cross out its
+%multiples (4, 6, 8, ...), then take 3, cross out its multiples (6, 9, 12, ...),
+%and keep going. The leftovers are primes!
+Vamos usar este método para encontrar os primos até 20. Comece com 2, risque os
+seus múltiplos (4, 6, 8, ...), depois pegue o 3, risque os seus múltiplos (6, 9,
+12, ...), e continue. O que sobrar são os primos!
+
+%Start:
+Início:
+\[
+2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 \\
+\]
+%Select 2, and cross out 4, 6, 8, 10, 12, 14, 16, 18, 20:
+Selecione 2, e risque 4, 6, 8, 10, 12, 14, 16, 18, 20:
+\[
+2, 3, \cancel{4}, 5, \cancel{6}, 7, \cancel{8}, 9, \cancel{10}, 11, \cancel{12}, 13, \cancel{14}, 15, \cancel{16}, 17, \cancel{18}, 19, 20 \\
+\]
+%Select 3, and cross out 9, 15:
+Selecione 3, e risque 9, 15:
+\[
+2, 3, \cancel{4}, 5, \cancel{6}, 7, \cancel{8}, \cancel{9}, \cancel{10}, 11, \cancel{12}, 13, \cancel{14}, \cancel{15}, \cancel{16}, 17, \cancel{18}, 19, 20 \\
+\]
+%Select 5, and there is nothing left to cross out.
+Selecione 5, e não há mais nada para riscar.
+
+%The same happens with 7, 11, 13, 17, 19 (nothing left to cross out).
+O mesmo acontece com 7, 11, 13, 17, 19 (nada para riscar).
+
+%Result: (2, 3, 5, 7, 11, 13, 17, 19) is our list of primes up to 20.
+Resultado: (2, 3, 5, 7, 11, 13, 17, 19) é a nossa lista de primos até 20.
+
+
+
+
+
+
+
+
+
+%\section*{Checking if a Number is Prime}
+\section*{Verificando se um Número é Primo}
+
+%How do you know if a number $N$ is prime? A simple way is to check if its only
+%factors are 1 and $N$. A smarter way is to test divisibility by numbers up to
+%$\sqrt{N}$, since any factor larger than that would pair with one smaller.
+%So, we may apply the Sieve of Eratosthenes up to $\sqrt{N}$ and save time!
+Como se sabe se um número $N$ é primo? Uma maneira simples é verificar se os
+seus únicos fatores são 1 e $N$. Uma maneira mais inteligente é testar a
+divisibilidade por números até $\sqrt{N}$, já que qualquer fator maior do que
+isso teria um par com um menor. Assim, podemos aplicar o Crivo de Eratóstenes
+apenas até $\sqrt{N}$ e poupar tempo!
+
+
+%For example, to determine if 131 is prime, we just need to check if any number
+%up to $\sqrt{131} \approx 11.4$ is prime.  So, we just need to check if 2, 3,
+%4, 5, 6, 7, 8, 9, 10 or 11 divide $N$.  By doing that we may conclude that
+%there is no divisors except 1 and 131, so 131 is prime! 
+Por exemplo, para determinar se 131 é primo, só precisamos verificar se algum
+número até $\sqrt{131} \approx 11,4$ é primo. Então, só precisamos verificar se
+2, 3, 4, 5, 6, 7, 8, 9, 10 ou 11 dividem 131. Fazendo isso, podemos concluir
+que não há divisores exceto 1 e 131, então 131 é primo!
+
+
+
+
+
+
+
+
+
+
+%\section*{Primality Testing in the Real World}
+\section*{Teste de Primalidade no Mundo Real}
+
+%Checking if huge numbers are prime (like in cryptography) is tough with simple
+%methods--they're too slow! For a quick guess, the Miller-Rabin test is used.
+%It’s a Monte Carlo algorithm, meaning it uses randomness to get fast answers,
+%like rolling dice to make a good guess, but with a small chance of being wrong.
+%It picks random numbers (called bases) less than $N$ to test if $N$ acts like a
+%prime, not to find factors. If $N$ is prime, it always says ``true''; if $N$ is
+%composite, it says ``false'' at least 75\% of the time. For certainty, like in
+%secure apps, we use Elliptic Curve Primality Proving.
+Verificar se números enormes são primos (como em criptografia) é difícil com
+métodos simples -- eles são muito lentos! Para uma suposição rápida, usa-se o
+teste de Miller-Rabin. É um algoritmo de Monte Carlo, o que significa que usa
+aleatoriedade para obter respostas rápidas, como rolar dados para fazer um bom
+palpite, mas com uma pequena chance de estar errado. Ele escolhe números
+aleatórios (chamados bases) menores que $N$ para testar se $N$ age como um
+primo, não para encontrar fatores. Se $N$ é primo, ele sempre diz ``verdadeiro'';
+se $N$ é composto, ele diz ``falso'' pelo menos 75\% das vezes. Para certeza,
+como em aplicações seguras, usamos a Prova de Primalidade por Curva Elíptica.
+
+
+
+
+
+
+
+
+
+%\section*{Irreducible Polynomials: Primes for Algebra}
+\section*{Polinômios Irredutíveis: Primos para Álgebra}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/irreducicle_polynomial.png}
+\end{wrapfigure}
+
+
+%Just as prime numbers are the indivisible building blocks of integers,
+%\emph{irreducible polynomials} are the ``prime numbers'' of the polynomial
+%world.
+Assim como os números primos são os blocos de construção indivisíveis dos
+números inteiros, os \emph{polinômios irredutíveis} são os ``números primos''
+do mundo dos polinômios. 
+
+%An irreducible polynomial is a non-constant polynomial that cannot be factored
+%into the product of two or more non-constant polynomials with coefficients from
+%a specific set (like rational numbers or real numbers). Think of it this way:
+%if you try to break down an irreducible polynomial into simpler polynomial
+%factors, you'll find it's impossible, much like trying to find whole number
+%factors for a prime number other than 1 and itself.
+Um polinômio irredutível é um polinômio não constante que não pode ser
+fatorado no produto de dois ou mais polinômios não constantes com coeficientes
+de um conjunto específico (como números racionais ou números reais). Pense
+nisso da seguinte forma: se tentar decompor um polinômio irredutível em
+fatores polinomiais mais simples, descobrirá que é impossível, muito parecido
+com tentar encontrar fatores de números inteiros para um número primo que não
+sejam 1 e ele mesmo.
+
+%For example, consider the polynomial $x^2 - 2$. If we're looking for factors
+%with integer coefficients, this polynomial is irreducible. You can't write it
+%as $(ax+b)(cx+d)$ where $a,b,c,d$ are integers. However, if we allow real
+%coefficients, then it can be factored as $(x - \sqrt{2})(x + \sqrt{2})$. The
+%context of the coefficients matters!
+Por exemplo, considere o polinômio $x^2 - 2$. Se estivermos à procura de fatores
+com coeficientes inteiros, este polinômio é irredutível. Não pode-se escrevê-lo
+como $(ax+b)(cx+d)$ onde $a,b,c,d$ são inteiros. No entanto, se permitirmos
+coeficientes reais, então ele pode ser fatorado como $(x - \sqrt{2})(x + \sqrt{2})$.
+O contexto dos coeficientes importa!
+
+%Irreducible polynomials are crucial in various advanced areas of mathematics
+%and computer science, especially because they are used to create finite fields.
+Polinômios irredutíveis são cruciais em várias áreas avançadas da matemática e
+da ciência da computação, especialmente porque são usados para criar corpos
+finitos.
+
+%Imagine a special number system where you only have a limited, finite number of
+%elements, and all your regular arithmetic operations (like adding, subtracting,
+%multiplying, and dividing) always result in a number that stays within that
+%set. Irreducible polynomials are the key to constructing these ``finite fields,''
+%which provide the mathematical foundation for Cryptography and Error Detection
+%and Correction.
+Imagine um sistema numérico especial onde você só tem um número limitado e
+finito de elementos, e todas as suas operações aritméticas regulares (como
+adição, subtração, multiplicação e divisão) sempre resultam num elemento que
+permanece dentro desse conjunto. Os polinômios irredutíveis são a chave para
+construir estes ``corpos finitos'', que fornecem a base matemática para a
+Criptografia e a Deteção e Correção de Erros.
+
+%Cryptography is the science of secure communication, protecting information
+%from unauthorized access. These secure mathematical environments are essential
+%for technologies that secure everything from your online banking to your
+%private messages and online games.
+A criptografia é a ciência da comunicação segura, protegendo informações de
+acesso não autorizado. Estes ambientes matemáticos seguros são essenciais para
+tecnologias que protegem tudo, desde o seu banco online até as suas mensagens
+privadas e jogos online.
+
+%Error Detection and Correction involves methods to identify and fix errors that
+%occur during data transmission or storage. Finite fields, built using
+%irreducible polynomials, allow us to add special ``check bits'' to data. This
+%redundancy enables systems to not only detect if an error has occurred but
+%often to correct it automatically, ensuring your information remains accurate,
+%like with QR codes that can still be scanned even if partially damaged!
+A Deteção e Correção de Erros envolve métodos para identificar e corrigir erros
+que ocorrem durante a transmissão ou armazenamento de dados. Os corpos finitos,
+construídos usando polinômios irredutíveis, permitem-nos adicionar ``bits de
+verificação'' especiais aos dados. Esta redundância permite que os sistemas não
+apenas detetem se ocorreu um erro, mas muitas vezes o corrijam
+automaticamente, garantindo que a sua informação permaneça precisa, como com
+os códigos QR que ainda podem ser lidos mesmo que parcialmente danificados!
+
+
+
+
+
+
+
+%\section*{Why Primes Matter}
+\section*{Por que isso importa}
+
+%Primes are everywhere--from securing your online chats to solving math puzzles. They're like the atoms that build numbers, and their infinite nature keeps mathematicians hunting for more. Next time you play a game or send a message, think about the primes keeping it safe!
+Os primos estão em todo o lado -- desde proteger os seus chats online até
+resolver quebra-cabeças matemáticos. Eles são como os átomos que constroem os
+números, e a sua natureza infinita mantém os matemáticos à procura de mais. Da
+próxima vez que jogar um jogo ou enviar uma mensagem, pense nos primos que a
+mantêm segura!

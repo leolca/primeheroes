@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+    % Draw grid
+    \draw[help lines, dashed, gray!50] (0,0) grid (6,8); % Adjusted grid size to encompass points
+
+    % Draw x-axis
+    \draw[->] (0,0) -- (6,0) node[right] {$x$};
+    % Draw y-axis
+    \draw[->] (0,0) -- (0,8) node[above] {$y$};
+
+    % Mark points on x-axis
+    \foreach \x in {1,2,3,4,5}
+        \draw (\x,0.1) -- (\x,-0.1) node[below] {$\x$};
+    % Mark points on y-axis
+    \foreach \y in {1,2,3,4,5,6,7}
+        \draw (0.1,\y) -- (-0.1,\y) node[left] {$\y$};
+
+    % Draw point (2,3)
+    \filldraw[blue] (2,3) circle (2pt) node[below left, fill=white, inner sep=1pt, yshift=-5pt] {$(x_1,y_1)=(2,3)$};
+    % Draw point (5,7)
+    \filldraw[red] (5,7) circle (2pt) node[above, fill=white] {$(x_2,y_2)=(5,7)$};
+
+    % Path 1 (blue) - Right then Up
+    \draw[line width=2pt, blue!70!white] (2,3) -- (4,3) -- (4,4) -- (5,4) -- (5,7);
+    % Path 2 (green) - Up then Right
+    \draw[line width=2pt, green!70!white] (2,3) -- (2,7) -- (5,7);
+    % Path 3 (orange) - Mixed
+    \draw[line width=2pt, orange!70!white] (2,3) -- (3,3) -- (3,5) -- (5,5) -- (5,7);
+
+\end{tikzpicture}

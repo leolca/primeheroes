@@ -1,0 +1,100 @@
+\begin{figure}[htbp]
+    \centering
+    % --- 4x4 Grid (Subfigure A) ---
+    \begin{subfigure}[b]{0.15\textwidth} % Adjust width as needed
+        \centering
+        \begin{tikzpicture}
+            % Define the radius of the circles
+            \def\radius{0.2}
+            % Loop to create the 4x4 grid of circles
+            \foreach \row in {0,1,2,3} {
+                \foreach \col in {0,1,2,3} {
+                    % Calculate x and y coordinates
+                    \pgfmathsetmacro{\x}{\col * 0.5}
+                    \pgfmathsetmacro{\y}{-\row * 0.5}
+
+                    % Determine fill color based on position for the 4x4 pattern
+                    % This pattern has (3-row) black circles in each row
+                    \pgfmathsetmacro{\blackcount}{3 - \row}
+                    \ifnum \col < \blackcount
+                        \fill[black] (\x,\y) circle (\radius);
+                    \else
+                        \fill[white] (\x,\y) circle (\radius);
+                    \fi
+
+                    % Draw the circle outline
+                    \draw (\x,\y) circle (\radius);
+                }
+            }
+        \end{tikzpicture}
+        \caption{$6 + 10 = 16$}
+        \label{fig-triangular-sum1}
+    \end{subfigure}
+    \qquad
+    % --- 5x5 Grid (Subfigure B) ---
+    \begin{subfigure}[b]{0.2\textwidth} % Adjust width as needed
+        \centering
+        \begin{tikzpicture}
+            % Define the radius of the circles
+            \def\radius{0.2}
+
+            % Loop to create the 5x5 grid of circles
+            \foreach \row in {0,1,2,3,4} {
+                \foreach \col in {0,1,2,3,4} {
+                    % Calculate x and y coordinates
+                    \pgfmathsetmacro{\x}{\col * 0.5}
+                    \pgfmathsetmacro{\y}{-\row * 0.5}
+
+                    % Determine fill color based on position for the 5x5 pattern
+                    % This pattern has (4-row) black circles in each row
+                    \pgfmathsetmacro{\blackcount}{4 - \row}
+                    \ifnum \col < \blackcount
+                        \fill[black] (\x,\y) circle (\radius);
+                    \else
+                        \fill[white] (\x,\y) circle (\radius);
+                    \fi
+
+                    % Draw the circle outline
+                    \draw (\x,\y) circle (\radius);
+                }
+            }
+        \end{tikzpicture}
+        \caption{$10 + 15 = 25$}
+        \label{fig-triangular-sum2}
+    \end{subfigure}
+    \qquad
+    % --- 6x6 Grid (Subfigure C) ---
+    \begin{subfigure}[b]{0.2\textwidth} % Adjust width as needed
+        \centering
+        \begin{tikzpicture}
+            % Define the radius of the circles
+            \def\radius{0.2}
+
+            % Loop to create the 6x6 grid of circles
+            \foreach \row in {0,1,2,3,4,5} {
+                \foreach \col in {0,1,2,3,4,5} {
+                    % Calculate x and y coordinates
+                    \pgfmathsetmacro{\x}{\col * 0.5}
+                    \pgfmathsetmacro{\y}{-\row * 0.5}
+
+                    % Determine fill color based on position for the 6x6 pattern
+                    % This pattern has (5-row) black circles in each row
+                    \pgfmathsetmacro{\blackcount}{5 - \row}
+                    \ifnum \col < \blackcount
+                        \fill[black] (\x,\y) circle (\radius);
+                    \else
+                        \fill[white] (\x,\y) circle (\radius);
+                    \fi
+
+                    % Draw the circle outline
+                    \draw (\x,\y) circle (\radius);
+                }
+            }
+        \end{tikzpicture}
+        \caption{$15 + 21 = 36$}
+        \label{fig-triangular-sum3}
+    \end{subfigure}
+    \caption{Soma de dois números triangulares consecutivos formando um número quadrado}
+    \label{fig:squarednumbers}
+\end{figure}
+

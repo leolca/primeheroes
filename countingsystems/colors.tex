@@ -1,0 +1,88 @@
+% Define the 16 HTML colors using their hex values
+\definecolor{aqua}{HTML}{00FFFF}
+\definecolor{black}{HTML}{000000}
+\definecolor{blue}{HTML}{0000FF}
+\definecolor{fuchsia}{HTML}{FF00FF}
+\definecolor{gray}{HTML}{808080}
+\definecolor{green}{HTML}{008000}
+\definecolor{lime}{HTML}{00FF00}
+\definecolor{maroon}{HTML}{800000}
+\definecolor{navy}{HTML}{000080}
+\definecolor{olive}{HTML}{808000}
+\definecolor{purple}{HTML}{800080}
+\definecolor{red}{HTML}{FF0000}
+\definecolor{silver}{HTML}{C0C0C0}
+\definecolor{teal}{HTML}{008080}
+\definecolor{white}{HTML}{FFFFFF}
+\definecolor{yellow}{HTML}{FFFF00}
+
+% Custom command to draw a single color block with RGB composition
+% Arguments: #1=x-position, #2=y-position, #3=color name, #4=hex code, #5=R value (0-255), #6=G value (0-255), #7=B value (0-255)
+\newcommand{\drawColorBlock}[7]{
+    \begin{scope}[shift={(#1,#2)}]
+        % Circle at the top
+        \draw[thick, fill=#3] (0, 1.5) circle (0.25);
+        \draw[thick, draw=black] (0, 1.5) circle (0.25); % Black outline
+
+        % --- RGB Composition Bars ---
+        % Base rectangle outline for the composition bars
+        \draw[thick, draw=black] (-0.75, 0) rectangle (0.75, 1.15);
+
+        % Max height for bars
+        \pgfmathsetmacro{\maxbarheight}{1.15}
+        % Width for each bar
+        \pgfmathsetmacro{\barwidth}{1.5/3}
+
+        % Red bar
+        \pgfmathsetmacro{\redheight}{#5/255 * \maxbarheight}
+        \fill[red!80!black] (-0.75, 0) rectangle (-0.75 + \barwidth, \redheight);
+        \draw[thick, red!80!black] (-0.75, 0) rectangle (-0.75 + \barwidth, \redheight); % Outline for red bar
+
+        % Green bar
+        \pgfmathsetmacro{\greenheight}{#6/255 * \maxbarheight}
+        \fill[lime!80!black] (-0.75 + \barwidth, 0) rectangle (-0.75 + 2*\barwidth, \greenheight);
+        \draw[thick, lime!80!black] (-0.75 + \barwidth, 0) rectangle (-0.75 + 2*\barwidth, \greenheight); % Outline for green bar
+
+        % Blue bar
+        \pgfmathsetmacro{\blueheight}{#7/255 * \maxbarheight}
+        \fill[blue!80!black] (-0.75 + 2*\barwidth, 0) rectangle (0.75, \blueheight);
+        \draw[thick, blue!80!black] (-0.75 + 2*\barwidth, 0) rectangle (0.75, \blueheight); % Outline for blue bar
+
+        % Hex code text
+        \node[below=0.1cm] at (0, 0) {\texttt{#4}};
+
+        % Color name text
+        \node[below=0.5cm] at (0, 0) {#3};
+    \end{scope}
+}
+
+\begin{tikzpicture}
+    % Define grid spacing
+    \def\colspacing{3}
+    \def\rowspacing{3}
+
+    % Row 1
+    \drawColorBlock{0*\colspacing}{0*\rowspacing}{black}{\#000000}{0}{0}{0}
+    \drawColorBlock{1*\colspacing}{0*\rowspacing}{white}{\#FFFFFF}{255}{255}{255}
+    \drawColorBlock{2*\colspacing}{0*\rowspacing}{gray}{\#808080}{128}{128}{128}
+    \drawColorBlock{3*\colspacing}{0*\rowspacing}{silver}{\#C0C0C0}{192}{192}{192}
+
+    % Row 2
+    \drawColorBlock{0*\colspacing}{-1*\rowspacing}{red}{\#FF0000}{255}{0}{0}
+    \drawColorBlock{1*\colspacing}{-1*\rowspacing}{maroon}{\#800000}{128}{0}{0}
+    \drawColorBlock{2*\colspacing}{-1*\rowspacing}{yellow}{\#FFFF00}{255}{255}{0}
+    \drawColorBlock{3*\colspacing}{-1*\rowspacing}{olive}{\#808000}{128}{128}{0}
+
+    % Row 3
+    \drawColorBlock{0*\colspacing}{-2*\rowspacing}{lime}{\#00FF00}{0}{255}{0}
+    \drawColorBlock{1*\colspacing}{-2*\rowspacing}{green}{\#008000}{0}{128}{0}
+    \drawColorBlock{2*\colspacing}{-2*\rowspacing}{aqua}{\#00FFFF}{0}{255}{255}
+    \drawColorBlock{3*\colspacing}{-2*\rowspacing}{teal}{\#008080}{0}{128}{128}
+
+    % Row 4
+    \drawColorBlock{0*\colspacing}{-3*\rowspacing}{blue}{\#0000FF}{0}{0}{255}
+    \drawColorBlock{1*\colspacing}{-3*\rowspacing}{navy}{\#000080}{0}{0}{128}
+    \drawColorBlock{2*\colspacing}{-3*\rowspacing}{fuchsia}{\#FF00FF}{255}{0}{255}
+    \drawColorBlock{3*\colspacing}{-3*\rowspacing}{purple}{\#800080}{128}{0}{128}
+
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+**Sketch: Alice and Bob Learn About Different Ways to Measure Distance**  
+
+**[Panel 1: Alice and Bob are sitting on a park bench with a map spread out between them. They're marking points on the map—one labeled "Alice's Home" and the other "Bob's Home."]**  
+**Alice:** "Okay, let's calculate the distance between our homes using what we learned in class: the Euclidean distance."  
+**Bob:** "Sure! Your home is at (3, 4), and mine is at (7, 8). Using the formula, the distance is \(\sqrt{(7-3)^2 + (8-4)^2} = \sqrt{16 + 16} = \sqrt{32}\)."  
+**Alice:** "Great! But... there’s a problem. We can’t just cut through the middle of the block!"  
+
+**[Panel 2: Alice draws a path on the map showing the route they’d actually have to take along the streets, zig-zagging between intersections.]**  
+**Bob:** "Oh no! That’s totally different. How do we calculate the distance for this kind of path?"  
+**Alice:** "We could just add up the number of blocks we have to walk. That’s what really matters, right?"  
+
+**[Panel 3: Their teacher overhears and joins the conversation, smiling.]**  
+**Teacher:** "Exactly, Alice! That’s called the Manhattan distance, or taxicab distance. It’s perfect for measuring distances in a grid-like city. Instead of calculating the straight-line distance, you just add up the differences in the x and y coordinates."  
+**Bob:** "So, for our homes, it would be \(|7-3| + |8-4| = 4 + 4 = 8 blocks. That’s so much more realistic!"  
+
+**[Panel 4: The teacher points to the map and continues explaining.]**  
+**Teacher:** "There are many other ways to measure distances, depending on the problem. For example, in text processing, we use the minimal edit distance. It measures how many operations—like inserting, deleting, or substituting a character—it takes to turn one word into another."  
+**Alice:** "Oh! So that’s how spellcheckers suggest similar words when I type something wrong?"  
+**Teacher:** "Exactly! And there’s also the cosine similarity, which compares angles between vectors in high-dimensional spaces, useful for finding similar documents or songs."  
+
+**[Panel 5: Bob starts listing examples while scribbling on the map.]**  
+**Bob:** "So, Euclidean distance is good for shortest paths, Manhattan distance is for city blocks, and edit distance is for words. What else?"  
+**Teacher:** "There’s the Chebyshev distance, which measures the maximum difference in any direction. It’s useful in chess to calculate how a king moves on the board. And in science, we use Mahalanobis distance for analyzing statistical data."  
+**Alice:** "Wow, there’s a whole universe of distances out there!"  
+
+**[Panel 6: Alice and Bob are back at their desks, drawing graphs and solving problems with different distances.]**  
+**Alice:** "This is so cool! Every type of distance has its own use case, just like tools in a toolbox."  
+**Bob:** "I wonder how many more kinds of distances we’ll encounter in the future. The possibilities seem endless!"  
+
+**[Panel 7: Zoom out to show Alice and Bob immersed in their work, with their teacher smiling proudly in the background.]**  
+**Narrator:** "As Alice and Bob explore the many ways to measure distance, they learn how math adapts to solve problems in the real world, from walking city blocks to editing text and beyond."

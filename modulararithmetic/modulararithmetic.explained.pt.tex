@@ -1,0 +1,310 @@
+\epigraph{``Uma ideia brilhante veio à cabeça de Alice. `É por isso que há tantas coisas de chá espalhadas por aqui?', ela perguntou.
+
+`Sim, é por isso', disse o Chapeleiro com um suspiro: `É sempre hora do chá, e não temos tempo para lavar a louça nesse meio tempo.'
+
+`Então vocês continuam andando em círculos, eu suponho?', disse Alice.
+
+`Exatamente', disse o Chapeleiro: `à medida que as coisas vão sendo usadas.'
+
+`Mas o que acontece quando vocês voltam para o começo de novo?', Alice se aventurou a perguntar.''}{Lewis Carroll, \textit{Alice no País das Maravilhas}}
+
+
+
+%Ever wondered why 14 o'clock becomes 2 on a standard 12-hour clock, or why if
+%it's currently 10 AM, 5 hours from now it will be 3 PM? It is
+%\emph{modular arithmetic}, a fascinating branch of mathematics where numbers
+%``wrap around'' after reaching a certain value.
+Já se perguntou por que 14 horas se tornam 2 em um relógio de 12 horas, ou por que se
+agora são 10 da manhã, daqui a 5 horas serão 3 da tarde? Isso é
+\emph{aritmética modular}, um ramo fascinante da matemática onde os números
+``dão a volta'' depois de atingir um certo valor. 
+
+%This concept was formally introduced by the brilliant mathematician Carl
+%Friedrich Gauss in 1801. At its core, modular arithmetic is all about
+%\emph{remainders} when you divide one number by another. These patterns might
+%seem simple, but they're incredibly powerful, secretly powering everything from
+%how we tell time to how our computers keep information secure.
+Este conceito foi formalmente introduzido pelo brilhante matemático Carl
+Friedrich Gauss em 1801. Na sua essência, a aritmética modular é sobre os
+\emph{restos} quando se divide um número por outro. Estes padrões podem
+parecer simples, mas são incrivelmente impactantes, alimentando secretamente tudo,
+desde como vemos as horas até como os nossos computadores mantêm as
+informações seguras.
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{modulararithmetic/modulararithmetic.pt.pdf}
+
+
+%\section*{The Clock Code: Basics of Modulo}
+\section*{O Código do Relógio: noções básicas de módulo}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/hyperbolic.png}
+% https://en.wikipedia.org/wiki/File:Hyperbolic_domains_642.png
+\caption{
+O mosaico hiperbólico triangular (6,4,2), que inspirou a obra Circle Limit III de Escher, apresenta formas que se repetem infinitamente dentro de um espaço finito. Esse fenômeno reflete o conceito de números `dando a volta', onde os valores se repetem por uma faixa limitada, criando uma sensação de infinitude e continuidade.}
+\end{wrapfigure}
+
+%Let's break down how this ``clock arithmetic'' actually works. In modular
+%arithmetic, we're always working with respect to a \emph{modulus}, which is a
+%specific number that defines our ``loop.'' We write this relationship using a
+%special symbol: if two numbers, say $a$ and $b$, have the same remainder when
+%divided by a modulus $m$, we say they are \emph{congruent modulo $m$}. This
+%is written as $a \equiv b \pmod{m}$.
+Vamos analisar como esta ``aritmética do relógio'' realmente funciona. 
+Na aritmética modular, estamos sempre trabalhando em relação a um \emph{módulo},
+que é um número específico que define o nosso ``loop''. Escrevemos esta relação
+usando um símbolo especial: se dois números, digamos $a$ e $b$, têm o mesmo
+resto quando divididos por um módulo $m$, dizemos que eles são \emph{congruentes
+módulo m}. Isto é escrito como $a \equiv b \pmod{m}$.
+
+%Think of it like this: if you have a 12-hour clock, your modulus is 12.
+Pense assim: se tiver um relógio de 12 horas, o seu módulo é 12.
+\begin{itemize}
+
+%    \item When you say ``14 o'clock becomes 2 o'clock,'' what you're really
+%doing is finding the remainder when 14 is divided by 12. Since $14 = 1 \times
+%12 + 2$, the remainder is 2. So, $14 \equiv 2 \pmod{12}$.
+    \item Quando se diz que ``14 horas se tornam 2 horas'', o que se está
+realmente fazendo é encontrar o resto quando 14 é dividido por 12. Como $14 = 1 \times 12 + 2$, o resto é 2. Portanto, $14 \equiv 2 \pmod{12}$.
+
+%    \item If it's 9 o'clock and you add 7 hours, you get 16 o'clock. On a
+%12-hour clock, 16 becomes 4 because $16 = 1 \times 12 + 4$. So, $9 + 7 = 16
+%\equiv 4 \pmod{12}$.
+    \item Se são 9 horas e se adicionam 7 horas, obtém-se 16 horas. Num relógio
+de 12 horas, 16 torna-se 4 porque $16 = 1 \times 12 + 4$. Portanto, 9$9 + 7 = 16+\equiv 4 \pmod{12}$.
+
+\end{itemize}
+
+%These remainders are called \emph{residues}. The set of possible residues for
+%a modulus $m$ will always be the numbers from 0 to $m-1$. For our 12-hour
+%clock, the residues are 0, 1, 2, ..., 11. Understanding residues is key to
+%unlocking the power of modular arithmetic!
+Estes restos são chamados de \emph{resíduos}. O conjunto de resíduos possíveis
+para um módulo $m$ será sempre os números de 0 a $m−1$. Para o nosso relógio de
+12 horas, os resíduos são 0, 1, 2, ..., 11. Compreender os resíduos é a chave para
+desbloquear o poder da aritmética modular!
+
+
+%\section*{Stepping Through Cycles}
+\section*{Caminhando por Ciclos}
+
+%Modular arithmetic isn't just about remainders; it's also about creating
+%fascinating number structures called \emph{cyclic groups}. Imagine a group of
+%numbers where you can start at one number and, by repeatedly applying an
+%operation (like addition, but modulo $m$), you can reach every other number in
+%the group before eventually looping back to where you started. That ``starting''
+%number is called a \emph{generator} of the group.
+A aritmética modular não é apenas sobre restos; é também sobre a criação de
+fascinantes estruturas numéricas chamadas \emph{grupos cíclicos}. Imagine um
+grupo de números onde se pode começar num número e, aplicando repetidamente uma
+operação (como a adição, mas módulo $m$), pode-se alcançar todos os outros
+números do grupo antes de eventualmente voltar ao ponto de partida. Esse número
+``inicial'' é chamado de \emph{gerador} do grupo.
+
+%The set of integers modulo $n$, denoted as $\mathbb{Z}_n$, forms a cyclic group under addition modulo $n$.
+%Let's look at our clock example: $\mathbb{Z}_{12}$. The elements are $\{0, 1, 2, \dots, 11\}$.
+%If you start at $1$ and keep adding $1 \pmod{12}$:
+%$1 \to 1+1=2 \to 2+1=3 \to \dots \to 11+1 \equiv 0 \pmod{12}$.
+%You can generate all numbers from $0$ to $11$. So, $1$ is a generator of $\mathbb{Z}_{12}$. What about other numbers?
+%Try starting at $5$:
+%$5 \to 5+5 \equiv 10 \to 10+5 \equiv 3 \to 3+5 \equiv 8 \to 8+5 \equiv 1 \to 1+5 \equiv 6 \to 6+5 \equiv 11 \to 11+5 \equiv 4 \to 4+5 \equiv 9 \to 9+5 \equiv 2 \to 2+5 \equiv 7 \to 7+5 \equiv 0 \pmod{12}$.
+%Wow! $5$ is also a generator of $\mathbb{Z}_{12}$! Not all numbers are generators. For example, if you start at $2$:
+%$2 \to 4 \to 6 \to 8 \to 10 \to 0 \to 2 \dots$. You only get even numbers!
+
+O conjunto de inteiros módulo $n$, denotado como $\mathbb{Z}_n$, forma um grupo
+cíclico sob adição módulo $n$. Vejamos o nosso exemplo do relógio: $\mathbb{Z}_{12}$.
+Os elementos são $\{0, 1, 2, \dots, 11\}$. Ao se começar em $1$ e continuar a
+adicionar $1 \pmod{12}$:
+$1 \to 1+1=2 \to 2+1=3 \to \dots \to 11+1 \equiv 0 \pmod{12}$.
+Pode-se gerar todos os números de $0$ a $11$. Portanto, $1$ é um
+gerador de $\mathbb{Z}_{12}$. E quanto a outros números? Tente começar em 5:
+$5 \to 5+5 \equiv 10 \to 10+5 \equiv 3 \to 3+5 \equiv 8 \to 8+5 \equiv 1 \to 1+5 \equiv 6 \to 6+5 \equiv 11 \to 11+5 \equiv 4 \to 4+5 \equiv 9 \to 9+5 \equiv 2 \to 2+5 \equiv 7 \to 7+5 \equiv 0 \pmod{12}$.
+Uau! $5$ também é um gerador de $\mathbb{Z}_{12}$! 
+Nem todos os números são geradores. Por exemplo, ao se começar em $2$: 
+$2 \to 4 \to 6 \to 8 \to 10 \to 0 \to 2 \dots$. Só se obtêm os números pares!
+
+
+%Another great example is the days of the week, which can be thought of as
+%$\mathbb{Z}_7$, with elements $\{0, 1, 2, 3, 4, 5, 6\}$ (e.g., 0 for Sunday, 1
+%for Monday, etc.). If today is Monday (1), and you want to know what day it
+%will be in 3 days, it's $1+3=4$ (Thursday). If you want to know what day it
+%will be in 10 days, it's $1+10 = 11 \equiv 4 \pmod{7}$ (Thursday).
+Outro ótimo exemplo são os dias da semana, que podem ser pensados como
+$\mathbb{Z}_7$, com elementos $\{0, 1, 2, 3, 4, 5, 6\}$ (por exemplo, 0 para
+domingo, 1 para segunda-feira, etc.). Se hoje é segunda-feira (1), e se
+quiser saber que dia será daqui a 3 dias, é $1+3=4$ (quinta-feira). Se quiser
+saber que dia será daqui a 10 dias, é $1+10 = 11 \equiv 4 \pmod{7}$
+(quinta-feira).
+
+%In $\mathbb{Z}_7$, every non-zero element is actually a generator! For
+%instance, start with $1$: $1, 2, 3, 4, 5, 6, 0$. (Generates all elements) Start
+%with $2$: $2, 4, 6, 1, 3, 5, 0$. (Generates all elements) This is a special
+%property: when the modulus $n$ is a prime number, every non-zero element in
+%$\mathbb{Z}_n$ is a generator. This means you can pick any non-zero number,
+%repeatedly add it to itself (modulo $n$), and you will ``visit'' every other
+%number in the group before returning to zero.
+Em $\mathbb{Z}_7$, cada elemento não nulo é na verdade um gerador! Por exemplo,
+comece com $1$: 1, 2, 3, 4, 5, 6, 0. (Gera todos os elementos) Comece com
+$2$: 2, 4, 6, 1, 3, 5, 0. (Gera todos os elementos) Esta é uma propriedade
+especial: quando o módulo $n$ é um número primo, cada elemento não nulo em
+$\mathbb{Z}_n$ é um gerador. Isso significa que se pode escolher qualquer número
+não nulo, adicioná-lo repetidamente a si mesmo (módulo $n$), e irá-se
+``visitar'' todos os outros números do grupo antes de regressar ao zero.
+
+%This ``generator'' property is incredibly important in advanced applications of modular arithmetic, especially in:
+Esta propriedade de ``gerador'' é incrivelmente importante em aplicações avançadas da aritmética modular, especialmente em:
+\begin{itemize}
+%    \item Cryptography: Many modern encryption schemes, like those used to
+%secure your online banking, rely on the difficulty of finding generators or
+%determining how many times a generator needs to be added to itself to reach a
+%specific number in large cyclic groups. The fact that certain elements can
+%``generate'' the entire group provides the underlying structure for these
+%secure systems.
+    \item Criptografia: Muitos esquemas de encriptação modernos, como os usados
+para proteger o seu banco online, dependem da dificuldade de encontrar
+geradores ou de determinar quantas vezes um gerador precisa de ser adicionado a
+si mesmo para alcançar um número específico em grandes grupos cíclicos. O facto
+de certos elementos poderem ``gerar'' todo o grupo fornece a estrutura
+subjacente para estes sistemas seguros.
+
+%    \item Error Detection and Correction: Concepts related to cyclic groups and
+%their generators are fundamental to designing powerful error-detecting codes,
+%such as Cyclic Redundancy Checks (CRCs) used in networking and storage, and
+%even more complex error-correcting codes. These codes add ``redundant''
+%information based on the cyclic properties of the data, allowing systems to
+%detect and even fix errors that occur during transmission or storage. The ISBN
+%check digit, for example, is a simpler form of error detection that leverages
+%modular arithmetic.
+    \item Deteção e Correção de Erros: Conceitos relacionados com grupos
+cíclicos e seus geradores são fundamentais para conceber códigos de
+deteção de erros, como as Verificações de Redundância Cíclica (CRCs) usadas em
+redes e armazenamento, e até códigos de correção de erros mais complexos. Estes
+códigos adicionam informações ``redundantes'' com base nas propriedades cíclicas
+dos dados, permitindo que os sistemas detetem e até corrijam erros que ocorrem
+durante a transmissão ou armazenamento. O dígito de verificação ISBN, por
+exemplo, é uma forma mais simples de deteção de erros que se baseia na
+aritmética modular.
+\end{itemize}
+
+
+
+%\section*{Applications}
+\section*{Aplicações}
+
+%Modular arithmetic isn't just a cool math trick; it's a fundamental concept
+%with tons of real-world uses. Here are just a few examples of how it's used
+%every day:
+A aritmética modular não é apenas um truque de matemática legal; é um conceito
+fundamental com uma grande variedade de usos no mundo real. Aqui estão apenas alguns
+exemplos de como é usada todos os dias:
+
+\begin{itemize}
+%\subsection*{Time Calculation}
+%We already touched on this! Whether you're
+%converting 24-hour time to 12-hour time, figuring out what day of the week a
+%future date will be, or even calculating time zones, modular arithmetic is at
+%play.
+\item Cálculo de Tempo:
+Já abordámos isto! Quer se esteja a converter a hora de 24 horas para 12 horas,
+a descobrir o dia da semana de uma data futura, ou mesmo a calcular fusos
+horários, a aritmética modular está em ação.
+
+%\subsection*{Cryptography (Secret Codes)}
+%This is one of the most important
+%applications! Modular arithmetic is the backbone of modern encryption methods
+%that keep your online communications, banking, and personal information secure.
+%For example, the famous \emph{RSA algorithm}, which protects countless
+%transactions on the internet, relies heavily on modular exponentiation
+%(calculating $a^e \pmod{n}$). Without modular arithmetic, our digital world
+%would be far less safe.
+\item Criptografia (Códigos Secretos):
+Esta é uma das aplicações mais importantes! A aritmética modular é a espinha
+dorsal dos métodos de encriptação modernos que mantêm seguras as suas
+comunicações online, operações bancárias e informações pessoais. Por exemplo, o
+famoso \emph{algoritmo RSA}, que protege inúmeras transações na internet,
+baseia-se fortemente na exponenciação modular (calcular $a^e \pmod{n}$). Sem a
+aritmética modular, o nosso mundo digital seria muito menos seguro.
+
+
+%\subsection*{Error Detection and Correction (Coding Theory)}
+%Ever wondered how
+%your computer knows when a file download is corrupted or how barcodes are
+%checked? Systems like \emph{ISBN (International Standard Book Number)} or
+%credit card validation numbers use modular arithmetic to ensure the numbers are
+%valid. A single incorrect digit will be flagged because the sum of its digits
+%(with specific weights) modulo 11 (or another number) won't match the check
+%digit. This helps identify errors quickly and efficiently.
+
+\item Deteção e Correção de Erros (Teoria da Codificação):
+Já se perguntou como o seu computador sabe quando um download de um arquivo está
+corrompido ou como os códigos de barras são verificados? Sistemas como o
+\emph{ISBN (International Standard Book Number)} ou os números de validação de
+cartões de crédito usam a aritmética modular para garantir que os números são
+válidos. Um único dígito incorreto será sinalizado porque a soma dos seus
+dígitos (com pesos específicos) módulo 11 (ou outro número) não corresponderá
+ao dígito de verificação. Isso ajuda a identificar erros de forma rápida e
+eficiente.
+
+%\subsection*{Computer Science}
+%Beyond cryptography and error checking, modular
+%arithmetic is crucial in computer algorithms for tasks like hashing (organizing
+%data), generating pseudo-random numbers, and even creating graphical patterns.
+\item Ciência da Computação:
+Para além da criptografia e da verificação de erros, a aritmética modular é
+crucial em algoritmos de computador para tarefas como hashing (organização de
+dados), geração de números pseudo-aleatórios e até a criação de padrões
+gráficos.
+
+
+%\subsection*{Games and Puzzles}
+%Many games, especially those with repeating
+%patterns or board movements that loop, use modular arithmetic. Think about
+%board games where you move a certain number of spaces, and if you go past the
+%end, you loop back to the beginning.
+\item Jogos e Quebra-cabeças:
+Muitos jogos, especialmente aqueles com padrões repetitivos ou movimentos de
+tabuleiro que dão a volta, usam a aritmética modular. Pense em jogos de
+tabuleiro onde se move um certo número de espaços, e se passar do fim, volta-se
+ao início.
+
+%\subsection*{Music Theory}
+%Believe it or not, modular arithmetic even explains
+%musical harmony! An octave in music is divided into 12 semitones. When you go
+%up or down an octave, you're essentially adding or subtracting 12 semitones,
+%bringing you back to the ``same'' note but at a higher or lower pitch. This is an
+%example of modulo 12 in action!
+\item Teoria da Música:
+Acredite ou não, a aritmética modular até explica a harmonia musical! Uma
+oitava na música é dividida em 12 semitons. Quando se sobe ou desce uma oitava,
+está-se essencialmente adicionando ou subtraindo 12 semitons, trazendo-nos de
+volta à ``mesma'' nota, mas num tom mais alto ou mais baixo. Este é um exemplo
+de módulo 12 em ação! Veja um pouco mais na página \pageref{sec-dozensystem}.
+
+\end{itemize}
+
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Modular arithmetic might seem like an abstract concept, but as you can see,
+%it's incredibly practical and pervasive. It's the secret ingredient that
+%unlocks everything from time-telling tricks and creating secret codes to
+%ensuring your digital data is accurate and even understanding the structure of
+%music. By understanding modular arithmetic, you gain a powerful tool for
+%thinking about numbers in a new way and appreciating the hidden mathematical
+%structures all around us.
+
+A aritmética modular pode parecer um conceito abstrato, mas como se pode ver, é
+incrivelmente prática e omnipresente. É o ingrediente secreto que permite tudo,
+desde truques de relógio e a criação de códigos secretos, até garantir que os
+seus dados digitais estão corretos e até mesmo compreender a estrutura da
+música. Ao compreender a aritmética modular, ganha-se uma ferramenta poderosa
+para pensar sobre os números de uma nova maneira e apreciar as estruturas
+matemáticas escondidas à nossa volta.

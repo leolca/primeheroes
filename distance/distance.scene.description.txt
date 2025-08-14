@@ -1,0 +1,57 @@
+Comic Style description:
+Use clear, precise lines that define his characters and environments. Use line economy effectively to convey emotion and form without excessive detail, making pages easy to read and visually appealing. Use a sense of realism in their proportions and expressions. Use a classic style, timelessness, to make stories resonate across different eras. While not striving for realism, the art should includes a good level of detail in the characters' clothing, hair, and even background elements. 
+
+Alice character description:
+Alice, a 12-year-old girl, has long, wavy brown hair that often seems to have a mind of its own. Her fair skin and bushy brown eyebrows frame bright brown eyes that miss nothing. She's of average height for her age, and today she's wearing a simple white shirt with a twirly blue A-line midi skirt. Even at 12, she often stands with a slightly bossy posture and a determined expression, as if she's always ready to take charge.
+
+Bob character description:
+Bob, who is also 12 years old, has blond hair that often falls into his eyes, just above his large, round glasses. His fair skin is dotted with freckles, and his blue eyes hold a curious glint. He's tall and lanky for his age, with a slightly gangly, awkward demeanor that makes him seem like he hasn't quite grown into his limbs yet. Today, he's wearing a simple white shirt and dark blue pants.
+
+Scene description:
+Alice and Bob are seated on a bench, a well-worn map spread open directly between them. Behind them, a sturdy brick wall rises. Alice's finger is firmly placed on a spot, her eyes wide with excitement and a bright smile on her face as she points. Bob, by contrast, leans in with a serious expression, his gaze fixed intently on the map, absorbing every detail of what she's showing him.
+
+
+
+
+
+
+
+
+
+
+
+Scene description:
+Alice and Bob are seated on a bench, a well-worn map spread open directly between them. Behind them, a sturdy brick wall rises. Alice shows an attentive expression with a slight, excited smile. From a slight distance, we see them looking up, their attention fixed on a male teacher who has just appeared in the scene. He's wearing blue jeans and a black polo shirt, and only his back, from his shoulders to his knees, is visible to us.
+
+
+Scene description:
+Alice and Bob are seated on a bench, a well-worn map spread open directly between them. Behind them, a sturdy brick wall rises. From a slight distance, we see them looking up, their attention fixed on a male teacher who has just appeared in the scene. He's wearing blue jeans and a black polo shirt, and only his back, from his shoulders to his knees, is visible to us. The teacher bends down towards Alice and Bob, his arm extending to point at something specific on the map spread between them. His blue jeans and black polo shirt stretch as he leans. Alice and Bob both look up at him with curious faces sketching a smile, their attention completely focused on what he's indicating on the map.
+
+
+Scene description:
+Alice and Bob are seated on a bench. Behind them, a sturdy brick wall rises. Alice is in the process of folding a map in her hands. Both look visibly happy and excited by their new discovery, chatting animatedly with each other.
+
+
+
+
+
+
+Redraw the attached image using the following comic style description.
+
+Comic Style description:
+Use clear, precise lines that define his characters and environments. Use line economy effectively to convey emotion and form without excessive detail, making pages easy to read and visually appealing. Use a sense of realism in their proportions and expressions. Use a classic style, timelessness, to make stories resonate across different eras. While not striving for realism, the art should includes a good level of detail in the characters' clothing, hair, and even background elements. 
+
+
+
+Create an aerial drawing, in comic style, of a school with a drone flying over it. The perspective is from another view positioned higher up, looking down at about a 30-degree angle. This viewpoint reveals the grid of square city blocks, similar to Manhattan, along with the streets, trees, and buildings that make up the neighborhood.
+
+Comic Style description:
+Use clear, precise lines that define his characters and environments. Use line economy effectively to convey emotion and form without excessive detail, making pages easy to read and visually appealing. Use a sense of realism in their proportions and expressions. Use a classic style, timelessness, to make stories resonate across different eras. While not striving for realism, the art should includes a good level of detail in the building roofs, windows, trees, animals, characters, and even background elements.
+
+Create a drawing, in comic style, of an autonomous delivery vehicle passing by a school. The autonomous vehicle is going over the sidewalk. The perspective is from a person standing on the sidewalk a few meters away from the autonomous vehicle. We see the school on the back, also a part of the street and the sidewalk with trees along. 
+
+Create a drawing, in comic style, of a pizza topping menu. Each topping should have a small picture next to it and a checkbox.
+
+
+Create a drawing of a board on a road showing distances to different locations. The locations are: The Rabbit-Hole; The Pool of Tears; The Mad Hatter's Tea Party; The Queen of Hearts' Croquet-Ground. For each destination there is an arrow pointing in a different direction. The board is on a crossroad. The roads appear to go to infinity. Don't use any background, make in blank.
+

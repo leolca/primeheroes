@@ -1,0 +1,262 @@
+\epigraph{``Eu não posso voltar para ontem porque eu era uma pessoa diferente então.''}{Lewis Carroll, \textit{Alice no País das Maravilhas}}
+
+
+
+
+%Do you love a good mystery? What about one that's stumped brilliant minds for
+%centuries? If so, then get ready for the \emph{Goldbach Conjecture}, an epic
+%math puzzle that's been around since 1742!
+Você adora um bom mistério? Que tal um que intrigou mentes brilhantes por
+séculos? Se sim, prepare-se para a \emph{Conjectura de Goldbach}, um épico
+quebra-cabeça matemático que existe desde 1742!
+
+
+%Simply put, this conjecture says that every even number greater than 2 can be written as the sum of two prime numbers. For example:
+Simplificando, esta conjectura diz que todo número par maior que 2 pode ser
+escrito como a soma de dois números primos. Por exemplo: $4 = 2 + 2$; $6 = 3 + 3$; $8 = 3 + 5$; e $10 = 3 + 7$ (ou $5 + 5$).
+%\begin{itemize}
+%    \item $4 = 2 + 2$
+%    \item $6 = 3 + 3$
+%    \item $8 = 3 + 5$
+%    \item $10 = 3 + 7$ (ou $5 + 5$)
+%\end{itemize}
+%And for odd numbers? The conjecture suggests that every odd number greater than 2 can be expressed as the sum of three. For instance:
+E para números ímpares? A conjectura sugere que todo número ímpar maior que 2
+pode ser expresso como a soma de três. Por exemplo: $7 = 2 + 2 + 3$; e $9 = 3 + 3 + 3$.
+%\begin{itemize}
+%    \item $7 = 2 + 2 + 3$
+%    \item $9 = 3 + 3 + 3$
+%\end{itemize}
+
+\vfill
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{images/enigma.png}
+\end{figure}
+%
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.5\textwidth]{images/goldbachpartitions.pdf}
+\caption{Partições de Goldbach de números pares de 4 a 96. Uma linha é traçada de cada número primo. As interseções marcadas com círculos abertos representam os pares de números primos que somam o valor n na coluna vertical (Adam Cunningham e John Ringland, 2012).}
+\end{figure}
+% https://commons.wikimedia.org/wiki/File:Goldbach_partitions_of_the_even_integers_from_4_to_96.svg
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{goldbach/goldbach.pt.pdf}
+
+
+%\section*{What's a Conjecture?}
+\section*{O que é uma Conjectura?}
+
+%In math, a \emph{conjecture} is like a guess. It's a statement that
+%mathematicians strongly believe is true, often because it's been tested with
+%countless examples, but they haven't yet been able to prove it using a logical,
+%step-by-step argument.
+Em matemática, uma \emph{conjectura} é como um palpite. É uma afirmação que os
+matemáticos acreditam fortemente ser verdadeira, muitas vezes porque foi testada
+com inúmeros exemplos, mas eles ainda não conseguiram prová-la usando um
+argumento lógico e encadeado.
+
+%Conjectures are super important because they push mathematicians to explore new
+%ideas and develop new tools to try and solve them. Here are a few other famous
+%conjectures that have fueled mathematical exploration:
+Conjecturas são super importantes porque impulsionam os matemáticos a explorarem
+novas ideias e desenvolver novas ferramentas para tentar resolvê-las. Aqui estão
+algumas outras conjecturas famosas que impulsionaram a investigação matemática:
+\begin{itemize}
+%    \item The Twin Prime Conjecture: This one suggests there are infinitely
+%many ``twin primes''--pairs of prime numbers that are only two apart (like 3
+%and 5, 5 and 7, 11 and 13).
+    \item A Conjectura dos Primos Gêmeos: Esta sugere que existem infinitos
+``primos gêmeos'' -- pares de números primos que estão a apenas dois de
+distância (como 3 e 5, 5 e 7, 11 e 13).
+
+%    \item The Riemann Hypothesis: This is a much more complex conjecture about
+%the distribution of prime numbers. If proven, it would have huge implications
+%for number theory and even areas like cryptography.
+%    \item A Hipótese de Riemann: Esta é uma conjectura muito mais complexa
+%sobre a distribuição de números primos. Se provada, teria enormes implicações
+%para a teoria dos números e até mesmo em áreas como a criptografia.
+     \item A Hipótese de Riemann: Esta é uma das questões mais famosas da
+matemática. Ela envolve uma fórmula especial chamada função zeta, que guarda
+informações sobre onde os números primos aparecem. A conjectura diz que todos
+os `pontos especiais' dessa função -- chamados zeros não triviais -- ficam
+exatamente alinhados sobre uma linha imaginária no plano complexo.
+Se isso for verdade, entenderemos com muito mais precisão como os números
+primos se distribuem. Isso teria impacto direto na teoria dos números e até em
+áreas práticas como a criptografia, que depende fortemente das propriedades dos
+primos.
+
+%    \item The Collatz Conjecture: Pick any positive whole number. If it's even,
+%divide it by 2. If it's odd, multiply it by 3 and add 1. The conjecture says
+%that if you keep doing this, you'll always eventually reach the number 1. Try
+%it! 
+    \item A Conjectura de Collatz: Escolha qualquer número inteiro positivo. Se
+for par, divida-o por 2. Se for ímpar, multiplique-o por 3 e adicione 1. A
+conjectura diz que, se você continuar fazendo isso, sempre acabará chegando ao
+número 1. Tente!
+\end{itemize}
+
+
+%\subsection*{The Goldbach Weak Version}
+\subsection*{A Versão Fraca de Goldbach}
+
+%The \emph{Ternary Goldbach Conjecture} (or ``three-primes problem'') asserts
+%that every odd integer $n>5$ is the sum of three primes (e.g., 7 = 2 + 2 + 3, 9
+%= 3 + 3 + 3).  For centuries, this was also an unsolved mystery, but in 2013,
+%mathematician Harald Helfgott finally published a proof showing that the
+%Ternary Goldbach Conjecture is, in fact, true!
+A \emph{Conjectura Ternária de Goldbach} (ou ``problema dos três primos'')
+afirma que todo inteiro ímpar $n>5$ é a soma de três primos (por exemplo, 7 = 2
++ 2 + 3, 9 = 3 + 3 + 3). Por séculos, este também foi um mistério não resolvido,
+mas em 2013, o matemático Harald Helfgott finalmente publicou uma prova
+mostrando que a Conjectura Ternária de Goldbach é, de fato, verdadeira!
+
+%It builds on earlier work (e.g., Vinogradov's 1937 result for large odd
+%numbers) and uses a combination of analytic number theory and extensive
+%computational verification, a hybrid approach similar to the Four Color
+%Theorem's computer-assisted proof.
+Ela se baseia em trabalhos anteriores (por exemplo, o resultado de Vinogradov
+de 1937 para números ímpares grandes) e usa uma combinação de teoria analítica
+dos números e uma extensa verificação computacional, uma abordagem híbrida
+semelhante à prova assistida por computador do Teorema das Quatro Cores.
+
+%\subsection*{The Prime Sum Challenge}
+\subsection*{O desafio da soma de primos}
+
+%Even though the main Goldbach Conjecture (the `strong' version for even
+%numbers) is still a mystery, mathematicians have gotten incredibly close to
+%solving it!
+Embora a Conjectura de Goldbach principal (a versão `forte' para números pares)
+ainda seja um mistério, os matemáticos chegaram incrivelmente perto de
+resolvê-la!
+
+%A monumental breakthrough came from Chinese mathematician Chen Jingrun in the
+%1960s and 70s. He proved that every sufficiently large even number can be
+%expressed as the sum of a prime number and a semiprime. What's a semiprime?
+%It's simply a number that's made by multiplying exactly two prime numbers
+%together. For example, $26 = 2 \times 13$. Chen's Theorem showed that
+%we're just one step away from the original conjecture (a prime plus a prime,
+%instead of a prime plus a semiprime!).
+Um avanço monumental veio do matemático chinês Chen Jingrun nas décadas de 1960
+e 70. Ele provou que todo número par suficientemente grande pode ser expresso
+como a soma de um número primo e um semiprimo. O que é um semiprimo? É
+simplesmente um número que é feito multiplicando exatamente dois números primos
+juntos. Por exemplo, $26 = 2 \times 13$. O Teorema de Chen mostrou que
+estamos a apenas um passo da conjectura original (um primo mais um primo, em vez
+de um primo mais um semiprimo!).
+
+%Beyond the theoretical proofs, computers have been put to work! They've
+%relentlessly checked the strong Goldbach Conjecture for even numbers up to an
+%astonishing $4 \times 10^{18}$ (that's four quintillion!). Despite this massive
+%effort, not a single counterexample has ever been found. While this isn't a
+%mathematical proof, it provides incredibly strong evidence that the conjecture
+%is true.
+Além das provas teóricas, os computadores foram colocados para trabalhar! Eles
+verificaram incansavelmente a Conjectura Forte de Goldbach para números pares
+até a impressionante marca de $4 \times 10^{18}$ (isso são quatro quintilhões!).
+Apesar deste esforço maciço, nem um único contraexemplo jamais foi encontrado.
+Embora isso não seja uma prova matemática, fornece evidências incrivelmente
+fortes de que a conjectura é verdadeira.
+
+
+
+
+%\subsection*{Conjectures Beyond Pure Math}
+\subsection*{Conjecturas além da matemática pura}
+
+%While we've focused on math puzzles, the idea of a ``conjecture'' pops up in many
+%other fields when scientists and engineers have a strong hunch about how
+%something works, but haven't yet proven it. They observe patterns, run
+%experiments, and build models, leading to a widely accepted idea that still
+%needs a full, rigorous proof.
+Enquanto nos concentramos em quebra-cabeças matemáticos, a ideia de uma
+``conjectura'' surge em muitos outros campos quando cientistas e engenheiros
+têm um forte pressentimento sobre como algo funciona, mas ainda não o provaram.
+Eles observam padrões, realizam experimentos e constroem modelos, levando a uma
+ideia amplamente aceita que ainda precisa de uma prova completa e rigorosa.
+
+
+\begin{itemize}
+%    \item In Computer Science (Data Compression): Hilberg's Conjecture.
+    \item Na Ciência da Computação (Compressão de Dados): A Conjectura de
+Hilberg.
+
+%    It's a hypothesis about how the \emph{entropy} (a measure of randomness and
+%information content) of natural language texts grows as the text gets longer.
+%This might sound technical, but if true, it has implications for how
+%efficiently we can compress text data and even how machine learning algorithms
+%process language. It's supported by a lot of evidence but still lacks a formal
+%mathematical proof that holds for all cases.
+    É uma hipótese sobre como a \emph{entropia} (uma medida de aleatoriedade e
+conteúdo de informação) de textos em linguagem natural cresce à medida que o
+texto se torna mais longo. Isso pode soar técnico, mas se for verdade, tem
+implicações para a eficiência com que podemos comprimir dados de texto e até
+mesmo como os algoritmos de aprendizado de máquina processam a linguagem. É
+apoiada por muitas evidências, mas ainda carece de uma prova matemática formal
+que se aplique a todos os casos.
+
+%    \item In Theoretical Computer Science: The P vs. NP Problem.
+    \item Na Ciência da Computação Teórica: O Problema P vs. NP.
+
+%    This is one of the most famous unsolved problems in computer science and
+%could be considered a grand conjecture. It asks whether every problem whose
+%solution can be \emph{quickly verified} by a computer (problems in ``NP'') can
+%also be \emph{quickly solved} by a computer (problems in ``P''). Most computer
+%scientists \textit{conjecture} that P does \textit{not} equal NP. If P=NP were
+%true, it would mean that many incredibly hard problems, from breaking modern
+%encryption to finding optimal solutions for complex logistics, could be solved
+%much more easily than we currently believe. It's such a big deal that there's
+%even a million-dollar prize for solving it!
+    Este é um dos problemas não resolvidos mais famosos da ciência da
+computação e pode ser considerado uma grande conjectura. Ele pergunta se todo
+problema cuja solução pode ser \emph{rapidamente verificada} por um computador
+(problemas em ``NP'') também pode ser \emph{rapidamente resolvido} por um
+computador (problemas em ``P''). A maioria dos cientistas da computação
+\textit{conjectura} que P \textit{não} é igual a NP. Se P=NP fosse verdade,
+significaria que muitos problemas incrivelmente difíceis, desde quebrar a
+criptografia moderna até encontrar soluções ótimas para logística complexa,
+poderiam ser resolvidos muito mais facilmente do que acreditamos atualmente. É
+um assunto tão importante que há até um prêmio de um milhão de dólares para
+quem resolvê-lo!
+
+\end{itemize}
+
+%These examples show that conjectures are not just abstract curiosities. They
+%are vital in driving progress across various disciplines.
+Esses exemplos mostram que as conjecturas não são apenas curiosidades
+abstratas. Elas são vitais para impulsionar o progresso em várias disciplinas.
+
+
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/goldbachletter.png}
+\end{wrapfigure}
+
+
+%\section*{Why This Matters?}
+\section*{Por que isso importa}
+
+%Even though the Goldbach Conjecture might not have a direct, everyday
+%application you can see, the journey to understand and potentially solve it
+%contributes to a broader understanding of how numbers work. This deep
+%understanding is crucial for advancements in many fields.
+Embora a Conjectura de Goldbach possa não ter uma aplicação direta e
+cotidiana que você possa ver, a jornada para entendê-la e potencialmente
+resolvê-la contribui para uma compreensão mais ampla de como os números
+funcionam. Essa compreensão profunda é crucial para avanços em muitos campos.
+
+%So, the next time you see an even number, maybe you'll think about which two
+%primes add up to it. The world of math is full of mysteries waiting to be
+%explored, and the Goldbach Conjecture is a perfect example of how an old puzzle
+%can still inspire new discoveries!
+Então, da próxima vez que você vir um número par, talvez pense em quais dois
+primos somam a ele. O mundo da matemática está cheio de mistérios esperando
+para serem explorados, e a Conjectura de Goldbach é um exemplo perfeito de como
+um quebra-cabeça antigo ainda pode inspirar novas descobertas!

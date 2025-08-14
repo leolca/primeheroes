@@ -1,0 +1,25 @@
+[Painel 1: Alice e Bob estão fazendo contas com números em um caderno. Há um relógio desenhado ao lado.]
+
+Alice: "Olha, Bob! Quando somamos 9 + 4 em 'aritmética do relógio', dá 1, não 13!"
+Bob: "É como se os números dessem a volta... Que esquisito!"
+[Painel 2: O professor percebe a conversa e se aproxima sorrindo.]
+
+Professor: "Vocês acabaram de redescobrir a aritmética modular! Ela é usada quando os números 'reiniciam' após atingir um certo valor, como acontece em relógios ou calendários."
+[Painel 3: O professor começa a escrever no quadro: ‘aritmética modular’ com exemplos: 9 + 4 ≡ 1 (mod 12).]
+
+Professor: "Mas ela vai muito além do relógio. A aritmética modular está em códigos de validação como ISBN e números de cartão de crédito, na criptografia, geração de números aleatórios e funções hash."
+Alice: "Uau... então usamos isso sem nem perceber?"
+[Painel 4: O professor continua, empolgado, e mostra uma escala musical com notas se repetindo em oitavas.]
+
+Professor: "Sim! Aparece também nas oitavas musicais — quando você sobe 12 semitons, volta à mesma nota. E em padrões artísticos e rodas de cor, onde tudo se repete ciclicamente."
+[Painel 5: O professor escreve uma citação no quadro e a lê:]
+
+Professor: "Quando vemos isso [a aritmética modular] pela primeira vez, parece tão abstrato que parece impossível que algo assim possa ter alguma aplicação no mundo real."
+Professor: "— Edward Frenkel, Amor e Matemática"
+[Painel 6: Alice e Bob estão maravilhados, olhando em volta como se tudo à sua volta tivesse se tornado modular.]
+
+Bob: "Aritmética modular está em todo lugar! Onde mais será que a gente pode encontrá-la?"
+Alice: "Aposto que até em jogos ou na natureza ela aparece..."
+[Painel 7: Vista ampla da sala com o professor sorrindo, enquanto Alice e Bob anotam ideias animados.]
+
+Narrador: "Ao descobrir a aritmética modular, Alice e Bob passaram a enxergar padrões e ciclos escondidos por toda parte... uma matemática que retorna ao começo — sempre com algo novo a revelar."

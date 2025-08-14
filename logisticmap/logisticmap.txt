@@ -1,0 +1,29 @@
+Painel 1: (Alice e Bob estão na aula, olhando para seus cadernos com equações simples escritas.)
+
+Alice: "É tão bom quando as equações se comportam de maneira previsível. Resolver para x, encontrar uma única resposta... tudo faz sentido!"
+Bob: "Sim, é reconfortante saber que a matemática sempre dá um resultado exato e ordenado."
+Painel 2: (O professor, que estava passando por perto, escuta a conversa e sorri antes de interrompê-los.)
+
+Professor: "Nem sempre! Algumas equações muito simples podem levar a resultados caóticos e imprevisíveis."
+Alice e Bob (surpresos): "O quê? Até equações simples?"
+Painel 3: (O professor escreve a equação do mapa logístico no quadro: $x_{n+1}=r x_n (1-x_n)$.)
+
+Professor: "Por exemplo, vejam essa equação. Ela se chama mapa logístico. Parece uma fórmula simples, mas dependendo do valor de r, ela pode se comportar de maneiras muito diferentes."
+Bob: "Mas parece só uma equação comum. O que ela tem de caótico?"
+Painel 4: (O professor começa a desenhar gráficos do mapa logístico com diferentes valores de r.)
+
+Professor: "Para valores pequenos de r, a equação segue um padrão previsível. Mas conforme r aumenta, as coisas ficam malucas! Os valores começam a oscilar de forma imprevisível e, em certos pontos, vira um completo caos!"
+Alice: "Então, uma pequena mudança em r pode tornar tudo imprevisível?"
+Painel 5: (O professor concorda e dá exemplos do mundo real.)
+
+Professor: "Exatamente! Esse tipo de comportamento caótico aparece em modelos de crescimento populacional, ritmos biológicos, mercados financeiros, dinâmica de fluidos e até circuitos eletrônicos."
+Bob: "Você quer dizer coisas como populações de animais que de repente colapsam ou aumentam?"
+Professor: "Isso mesmo! Também pode explicar como os batimentos cardíacos ou a atividade cerebral podem se tornar irregulares, ou como os mercados econômicos podem flutuar inesperadamente."
+Painel 6: (Alice e Bob se olham, animados e um pouco impressionados.)
+
+Alice: "Uau, então até equações simples podem explicar coisas supercomplexas!"
+Bob: "E, às vezes, não há como prever exatamente o que vai acontecer!"
+Painel 7: (O professor sorri enquanto Alice e Bob começam a pesquisar mais sobre teoria do caos em seus livros.)
+
+Professor: "Essa é a beleza da matemática—ela pode ser previsível ou caótica, dependendo de como a analisamos."
+Narrador: "Alice e Bob agora enxergam a matemática de uma nova forma—regras simples podem criar complexidade, e às vezes, a imprevisibilidade faz parte da equação!"

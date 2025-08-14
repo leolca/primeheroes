@@ -1,0 +1,44 @@
+RSA Cryptography
+================
+
+[Panel 1: Alice and Bob are sitting at a table, textbooks and papers scattered around them. They both have a puzzled expression as they examine a list of compound numbers]
+
+Teacher (off-panel): "Your homework is to factorize these compound numbers: 14, 33, 65, 221, 437, 1517, 3869, 8633,  17741, 41087, 620497."
+
+[Panel 1: Alice and Bob are working on factorizing the numbers, but they start to look more and more perplexed as the numbers get larger.]
+
+Alice: "This is getting really tough, Bob. Factorizing these big numbers is taking forever!"
+
+Bob: "I know, Alice. There must be an easier way to do this."
+
+---
+
+[Panel 2: Alice and Bob turn to their laptops, searching the internet for a shortcut to factorize large numbers.]
+
+Alice: "Let's see if we can find a trick or something to make this easier."
+
+---
+
+[Panel 3: Alice and Bob are looking at their laptop screen, their eyes widening in surprise as they read about RSA encryption.]
+
+Bob: "Wait, Alice, look! This RSA encryption thing relies on the fact that factorizing large numbers is a hard problem with no easy way out found to this day."
+
+Alice: "That's why it's so secure! It's based on a problem that even the internet can't solve quickly."
+
+Bob: "Exactly! No wonder it's used to protect sensitive information online."
+
+[Panel 333Alice and Bob are excitedly discussing their discovery, with examples of where RSA encryption is used displayed on the laptop screen.]
+
+Alice: "Look, Bob, RSA encryption is used in online banking, secure messaging apps, and even to protect our passwords!"
+
+Bob: "Wow, so factorizing these numbers isn't just for homework. It's actually the basis for keeping our information safe online!"
+
+---
+
+[Panel 4: Alice and Bob share a determined look, realizing the importance of their homework in understanding real-world encryption.]
+
+Alice: "Let's keep working on this, Bob. Who knows, maybe one day we'll be the ones creating secure encryption systems!"
+
+[Panel 4: The scene zooms out, showing Alice and Bob continuing to work on their homework, their determination evident.]
+
+Narrator: "Thanks to their homework assignment, Alice and Bob discover the fundamental role of factorizing large numbers in RSA encryption, realizing its importance in securing online communication and transactions."

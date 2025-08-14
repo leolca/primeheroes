@@ -1,0 +1,280 @@
+\epigraph{``Aqui está o meu segredo. É muito simples. Só se vê bem com o coração; O essencial é invisível aos olhos.''}{Antoine de Saint Exupéry, \textit{O Pequeno Príncipe}}
+
+
+%Ready to crack the code of numbers? We're about to explore one of the oldest
+%and most powerful tools in mathematics: the \emph{Euclidean Algorithm}. At
+%its core, this amazing algorithm helps us find the \emph{greatest common
+%divisor (GCD)} of two integers. Think of it like finding the biggest common
+%measuring stick for two different lengths. But don't let its ancient origins
+%fool you---it has epic applications in our modern world!
+Pronto para decifrar o código dos números? Estamos prestes a explorar uma das
+ferramentas mais antigas e fantásticas da matemática: o \emph{Algoritmo de
+Euclides}. Em sua essência, este incrível algoritmo nos ajuda a encontrar o
+\emph{máximo divisor comum (MDC)} de dois inteiros. Pense nele como encontrar a
+maior régua de medição comum para dois comprimentos diferentes. Mas não se
+deixe enganar por suas origens antigas -- ele tem aplicações épicas em nosso
+mundo moderno!
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{euclideanalgorithm/euclideanalgorithm.pt.pdf}
+
+
+%\section*{Ancient Roots: Before Euclid}
+\section*{Raízes Antigas: Antes de Euclides}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/euclid.png}
+\caption{Esta adaptação em estilo de quadrinhos de ``A Escola de Atenas'' captura a essência do famoso afresco de Rafael localizado no Vaticano, que apresenta vários filósofos e estudiosos clássicos. Entre eles, há uma figura amplamente acreditada como representando o antigo matemático Euclides, retratado demonstrando um princípio geométrico, destacando a importância da matemática na busca pelo conhecimento.}
+% https://craftofcoding.wordpress.com/tag/greatest-common-divisor/
+\end{wrapfigure}
+
+%The ideas behind the Euclidean Algorithm are incredibly old, stretching back
+%long before Euclid himself. Ancient civilizations like the Babylonians
+%and the Egyptians developed clever, intuitive methods to find common
+%divisors, even if they didn't write them down as formal `algorithms'. Perhaps
+%they were also facing practical problems that required finding common measures
+%for quantities, and they used this clever method to solve their problems.
+As ideias por trás do Algoritmo de Euclides são incrivelmente antigas,
+remontando a muito antes do próprio Euclides. Civilizações antigas como a
+babilônica e a egípcia desenvolveram métodos inteligentes e intuitivos para
+encontrar divisores comuns, mesmo que não os tivessem escrito como `algoritmos'
+formais. Talvez eles também estivessem enfrentando problemas práticos que
+exigiam a busca de medidas comuns para quantidades, e usaram este método
+inteligente para resolver seus problemas.
+
+%Around 300 BCE, comes along Euclid, the legendary Greek mathematician.
+%In his monumental work, \textit{Elements} (a foundational text in mathematics
+%for over two millennia!), Euclid didn't just use these methods; he
+%revolutionized them. He presented the algorithm in a systematic and logical
+%way, breaking it down into clear, repeatable steps. Even more importantly,
+%Euclid provided a rigorous proof of its correctness. This means he didn't just
+%show how it worked, but also why it always works. This groundbreaking approach
+%made the concept of the GCD a cornerstone of number theory, laying the
+%groundwork for countless mathematical discoveries that followed.
+Por volta de 300 a.C., surge Euclides, o lendário matemático grego. Em sua
+obra monumental, \textit{Elementos} (um texto fundamental na matemática por
+mais de dois milênios!), Euclides não apenas usou esses métodos; ele os
+revolucionou. Ele apresentou o algoritmo de forma sistemática e lógica,
+dividindo-o em etapas claras e repetíveis. Mais importante ainda, Euclides
+forneceu uma prova rigorosa de sua correção. Isso significa que ele não apenas
+mostrou como funcionava, mas também por que ele sempre funciona. Essa abordagem
+inovadora tornou o conceito do MDC uma pedra angular da teoria dos números,
+lançando as bases para inúmeras descobertas matemáticas que se seguiram.
+
+
+
+%\section*{GCD and Beyond}
+\section*{Além do MDC}
+
+%The Euclidean Algorithm's primary job is to compute the \emph{greatest common
+%divisor (GCD)} of two integers. For example, the GCD of 12 and 18 is 6, because
+%6 is the largest number that divides both 12 and 18 evenly. Once you have the
+%GCD, finding the \emph{least common multiple (LCM)} is straight forward. The
+%LCM is the smallest positive integer that is a multiple of both numbers. For
+%instance, the LCM of 12 and 18 is 36. These two concepts are fundamental in
+%understanding how numbers relate to each other.
+A principal função do Algoritmo de Euclides é calcular o \emph{máximo divisor
+comum (MDC)} de dois inteiros. Por exemplo, o MDC de 12 e 18 é 6, porque 6 é o
+maior número que divide 12 e 18 de forma exata. Uma vez que você tem o MDC,
+encontrar o \emph{mínimo múltiplo comum (MMC)} é direto. O MMC é o menor
+inteiro positivo que é um múltiplo de ambos os números. Por exemplo, o MMC de
+12 e 18 é 36. Esses dois conceitos são fundamentais para entender como os
+números se relacionam entre si.
+
+%But the algorithm's influence reaches far, far beyond just GCDs and LCMs. It's
+%a true mathematical workhorse with diverse and critical applications:
+Mas a influência do algoritmo vai muito, muito além de apenas MDCS e MMCs. Ele
+é um verdadeiro coringa matemático com aplicações diversas e cruciais:
+
+
+\begin{itemize}
+
+%    \item Modular Inverses and RSA Cryptography: The Euclidean Algorithm is
+%essential for finding \emph{modular inverses}. These inverses are crucial for
+%the \emph{RSA encryption system}, one of the most widely used methods for
+%securing online communications. Every time you send a secure message, make an
+%online purchase, or log into a website with a password, the Euclidean Algorithm
+%is quietly working behind the scenes, ensuring your data remains private and
+%protected. 
+    \item Inversos Modulares e Criptografia RSA: O Algoritmo de Euclides é
+essencial para encontrar \emph{inversos modulares}. Esses inversos são cruciais
+para o \emph{sistema de criptografia RSA}, um dos métodos mais amplamente
+utilizados para proteger comunicações online. Toda vez que você envia uma
+mensagem segura, faz uma compra online ou faz login em um site com uma senha,
+o Algoritmo de Euclides está trabalhando silenciosamente nos bastidores,
+garantindo que seus dados permaneçam privados e protegidos.
+
+%    \item Solving Linear Diophantine Equations: An equation like $ax + by = c$,
+%where you're looking for integer solutions for $x$ and $y$, is called
+%\emph{linear Diophantine equations}. They often appear in engineering problems,
+%and computer science. The Extended Euclidean Algorithm provides a direct and
+%efficient way to find these integer solutions, or to determine if no such
+%solutions exist.
+    \item Resolvendo Equações Diofantinas Lineares: Uma equação como $ax + by = c$,
+onde você está procurando por soluções inteiras para $x$ e $y$, é chamada de
+\emph{equações diofantinas lineares}. Elas frequentemente aparecem em problemas
+de engenharia e ciência da computação. O Algoritmo de Euclides Estendido
+fornece uma maneira direta e eficiente de encontrar essas soluções inteiras,
+ou de determinar se tais soluções não existem.
+
+%    \item Generating Continued Fractions: The Euclidean Algorithm is also
+%intimately connected to \emph{continued fractions}, which are expressions
+%that represent numbers as a sum of an integer and a fraction, where the
+%denominator is also an integer plus a fraction, and so on. These fascinating
+%representations have applications in number theory, approximation theory, and
+%even the study of chaotic systems.
+    \item Gerando Frações Contínuas: O Algoritmo de Euclides também está
+intimamente conectado a \emph{frações contínuas}, que são expressões que
+representam números como a soma de um inteiro e uma fração, onde o
+denominador também é um inteiro mais uma fração, e assim por diante. Essas
+representações fascinantes têm aplicações em teoria dos números, teoria da
+aproximação e até mesmo no estudo de sistemas caóticos.
+
+%    \item Rasterization Techniques in Computer Graphics: Rasterization
+%techniques in computer graphics refer to the process of converting vector
+%graphics (which are defined in terms of geometric shapes) into raster images
+%(which are composed of pixels). This is a crucial step in rendering images on
+%screens, ensuring that lines and objects appear smooth and accurate. 
+    \item Técnicas de Rasterização em Computação Gráfica: As técnicas de
+rasterização em computação gráfica se referem ao processo de converter gráficos
+vetoriais (que são definidos em termos de formas geométricas) em imagens
+rasterizadas (que são compostas por pixels). Este é um passo crucial na
+renderização de imagens em telas, garantindo que linhas e objetos apareçam
+suaves e precisos.
+\end{itemize}
+
+
+%\section*{How It Works}
+\section*{Como funciona}
+
+%So, how does this ancient algorithm actually find the GCD? It's surprisingly
+%simple and elegant! The core idea is based on a clever property of the greatest
+%common divisor. Let's say $d$ is the GCD of two numbers, $a$ and $b$. This
+%means:
+Então, como esse antigo algoritmo realmente encontra o MDC? É surpreendentemente
+simples e elegante! A ideia central é baseada em uma propriedade inteligente do
+máximo divisor comum. Digamos que $d$ seja o MDC de dois números, $a$ e $b$. Isso
+significa:
+
+\begin{itemize}
+    %\item $d$ divides $a$ (we write this as $d \mid a$), so $a$ can be written as $a = k \cdot d$ for some integer $k$.
+    \item $d$ divide $a$ (escrevemos isso como $d \mid a$), então $a$ pode ser escrito como $a = k \cdot d$ para algum inteiro $k$.
+    %\item $d$ divides $b$ (we write this as $d \mid b$), so $b$ can be written as $b = m \cdot d$ for some integer $m$.
+    \item $d$ divide $b$ (escrevemos isso como $d \mid b$), então $b$ pode ser escrito como $b = m \cdot d$ para algum inteiro $m$.
+\end{itemize}
+
+%Now, consider the difference between $a$ and $b$:
+%$$ a - b = (k \cdot d) - (m \cdot d) = (k - m) \cdot d $$
+%Since $(k - m)$ is also an integer, this equation clearly shows that $d$ also
+%divides $(a-b)$, or $d \mid (a-b)$. This property is key: it tells us that any
+%common divisor of $a$ and $b$ is also a common divisor of $b$ and $(a-b)$. (And
+%a more detailed proof, which we won't show here to keep things simple, confirms
+%that the \emph{greatest} common divisor also remains the same: $\text{GCD}(a,b) = \text{GCD}(b, a-b)$).
+Agora, considere a diferença entre $a$ e $b$:
+$$ a - b = (k \cdot d) - (m \cdot d) = (k - m) \cdot d $$
+Como $(k - m)$ também é um inteiro, essa equação mostra claramente que $d$
+também divide $(a-b)$, ou $d \mid (a-b)$. Esta propriedade é a chave: ela nos
+diz que qualquer divisor comum de $a$ e $b$ também é um divisor comum de $b$ e
+$(a-b)$. (E uma prova mais detalhada, que não mostraremos aqui para manter as
+coisas simples, confirma que o \emph{máximo} divisor comum também permanece o
+mesmo: $\text{MDC}(a,b) = \text{MDC}(b, a-b)$).
+
+%Euclid's genius was to realize that repeatedly subtracting (which is what $a-b$
+%represents) is the same as repeatedly finding remainders through division. This
+%makes the process much faster and more efficient to find that GCD!
+A genialidade de Euclides foi perceber que subtrair repetidamente (o que $a-b$
+representa) é o mesmo que encontrar repetidamente restos por meio da divisão.
+Isso torna o processo muito mais rápido e eficiente para encontrar o MDC!
+
+
+%Here's the step-by-step process:
+Aqui está o processo passo a passo:
+
+\begin{enumerate}
+    %\item Start with two positive integers: Let's call them $a$ and $b$, where $a$ is the larger number.
+    \item Comece com dois inteiros positivos: Vamos chamá-los de $a$ e $b$, onde $a$ é o número maior.
+    %\item Divide and find the remainder: Divide $a$ by $b$. You'll get a quotient and a remainder.
+    %    $a = q \cdot b + r$ (where $q$ is the quotient and $r$ is the remainder)
+    \item Divida e encontre o resto: Divida $a$ por $b$. Você obterá um quociente e um resto.
+        $a = q \cdot b + r$ (onde $q$ é o quociente e $r$ é o resto)
+    %\item Check the remainder:
+    \item Verifique o resto:
+    \begin{itemize}
+        %\item If the remainder ($r$) is 0, then $b$ (the number you just divided by) is the GCD. You're done!
+        \item Se o resto ($r$) for 0, então $b$ (o número pelo qual você acabou de dividir) é o MDC. Você terminou!
+        %\item If the remainder ($r$) is not 0, then you repeat the process. You replace $a$ with $b$, and $b$ with $r$ (the non-zero remainder).
+        \item Se o resto ($r$) não for 0, você repete o processo. Você substitui $a$ por $b$, e $b$ por $r$ (o resto não nulo).
+    \end{itemize}
+    %\item Repeat: Keep repeating steps 2 and 3 until you get a remainder of 0. The last non-zero remainder you had before getting 0 is the GCD.
+    \item Repita: Continue repetindo os passos 2 e 3 até obter um resto de 0. O último resto não nulo que você teve antes de obter 0 é o MDC.
+\end{enumerate}
+
+%Let's see this in action with an example:
+Vamos ver isso em ação com um exemplo:
+
+%\subsubsection*{Example: Finding the GCD of 48 and 18}
+\subsubsection*{Exemplo: encontrar o MDC de 48 e 18}
+
+\begin{enumerate}
+    %\item We start with $a = 48$ and $b = 18$.
+    \item Começamos com $a = 48$ e $b = 18$.
+    %\item Divide 48 by 18: \\
+    \item Divida 48 por 18: \\
+        $48 = 2 \cdot 18 + 12$ \\
+        %The remainder is 12 (not 0).
+        O resto é 12 (não 0).
+    %\item Now, we replace $a$ with $b$ (18) and $b$ with the remainder (12). \\
+    \item Agora, substitua $a$ por $b$ (18) e $b$ pelo resto (12).\\
+        %Our new pair is $a = 18$ and $b = 12$.
+        Nosso novo par é $a = 18$ e $b = 12$.
+    %\item Divide 18 by 12: \\
+    \item Divida 18 por 12:
+        $18 = 1 \cdot 12 + 6$ \\
+        %The remainder is 6 (not 0).
+        O resto é 6 (não 0).
+    %\item Again, replace $a$ with $b$ (12) and $b$ with the remainder (6). \\
+    \item Novamente, substitua $a$ por $b$ (12) e $b$ pelo resto (6). \\
+        %Our new pair is $a = 12$ and $b = 6$.
+        Nosso novo par é $a = 12$ e $b = 6$.
+    %\item Divide 12 by 6: \\
+    \item Divida 12 por 6: \\
+        $12 = 2 \cdot 6 + 0$ \\
+        %The remainder is 0! We're done.
+        O resto é 0! Acabou.
+\end{enumerate}
+
+%Since the last non-zero remainder was 6, the GCD of 48 and 18 is 6.
+Como o último resto não nulo foi 6, o MDC de 48 e 18 é 6.
+
+
+%This process always works because each step reduces the numbers involved while
+%preserving their common divisors. Eventually, one number will perfectly divide
+%the other, and that divisor will be the greatest common divisor of the original
+%pair.
+Este processo sempre funciona porque cada passo reduz os números envolvidos
+enquanto preserva seus divisores comuns. Eventualmente, um número dividirá o
+outro perfeitamente, e esse divisor será o máximo divisor comum do par original.
+
+
+
+%\section*{Why It Matters}
+\section*{Por que isso importa}
+
+%From its ancient origins in measuring fields to securing your online
+%information, the Euclidean Algorithm is a testament to the timeless power and
+%unexpected reach of mathematics. It shows us that math isn't just about
+%numbers; it's about solving real-world problems and creating the world around
+%us. 
+Desde suas origens antigas na medição de campos até a proteção de suas
+informações online, o Algoritmo de Euclides é um testamento do poder atemporal
+e do alcance inesperado da matemática. Ele nos mostra que a matemática não é
+apenas sobre números; é sobre resolver problemas do mundo real e criar o
+mundo ao nosso redor.
+
+
+
+

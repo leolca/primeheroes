@@ -1,0 +1,60 @@
+    \begin{tikzpicture}
+        % Define styles for consistent formatting
+        \tikzset{
+            decimal_style/.style={font=\mdseries, anchor=east, minimum width=1.5cm},
+            binary_style/.style={font=\ttfamily, anchor=west, minimum width=2cm},
+            square_base/.style={draw, minimum size=0.6cm, line width=0.5pt}, % Base style for squares
+            black_square/.style={square_base, fill=black}, % Black square for '1'
+            white_square/.style={square_base, fill=white}, % White square for '0'
+            column_header/.style={font=\sffamily\small\bfseries, anchor=south}
+        }
+
+        % --- Column Headers ---
+        % Position headers above their respective columns
+        \node[column_header] at (0.75, 0.7) {Decimal};
+        \node[column_header] at (3.2, 0.7) {Binary};
+        % Calculate center for the 4 squares (0.6*4 = 2.4 width. Half is 1.2. Start at 5.0, so 5.0+1.2=6.2)
+        \node[column_header] at (5.9, 0.7) {Linear Image}; % Adjusted header position for no gaps
+
+        % --- Loop through numbers 0 to 10 ---
+        \foreach \n in {0,...,10} {
+            % Calculate vertical position for the current row
+            \pgfmathsetmacro{\ypos}{-\n * 1} % Each row is 1.2 units below the previous
+
+            % --- 1. Display Decimal Number ---
+            % Positioned to the right of the first column
+            \node[decimal_style] at (1.5, \ypos) {\n};
+
+            % --- 2. Determine and Display 4-bit Binary Representation ---
+            % User's fix applied: now a comma-separated list for correct foreach iteration
+            \def\currentBinaryList{0,0,0,0} \def\currentBinaryStr{0000} % Default for 0
+            \ifnum\n=1 \def\currentBinaryList{0,0,0,1} \def\currentBinaryStr{0001} \fi
+            \ifnum\n=2 \def\currentBinaryList{0,0,1,0} \def\currentBinaryStr{0010} \fi
+            \ifnum\n=3 \def\currentBinaryList{0,0,1,1} \def\currentBinaryStr{0011} \fi
+            \ifnum\n=4 \def\currentBinaryList{0,1,0,0} \def\currentBinaryStr{0100} \fi
+            \ifnum\n=5 \def\currentBinaryList{0,1,0,1} \def\currentBinaryStr{0101} \fi
+            \ifnum\n=6 \def\currentBinaryList{0,1,1,0} \def\currentBinaryStr{0110} \fi
+            \ifnum\n=7 \def\currentBinaryList{0,1,1,1} \def\currentBinaryStr{0111} \fi
+            \ifnum\n=8 \def\currentBinaryList{1,0,0,0} \def\currentBinaryStr{1000} \fi
+            \ifnum\n=9 \def\currentBinaryList{1,0,0,1} \def\currentBinaryStr{1001} \fi
+            \ifnum\n=10 \def\currentBinaryList{1,0,1,0} \def\currentBinaryStr{1010} \fi
+
+            % Display the binary string
+            % Positioned to the left of the second column
+            \node[binary_style] at (2.2, \ypos) {\currentBinaryStr};
+
+            % --- 3. Draw Linear Image (Black/White Squares) ---
+            % Iterate through each character (bit) in the binary list
+            \foreach \bit [count=\i from 0] in \currentBinaryList {
+                % Calculate horizontal position for each square
+                % Start at 5.0, add 0.6 for each square (0.6cm square with no gap)
+                \pgfmathsetmacro{\xpos}{5.0 + \i * 0.6}
+                % Use \ifnum for robust numerical comparison of the character '0' or '1'
+                \ifnum\bit=1
+                    \node[black_square] at (\xpos, \ypos) {};
+                \else
+                    \node[white_square] at (\xpos, \ypos) {};
+                \fi
+            }
+        }
+    \end{tikzpicture}

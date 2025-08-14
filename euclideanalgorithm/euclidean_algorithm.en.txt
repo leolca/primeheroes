@@ -1,0 +1,39 @@
+[Panel 1: Alice and Bob are sitting at a table with their math textbooks open, looking excited as they read about the Euclidean Algorithm.]
+
+Alice: "Bob, did you know we can find the greatest common divisor (gcd) of two numbers using the Euclidean Algorithm? It's such a simple and elegant method!"
+
+Bob: "Really? How does it work?"
+
+[Panel 2: Alice explains the Euclidean Algorithm to Bob, writing down an example on a piece of paper.]
+
+Alice: "Okay, let's take two numbers, say 252 and 105. We repeatedly apply the division algorithm and take remainders until we get a zero. The last non-zero remainder is the gcd."
+
+Bob: "Got it! So we divide 252 by 105, which gives a remainder of 42. Then we divide 105 by 42, and so on?"
+
+Alice: "Exactly. Eventually, we'll find the gcd is 21."
+
+[Panel 3: Alice and Bob work through a few more examples, calculating the gcd of larger numbers with excitement.]
+
+Bob: "Wow, this is so cool! We can find the gcd of large numbers so easily. It feels like a fun game."
+
+Alice: "And the best part is, our teacher said this algorithm has real-world applications."
+
+[Panel 4: The teacher, standing nearby, chimes in.]
+
+Teacher: "That's right! The Euclidean Algorithm is not just for finding the gcd. It's also used to find multiplicative inverses in the RSA cryptographic algorithm, which runs on your browsers and mobile phones."
+
+Bob: "So, this algorithm helps secure our online communications? That's amazing!"
+
+[Panel 5: The teacher continues to explain more applications while Alice and Bob listen intently.]
+
+Teacher: "Yes, and there's more. The Euclidean Algorithm is also used in coding theory for error detection and correction, and in computer graphics for drawing lines and curves efficiently."
+
+Alice: "I never realized how versatile this algorithm is. It's everywhere!"
+
+[Panel 6: Alice and Bob look determined and excited as they dive back into their textbooks.]
+
+Alice: "Let's master this algorithm, Bob. Understanding it deeply could open up so many possibilities."
+
+Bob: "Absolutely, Alice! Who knew math could be this much fun and practical?"
+
+Narrator: "With their newfound knowledge of the Euclidean Algorithm, Alice and Bob are eager to explore its many applications, from cryptography to computer graphics, and beyond."

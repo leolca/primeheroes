@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+    % Define the radius of the circle
+    \def\R{3cm} % Radius for the main circle
+    \def\textR{3.5cm} % Radius for placing the text (slightly outside the circle)
+
+    % Draw the main circle
+    \draw (0,0) circle (\R);
+
+    % Define the keys in clockwise order starting from C (top)
+    % Angles are calculated starting from the right (0 degrees) and going counter-clockwise.
+    % So, C at the top is 90 degrees.
+    % G is 30 degrees clockwise from C, so 60 degrees.
+    % And so on, decreasing by 30 degrees for each step clockwise.
+    \node at (90:\textR) {C};
+    \node at (60:\textR) {G};
+    \node at (30:\textR) {D};
+    \node at (0:\textR) {A};
+    \node at (-30:\textR) {E};
+    \node at (-60:\textR) {B};
+    \node at (-90:\textR) {F\#/G$\flat$};
+    \node at (-120:\textR) {D$\flat$/C\#};
+    \node at (-150:\textR) {A$\flat$/G\#};
+    \node at (-180:\textR) {E$\flat$/D\#};
+    \node at (-210:\textR) {B$\flat$/A\#};
+    \node at (-240:\textR) {F};
+
+\end{tikzpicture}

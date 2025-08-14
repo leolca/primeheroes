@@ -1,0 +1,39 @@
+[Scene: Alice and Bob are sitting in class. Alice has an open book and looks thoughtful.]
+
+Alice:
+I read somewhere that, a long time ago, math equations used to be written as full sentences in English.
+
+Bob:
+Really? Like “the sum of two numbers is ten”?
+
+Alice:
+Yeah! No symbols — just words.
+
+[The teacher, passing by, joins the conversation.]
+
+Teacher:
+That’s true. Early math was written in prose. But over time, symbolic notation became essential.
+
+Bob:
+Why switch to symbols?
+
+Teacher:
+Because symbols let us abstract ideas. They remove extra wording and focus on structure. That helps us solve deeper problems, create generalizations, and discover new concepts.
+
+Alice:
+So math notation helps us think differently?
+
+Teacher:
+Exactly. In fact, some scientists believe that the language we speak shapes the way we think.
+
+Bob:
+Wait — like... different languages, different thoughts?
+
+Teacher:
+That’s the Sapir–Whorf Hypothesis. It suggests that the structure of a language can influence how we perceive reality. And math is a kind of language too — just more precise.
+
+Alice (smiling):
+So learning math isn’t just about numbers — it’s about training your brain to see the world in a new way.
+
+Bob:
+Cool. Math as brain upgrade. I like it.

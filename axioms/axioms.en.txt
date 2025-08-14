@@ -1,0 +1,26 @@
+[Panel 1: Alice and Bob are in class. The teacher is writing on the board: “Natural Numbers: 0, 1, 2, 3, ...”]
+
+Teacher: “All of arithmetic is built upon a few simple axioms.”
+
+Bob (whispering to Alice): “What’s an axiom?”
+[Panel 2: Close-up of the teacher, turning around to address the question.]
+
+Teacher: “An axiom is a statement we accept as true without proof. It’s a starting point — like ‘0 is a number’, or ‘every number has a successor’.”
+
+Alice (thoughtful): “So it’s like... belief? That sounds a bit like religion.”
+[Panel 3: The teacher smiles, amused but serious.]
+
+Teacher: “Well... both axioms in math and dogmas in religion define a system’s foundation. But while religion seeks meaning, mathematics builds logical structures.”
+[Panel 4: Alice and Bob are wide-eyed, thinking deeply.]
+
+Bob: “That’s... kind of beautiful. So simple and yet so powerful.”
+
+Teacher: “Indeed. But understanding this requires abstraction.”
+[Panel 5: Bob raises his hand, confused.]
+
+Bob: “What’s abstraction?”
+
+Teacher: “It’s when we focus only on the essential ideas and ignore the rest — like describing a house by saying it has four walls and a roof, without caring about the color of the walls.”
+[Panel 6: Alice and Bob stare blankly, half understanding, half puzzled.]
+
+Narrator: “Everyone seemed clarified... and confused at the same time.”

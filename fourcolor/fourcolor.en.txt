@@ -1,0 +1,30 @@
+[Scene: Alice and Bob are on the floor, designing a board game that looks like a simplified map — something like Risk. They have markers, dice, and cardboard pieces.]
+
+Alice:
+Okay, our game map is ready… but we need to color the regions. I only brought four markers.
+
+Bob:
+Hmm… will that be enough? Some regions are touching each other on all sides.
+
+Alice: (thinking)
+Wait — I read something about this! The Four Color Theorem! It says any map can be colored with just four colors, as long as no neighboring areas share the same color.
+
+Bob:
+No way. Any map?
+
+Alice:
+Yep. It sounds simple, but it took over a century to prove — and the final proof needed a computer to check all the tricky cases.
+
+[The teacher, passing by, notices the conversation.]
+
+Teacher:
+That’s true. It was the first major theorem proved with help from a computer. A turning point in math history.
+
+Bob:
+So our game is part of math history now?
+
+Teacher: (smiling)
+In a way, yes. You’re applying a deep mathematical result — with crayons and creativity!
+
+Alice:
+See, Bob? We’re not just game designers — we’re mathematicians in disguise.

@@ -1,0 +1,55 @@
+Pythagorean tuning
+==================
+
+[Panel 1: Alice and Bob are seated in front of a grand piano, each with their hands on the keys, exploring different combinations of notes.]
+
+Alice: "So, we're supposed to note which pairs of notes sound pleasing and which ones sound tense?"
+
+Bob: "Yeah, that's the assignment. Let's play around with different combinations and see what we discover."
+
+---
+
+[Panel 2: Alice and Bob are discussing their findings, trying out various intervals and listening carefully to the sounds.]
+
+Alice: "It seems like when we play notes an octave apart, or a fifth, or a third, they blend together really well."
+
+Bob: "Definitely. But when we try other intervals, like seconds or sevenths, they create more tension."
+
+---
+
+[Panel 3: Alice and Bob are now reading about the Pythagorean tuning system on a book open on the piano.]
+
+Alice: "According to this, Pythagoras believed that the universe's beauty could be explained through geometry and mathematics."
+
+Bob: "Right. He thought that harmony in music was a reflection of the mathematical order of the cosmos."
+
+[Panel 3: Alice and Bob are discussing the concept of simple ratios and their relation to pleasing consonant intervals, still sitting at the piano.]
+
+Alice: "It says here that the pleasing consonant intervals are achieved by simple ratios, like 2:1 for the octave, 3:2 for the fifth, and 5:4 for the major third."
+
+Bob: "That makes sense. So, the Pythagorean tuning system is based on these ratios between the frequencies of the notes to create harmonious music. But there's a catch..."
+
+---
+
+[Panel 4: Alice and Bob continue their discussion, referring to the book for more information.]
+
+Alice: "Exactly. This book mentions that Simon Stevin's music treatise, titled 'Vande spiegeling der Singconst,' written around 1600, was one of the earliest European writings to define equal temperament with mathematical precision, introducing the ratio 2^(1/12) for half-tones and chromatic steps."
+
+Bob: "Ah, I see. This laid the groundwork for the understanding and implementation of equal temperament in Western music."
+
+---
+
+[Panel 5: Alice and Bob continue their discussion, reflecting on the significance of these developments.]
+
+Alice: "Exactly. So, while Johann Sebastian Bach significantly contributed to popularizing equal temperament with works like 'The Well-Tempered Clavier,' the concept was already established before his time, thanks to the pioneering work of Simon Stevin and others."
+
+Bob: "Fascinating how music theory and practice have evolved over time to overcome challenges and enhance the beauty of music."
+
+[Panel 5: The scene fades out, leaving Alice and Bob deep in thought as they ponder the rich history and evolution of musical tuning systems.]
+
+Narrator: "As Alice and Bob delve into the complexities of musical tuning, they gain a newfound appreciation for the ingenuity of musicians throughout history, who have continually strived to unlock the full potential of harmony in music."
+
+
+Note:
+The Well-Tempered Clavier is a collection of two sets of preludes and fugues in all major and minor keys for solo keyboard by Johann Sebastian Bach. Bach composed this monumental work to showcase the versatility and possibilities of the tempered tuning system, which was a significant advancement in musical tuning.
+

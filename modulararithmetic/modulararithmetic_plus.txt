@@ -1,0 +1,127 @@
+idea for modular arithmetic
+https://gemini.google.com/app/775bc956d98dec6e
+comicstrips/modulararithmetic.en.txt
+
+________________________________
+
+The Secret Math of Clocks and Calendars: Welcome to Modular Arithmetic!
+
+Have you ever noticed how time "resets"? When it's 10 o'clock and you
+add 4 hours, it's not 14 o'clock, but 2 o'clock. Or, if today is
+Tuesday, what day will it be in 10 days? Not the 10th day after
+Tuesday on a linear calendar, but rather Friday. This everyday
+"wrap-around" counting is precisely what mathematicians call modular
+arithmetic.
+
+In modular arithmetic, we're only interested in the remainder after
+division by a certain number, called the modulus.
+
+The Clock Example: Our 12-hour clock operates "modulo 12." We write
+this as Z12. When we add hours, we find the remainder after dividing
+by 12. For instance, 10+4=14. 14÷12 gives a remainder of 2. So, 10
+o’clock+4 hours=2 o’clock. The numbers we use are typically
+{0,1,2,…,11} (where 0 often represents 12).
+
+The Weekday Example: The days of the week operate "modulo 7." This is
+Z7. If we assign numbers to the days (e.g., Sunday=0, Monday=1, ...,
+Saturday=6), then 10 days from Tuesday (day 2) is 2+10=12. 12÷7 gives
+a remainder of 5. Day 5 is Friday!
+
+These systems, Z12 and Z7, are examples of cyclic groups under
+addition. They have a special element that, by repeatedly "adding" it
+to itself, can generate all other elements in the system. These
+special elements are called generators.
+
+________________________________
+
+When the Modulus is Prime: Every Step Counts!
+
+Now, here's a fascinating property: When the modulus (n) is a prime
+number, every non-zero element in Zn is a generator!
+
+Let's look at our weekday example (Z7). Here, n=7, which is a prime number.
+
+If you start on Monday (day 1), you can generate all days of the week:
+
+Day 1: Monday
+
+Day 1+1=2: Tuesday
+
+Day 2+1=3: Wednesday
+
+Day 3+1=4: Thursday
+
+Day 4+1=5: Friday
+
+Day 5+1=6: Saturday
+
+Day 6+1=0 (or 7): Sunday
+
+So, "1 day" (or advancing by 1) is a generator.
+
+What if you take "2 days" as your step (i.e., add 2 each time)?
+
+Start at 0 (Sunday):
+
+0+2=2: Tuesday
+
+2+2=4: Thursday
+
+4+2=6: Saturday
+
+6+2=8≡1(mod7): Monday
+
+1+2=3: Wednesday
+
+3+2=5: Friday
+
+5+2=7≡0(mod7): Sunday
+
+You've hit every day! So, "2 days" is also a generator. In fact, for
+Z7, 1, 2, 3, 4, 5, and 6 are all generators! This is because 7 is a
+prime number.
+
+________________________________
+
+When the Modulus is Not Prime: Some Steps Miss Out
+
+What happens when the modulus is not a prime number? Let's go back to
+our clock example (Z12). Here, n=12, which is not prime (12=2×2×3).
+
+If you take "1 hour" as your step, you'll obviously hit every hour on
+the clock. So 1 is a generator.
+
+If you take "2 hours" as your step, starting from 12 o'clock (0):
+
+0, 2, 4, 6, 8, 10, 0...
+
+You only hit the even hours! "2 hours" is not a generator.
+
+In Z12, only elements that are relatively prime to 12 (meaning their
+greatest common divisor with 12 is 1) are generators. These are:
+
+1 (gcd(1, 12) = 1) - Generator
+
+2 (gcd(2, 12) = 2) - Not a generator
+
+3 (gcd(3, 12) = 3) - Not a generator
+
+5 (gcd(5, 12) = 1) - Generator
+
+6 (gcd(6, 12) = 6) - Not a generator
+
+7 (gcd(7, 12) = 1) - Generator
+
+8 (gcd(8, 12) = 4) - Not a generator
+
+9 (gcd(9, 12) = 3) - Not a generator
+
+10 (gcd(10, 12) = 2) - Not a generator
+
+11 (gcd(11, 12) = 1) - Generator
+
+So, in the 12-hour clock system, there are only four generators: 1, 5,
+7, and 11. This difference highlights how the primality of the modulus
+creates a wonderfully uniform and simple structure in modular
+arithmetic systems, where every step you take (as long as it's not
+zero) can eventually lead you to every point in the cycle!

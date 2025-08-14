@@ -1,0 +1,242 @@
+\epigraph{``Singularity is almost invariably a clue. The more featureless and commonplace a crime is, the more difficult it is to bring it home.''}{Arthur Conan Doyle, \textit{The Boscombe Valley Mystery}}
+
+Prime numbers are like the building blocks of math--super special numbers that
+can't be split into smaller pieces. They are arithmetic atoms! Primes are the
+cornerstone of modern cryptography, securing your online chats, and play a role
+in random number generators for video games. Let's explore what makes primes
+awesome, how many there are, and how we check if a number is prime. 
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.55\textwidth]{images/Sacks_spiral.pdf}
+    \caption{The Sacks Spiral: A mesmerizing visualization of prime numbers plotted on an Archimedean spiral, revealing hidden patterns in their distribution.}
+    \label{fig:sacks_spiral}
+\end{figure}
+
+
+
+
+\newpage
+\section*{What Are Prime Numbers?}
+
+A prime number is a whole number greater than 1 that can only be divided by 1
+and itself--like 2, 3, 5, 7, or 11. If a number has other factors, it's called
+composite (like $4 = 2 \times 2$). Think of primes as the ``atoms'' of numbers
+because every number can be broken down into primes (e.g., $6 = 2 \times 3$,
+$12 = 2 \times 2 \times 3$, or $210 = 2 \times 3 \times 5 \times 7$). This is
+called the fundamental theorem of arithmetic.
+
+Is 7 prime? Its factors are 1 and 7--no others, so it's prime! But $9 = 3
+\times 3$, so it's composite. Check Figure \ref{fig:all_factor_trees} for a factor tree
+of 7, 9 and 900!
+
+
+\begin{figure}[htbp]
+    \centering
+    \input{primenumbers/factortrees.tex}
+    \caption{Factor Trees for 7, 9, and 900}
+    \label{fig:all_factor_trees}
+\end{figure}
+
+
+
+
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{primenumbers/primenumbers.en.pdf}
+
+
+\section*{How Many Primes Are There?}
+
+While we might discover new elements in the future, 118 known elements in the periodic table make up all matter.
+In the same way, you might think there's a finite number of primes, right? 
+But primes are different--they go on forever! Way back,
+a Greek mathematician named Euclid proved there are infinitely many
+primes--meaning the list (2, 3, 5, 7, \ldots) never ends! His trick, called
+proof by contradiction, is super clever.
+ 
+It goes like this: Imagine someone says, ``The list of primes is finite!'' Then
+Euclid comes and says, ``Let's multiply all those primes in the list and add
+one. We'll call this new number $N$.''
+$$
+N=(p_1 \times p_2 \times p_3 \times \ldots \times p_n)+1
+$$
+Euclid continues, ``This new number, $N$, is not divisible by any of the primes
+on your list. If you divide $N$ by any of those primes, you'll always have a
+remainder of 1. Because of this, $N$ must either be a new prime number itself or
+be divisible by a prime that wasn't on your original list. In either case, your
+initial list couldn't have contained all the primes. Well, we've just found a
+new number that's not on your list!'' This contradiction proves Euclid showed
+there are infinitely many primes!
+
+For example, suppose one says the list of primes is 2, 3, 5, and 7. Multiply
+them: $2 \times 3 \times 5 \times 7 = 210$, add one: $N = 210 + 1 = 211$, and now
+we have a new number that is not divisible by the so-called primes. So, 211 is
+either prime or divisible by a new prime not in your list. This shows there’s
+always another prime!
+
+Primes get rarer as numbers get bigger, but they never run out. The Prime
+Number Theorem gives a rough count of how many primes are less than a number
+$x$. It says the number of primes up to $x$ is about $\frac{x}{\ln x}$ (where
+$\ln x$ is the natural logarithm). For $x=100$, the theorem estimates it's
+around $\frac{100}{\ln 100} \approx 22$ primes--pretty close to the actual
+count! There are actually 25 primes (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31,
+37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97).
+
+
+
+
+
+%%%% figure
+%%%% prime sieve? Sacks_spiral?
+
+
+
+
+
+\section*{Finding Primes: The Sieve of Eratosthenes}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/prime-sieve.png}
+\end{wrapfigure}
+
+
+A simple way to find primes is the Sieve of Eratosthenes, an ancient Greek
+method. You list numbers, cross out multiples of each prime, and what's left
+are primes!
+
+Let's use this method to find the primes up to 20. Start with 2, cross out its
+multiples (4, 6, 8, ...), then take 3, cross out its multiples (6, 9, 12, ...),
+and keep going. The leftovers are primes!
+
+Start:
+\[
+2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 \\
+\]
+Select 2, and cross out 4, 6, 8, 10, 12, 14, 16, 18, 20:
+\[
+2, 3, \cancel{4}, 5, \cancel{6}, 7, \cancel{8}, 9, \cancel{10}, 11, \cancel{12}, 13, \cancel{14}, 15, \cancel{16}, 17, \cancel{18}, 19, 20 \\
+\]
+Select 3, and cross out 9, 15:
+\[
+2, 3, \cancel{4}, 5, \cancel{6}, 7, \cancel{8}, \cancel{9}, \cancel{10}, 11, \cancel{12}, 13, \cancel{14}, \cancel{15}, \cancel{16}, 17, \cancel{18}, 19, 20 \\
+\]
+Select 5, and there is nothing left to cross out.
+
+The same happens with 7, 11, 13, 17, 19 (nothing left to cross out).
+
+Result: (2, 3, 5, 7, 11, 13, 17, 19) is our list of primes up to 20.
+
+
+
+
+
+
+
+
+
+
+\section*{Checking if a Number is Prime}
+
+How do you know if a number $N$ is prime? A simple way is to check if its only
+factors are 1 and $N$. A smarter way is to test divisibility by numbers up to
+$\sqrt{N}$, since any factor larger than that would pair with one smaller.
+So, we may apply the Sieve of Eratosthenes up to $\sqrt{N}$ and save time!
+
+For example, to determine if 131 is prime, we just need to check if any number
+up to $\sqrt{131} \approx 11.4$ is prime. So, we just need to check if 2, 3,
+4, 5, 6, 7, 8, 9, 10 or 11 divide 131. By doing that we may conclude that
+there is no divisors except 1 and 131, so 131 is prime! 
+
+
+
+
+
+
+
+
+
+
+
+\section*{Primality Testing in the Real World}
+
+Checking if huge numbers are prime (like in cryptography) is tough with simple
+methods--they're too slow! For a quick guess, the Miller-Rabin test is used.
+It’s a Monte Carlo algorithm, meaning it uses randomness to get fast answers,
+like rolling dice to make a good guess, but with a small chance of being wrong.
+It picks random numbers (called bases) less than $N$ to test if $N$ acts like a
+prime, not to find factors. If $N$ is prime, it always says ``true''; if $N$ is
+composite, it says ``false'' at least 75\% of the time. For certainty, like in
+secure apps, we use Elliptic Curve Primality Proving.
+
+
+
+
+
+
+
+
+
+
+\section*{Irreducible Polynomials: Primes for Algebra}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/irreducicle_polynomial.png}
+\end{wrapfigure}
+
+
+Just as prime numbers are the indivisible building blocks of integers,
+\emph{irreducible polynomials} are the ``prime numbers'' of the polynomial
+world. 
+
+An irreducible polynomial is a non-constant polynomial that cannot be factored
+into the product of two or more non-constant polynomials with coefficients from
+a specific set (like rational numbers or real numbers). Think of it this way:
+if you try to break down an irreducible polynomial into simpler polynomial
+factors, you'll find it's impossible, much like trying to find whole number
+factors for a prime number other than 1 and itself.
+
+For example, consider the polynomial $x^2 - 2$. If we're looking for factors
+with integer coefficients, this polynomial is irreducible. You can't write it
+as $(ax+b)(cx+d)$ where $a,b,c,d$ are integers. However, if we allow real
+coefficients, then it can be factored as $(x - \sqrt{2})(x + \sqrt{2})$. The
+context of the coefficients matters!
+
+Irreducible polynomials are crucial in various advanced areas of mathematics
+and computer science, especially because they are used to create finite fields.
+
+Imagine a special number system where you only have a limited, finite number of
+elements, and all your regular arithmetic operations (like adding, subtracting,
+multiplying, and dividing) always result in an element that stays within that
+set. Irreducible polynomials are the key to constructing these ``finite fields,''
+which provide the mathematical foundation for Cryptography and Error Detection
+and Correction.
+
+Cryptography is the science of secure communication, protecting information
+from unauthorized access. These secure mathematical environments are essential
+for technologies that secure everything from your online banking to your
+private messages and online games.
+
+Error Detection and Correction involves methods to identify and fix errors that
+occur during data transmission or storage. Finite fields, built using
+irreducible polynomials, allow us to add special ``check bits'' to data. This
+redundancy enables systems to not only detect if an error has occurred but
+often to correct it automatically, ensuring your information remains accurate,
+like with QR codes that can still be scanned even if partially damaged!
+
+
+
+
+
+
+
+
+\section*{Why Primes Matter}
+
+Primes are everywhere--from securing your online chats to solving math puzzles. They're like the atoms that build numbers, and their infinite nature keeps mathematicians hunting for more. Next time you play a game or send a message, think about the primes keeping it safe!
+

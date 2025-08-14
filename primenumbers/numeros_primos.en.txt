@@ -1,0 +1,80 @@
+Prime Numbers
+=============
+
+---
+
+[Panel 1: Alice and Bob are seated at a cluttered table, surrounded by math textbooks and papers. Alice, a bright-eyed girl with glasses, holds up a book titled "Arithmetic Atoms" with a grin on her face.]
+
+Alice: "Hey Bob, did you know prime numbers are like the superheroes of math?"
+
+[Panel 1: Bob, a curious boy with a skeptical expression, raises an eyebrow at Alice's statement.]
+
+Bob: "Superheroes? How's that?"
+
+---
+
+[Panel 2: Alice leans in, her eyes sparkling with excitement, pointing to a list of prime numbers on a sheet of paper.]
+
+Alice: "Think about it! They're like the rebels of math - unique, standing out in a sea of numbers, and they refuse to be divided by anyone but themselves and 1! They're the cool kids who don't need anyone else's help!"
+
+---
+
+[Panel 3: Bob scratches his head, trying to grasp the concept, while Alice holds up a paper cape adorned with the number 2.]
+
+Bob: "Hmm, never thought of it that way. So, which prime number would you be, Alice?"
+
+[Panel 3: Alice stands up proudly, draping the paper cape over her shoulders, striking a heroic pose.]
+
+Alice: "I'd be the daring 2! It's such an odd prime, there's no other quite like it."
+
+---
+
+[Panel 4: Bob grins mischievously, standing up and raising his hand to shoulder level, fingers spread apart in a telepathic gesture.]
+
+Bob: "Then I'll be Eleven! Like the character in Stranger Things, she's got some serious prime power."
+
+---
+
+[Panel 5: The two friends share a high-five, their enthusiasm evident as they embark on their imaginary mathematical adventure.]
+
+Alice and Bob together: "To infinity and beyond!"
+
+--- 
+
+Note: Euclid's theorem states that the sequence of prime numbers never ends.
+
+By employing a method known as proof by contradiction, Euclid demonstrated that the sequence of prime numbers is infinite. Here's how it works: Imagine we have a finite set of primes, denoted as \( p_1, p_2, \ldots, p_n \). Now, let's construct a new number, \( d \), which is equal to the product of all these primes, plus one. This \( d \) will be our candidate for a new prime number.
+
+The crux of the contradiction lies in the fact that \( d \) is not divisible by any of the primes in our finite set, since it leaves a remainder of 1 when divided by any of them. This would make \( d \) either a prime itself or divisible by a prime not in our original set. In either case, it contradicts our initial assumption that our set of primes was finite.
+
+In simpler terms, Euclid's clever trick shows us that no matter how many primes we think we've found, there will always be more waiting to be discovered, proving the infinity of the prime sequence.
+
+
+- there are other proofs that there are infinity many prime numbers 
+
+- the prime number theorem formalizes the intuitive idea that primes become less common as they become larger
+  - how many primes there are less than or equal to x? the prime number theorem states that x / ln x is a good approximation 
+
+
+
+https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/c95a8f3337131b100debe6d7a2c04b6e_MIT18_783S21_notes11.pdf
+
+Who to check if a number N is prime?
+- simple approach: factor N, if its factors are 1 and N, than N is prime
+- more elaborate approach: attempt to divide N by every integer p ≤ √N, since a factor of N would not be greater than √N
+- those approaches are computationally costly for large number, in practice
+  - if a good guess on the prime test on N is ok: Miller-Rabin method might be used, which is a Monte Carlo algorithm.
+     - If N is prime the algorithm will always correctly output true, and if N is composite the algorithm will correctly output false with probability at least 3/4. 
+  - if we need to be certain N if N is prime, for example in cryptographic applications, then we use Elliptic Curve Primality Proving
+
+
+similar to prime numbers, there are irreducible polynomials
+that is useful in cryptography
+
+
+
+https://www.3blue1brown.com/lessons/prime-spirals
+https://www.science.org/content/article/sensational-breakthrough-marks-step-toward-revealing-hidden-structure-prime-numbers
+https://pt.m.wikipedia.org/wiki/Ficheiro:Sacks_spiral.svg
+
+

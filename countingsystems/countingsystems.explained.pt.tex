@@ -1,0 +1,374 @@
+%\epigraph{``\textit{How many miles to Babylon? Three score and ten. Can I get there by
+%candle-light? Yes, and back again.''}}{Traditional Nursery Rhyme, \textit{How Many Miles to Babylon?}}
+
+%"Take some more tea," the March Hare said to Alice, very earnestly. "I've had nothing yet," Alice replied in an offended tone, "so I can't take more." "You mean you can't take less," said the Hatter: "it's very easy to take more than nothing." - Alice's Adventures in Wonderland 
+
+\epigraph{``\textit{O que é o Natal para você, senão uma época para pagar contas sem ter dinheiro; uma época para se ver um ano mais velho, mas nem uma hora mais rico; uma época para fazer seu balanço e ter cada item nele, ao longo de uma dúzia de meses, se voltando contra você?}''}{Charles Dickens, \textit{Um Conto de Natal}}
+
+%Counting is simple and we use it every day--from scoring points in a game,
+%checking likes on social media, or buying items in a grocery store. But did you
+%know humans have invented tons of ways to count, from ancient times to modern
+%computers? Let's dive into some awesome number systems, from the one you know
+%best (base 10) to others in our lives, like base 12 for dozens or base 60 for
+%seconds and circles. You'll see why numbers aren't just digits--they're a big
+%part of how we live!
+Contar é simples e fazemos isso todos os dias -- para marcar pontos em um jogo,
+verificar curtidas nas redes sociais ou comprar itens em um supermercado. Mas você
+sabia que os humanos inventaram diversas maneiras de contar, desde os tempos
+antigos até os computadores modernos? Veremos a seguir alguns sistemas numéricos
+incríveis, desde aquele que você melhor conhece (base 10) a outros presentes em nossas vidas,
+como a base 12 para dúzias ou a base 60 para segundos e ângulos. Você verá por
+que os números não são apenas dígitos -- eles são uma grande parte de como vivemos!
+
+
+\vspace{2cm}
+\begin{figure}[htbp]
+  \centering
+  %\includegraphics[width=0.4\textwidth]{images/cuhneiforme.jpeg}
+  %\caption{The first cuneiform inscriptions published in modern times.}
+  \includegraphics[width=0.5\textwidth]{images/sumeriannumbers.png}
+  %\caption{Sumerian number words (from \textit{The material origin of numbers}, Karenleigh A. Overmann).}
+  \caption{Nomes de números sumérios (de \textit{A origem material dos números}, Karenleigh A. Overmann).}
+\end{figure}
+
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{countingsystems/countingsystems.pt.pdf}
+
+
+\newpage
+\clearpage
+%\section*{Base 10: The Everyday Number System}
+\section*{Base 10: O Sistema Numérico do Dia a Dia}
+
+%Base 10, or the decimal system, is what use in math class, with digits 0 to 9. 
+%It's super intuitive (probably because we have 10 fingers!). 
+%Each place in a number (units, tens, hundreds) is a power of 10.
+%That means a number is broken down into digits that are weighted by a power of 10
+%accordingly to its position in a number.
+A Base 10, ou sistema decimal, é a que usamos nas aulas de matemática, com os dígitos de 0 a 9.
+É super intuitiva (provavelmente porque temos 10 dedos!).
+Cada posição em um número (unidades, dezenas, centenas) é uma potência de 10.
+Isso significa que um número é decomposto em dígitos que são ponderados por uma potência de 10
+de acordo com sua posição no número.
+
+%The number 123.45 in base 10 is broken down into:
+O número $123,45$ na base 10 é decomposto em:
+\[
+123,45 = (1 \times 10^2) + (2 \times 10^1) + (3 \times 10^0) + (4 \times 10^{-1}) + (5 \times 10^{-2})= 100 + 20 + 3 + 0,4 + 0,05
+\]
+We show below how to break 123.45 down into place values.
+\[
+\begin{array}{cccccc}
+1 & 2 & 3 & \text{.} & 4 & 5 \\
+10^2 & 10^1 & 10^0 & & 10^{-1} & 10^{-2} 
+\end{array}
+\]
+
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+  \includegraphics[width=0.65\textwidth]{images/hieroglyphs.png}
+  %\caption{Hieroglyphic Numbers used by Egyptians.}
+  \caption{Números Hieroglíficos usados pelos Egípcios.}
+  \label{fig:hieroglyphic}
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+
+\newpage
+\clearpage
+%\section*{Base 12: The Dozen System}
+\section*{Base 12: O Sistema da Dúzia}\label{sec-dozensystem}
+
+%Base 12 uses digits 0 to 9 plus two extra ones for 10 and 11, often written as
+%T and E, or A and B, or sometimes X and \textepi{Ɛ}, depending on who's counting! Each place is a
+%power of 12. Ancient Babylonians loved base 12 because it's divisible by 2, 3,
+%4, and 6, making fractions super easy. We still use it for dozens (like eggs),
+%gross (144 items), and hours (12 AM/PM). In music, the 12-note scale (like C,
+%C\#, D, all the way to B) cycles like a clock, with jumps like 5 notes (a
+%perfect fourth) or 7 notes (a perfect fifth) creating awesome chords!
+A Base 12 usa os dígitos de 0 a 9, além de dois símbolos extras para 10 e 11,
+frequentemente escritos como T e E, ou A e B, ou, por vezes, X e \textepi{Ɛ},
+dependendo do contexto! Cada posição é uma potência de 12. Os antigos
+babilônios gostavam da base 12 porque ela é divisível por 2, 3, 4 e 6, o que
+tornava as frações super fáceis. Ainda a usamos para dúzias (como ovos), grosa
+(144 itens) e horas (12 AM/PM). Na música, a escala de 12 notas (como Dó, Dó\#, 
+Ré, até Si) funciona em um ciclo, com saltos de 5 semitons (uma quarta justa) ou 7
+semitons (uma quinta justa) criando acordes incríveis!
+
+
+
+% notes = {'C','C#/Db','D','D#/Eb','E','F','F#/Gb','G','G#/Ab','A','A#/Bb','B'}
+% id = mod([0:11]*7,12); % A perfect fifth is an interval of seven semitones
+% notes(id+1)
+% id = mod([0:11]*5,12); % A perfect fourth is an interval of five semitones.
+% notes(id+1)
+% i = [1, 5, 8]; % C chord 
+% notes{i}
+% notes{mod(i+10,12)+1} % B chord, made from a 11 shift
+
+%Suppose You're buying eggs: 1 dozen (12) plus 3 extras, or 15 eggs. 
+%In base 12, 15 in base 10 becomes 13 (1 twelve and 3 ones). It's like thinking in dozens!
+Suponha que você está comprando ovos: 1 dúzia (12) mais 3 extras, ou 15 ovos.
+Na base 12, 15 na base 10 se torna 13 (1 dúzia e 3 unidades). É como pensar em dúzias!
+
+\[
+13_{12} = (1 \times 12^1) + (3 \times 12^0) = 12 + 3 = 15_{10}
+\]
+\[
+\begin{array}{cccccc}
+1 & 3 \\
+12^1 & 12^0  
+\end{array}
+\]
+
+%Imagine you're playing a song on your guitar, using the 12-note music scale (C
+%to B). You play a C major chord (notes C, E, G), but to switch it up, you shift
+%every note up 11 semitones to get a B major chord (B, D\#, F\#). That's base 12
+%in action--the notes loop around like hours on a clock, and the 12-step cycle
+%keeps the chord's shape! The gaps between notes stay the same as you shift the
+%chord from C to B, with the major third (E to D\#) and perfect fifth (G to F\#)
+%now 11 semitones higher. Here's how: shifting C, E, G by 11 semitones gives B
+%(11), D\# (3), F\# (6), since $0+11=11$, $4+11=15 \equiv 3 \pmod{12}$, $7+11=18
+%\equiv 6 \pmod{12}$ (like a musical clock looping back).
+Imagine que você está tocando uma música no seu violão, usando a escala musical
+de 12 notas (Dó a Si). Você toca um acorde de Dó maior (notas Dó, Mi, Sol),
+mas, para variar, desloca cada nota 11 semitons para cima, obtendo um acorde de
+Si maior (Si, Ré\#, Fá\#). Isso é a base 12 em ação: as notas se repetem como as
+horas em um relógio, e o ciclo de 12 passos mantém a forma do acorde! Os
+intervalos entre as notas permanecem os mesmos ao deslocar o acorde de Dó para
+Si, com a terça maior (Mi para Ré\#) e a quinta justa (Sol para Fá\#) agora 11
+semitons mais altas. Veja como: deslocar Dó, Mi, Sol em 11 semitons resulta em
+Si (11), Ré\# (3), Fá\# (6), já que $0+11=11$, $4+11=15 \equiv 3 \pmod{12}$,
+$7+11=18 \equiv 6 \pmod{12}$ (como um relógio musical voltando ao início).
+
+
+
+\begin{figure}[htbp]
+  \centering
+  \input{countingsystems/cyclefifths.tex}
+  %\caption{Musical Circle of Fifths.}
+  \caption{Círculo de Quintas.}
+\end{figure}
+
+
+
+
+%\section*{Base 60: Seconds, Circles, and Ancient Math}
+\section*{Base 60: Segundos, Círculos e Matemática Antiga}
+
+%The ancient Sumerians and Babylonians used base 60, called sexagesimal, which
+%gave us 60 seconds in a minute, 60 minutes in an hour, and 360 degrees in a
+%circle! It's divisible by 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, and 60, making
+%it awesome for precise measurements.
+Os antigos sumérios e babilônios usavam a base 60, chamada sexagesimal, que
+nos deu 60 segundos em um minuto, 60 minutos em uma hora e 360 graus em um
+círculo! Ela é divisível por 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30 e 60, o que
+a torna excelente para medições precisas.
+
+%Imagine you're cheering for Bobby Finke, who set the men's 1500m freestyle
+%world record at the Paris 2024 Olympics with a blazing fast time of 14:30.67
+%(14 minutes, 30 seconds, and 67 hundredths). In base 60, that's 14 sixties
+%(minutes) and 30 ones (seconds), plus 0.67 seconds. 
+Imagine que você está torcendo por Bobby Finke, que bateu o recorde mundial
+masculino dos 1500m nado livre nas Olimpíadas de Paris 2024 com um tempo
+incrivelmente rápido de 14:30,67 (14 minutos, 30 segundos e 67 centésimos). Na
+base 60, isso são 14 unidades de 60 (minutos) e 30 unidades de 1 (segundos),
+além de 0,67 segundos.
+
+%Converting 14:30.67 (base 60, minutes and seconds) to total seconds:
+Convertendo 14:30,67 (base 60, minutos e segundos) para o total em segundos:
+\[
+14 \times 60 + 30 + 0{,}67 = 840 + 30 + 0{,}67 = 870{,}67 \text{ segundos}
+\]
+
+\vfill
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[width=0.65\textwidth]{images/swimstopwatch2.png}
+\end{figure}
+
+
+
+
+
+
+\newpage
+\clearpage
+
+%\section*{Binary: The Computer's Language}
+\section*{Binário: A Linguagem do Computador}
+
+%Computers don't use base 10--they are binary machines and just understands
+%binary (base 2), with just 0s and 1s. Each place is a power of 2, representing
+%on/off signals in circuits. It's the backbone of everything digital, from data on your
+%phone to QR codes.
+Computadores não usam a base 10 -- eles são máquinas binárias e entendem apenas
+o sistema binário (base 2), que utiliza somente os dígitos 0 e 1. Cada posição é
+uma potência de 2, representando sinais de ligado/desligado em circuitos. É a
+base de tudo que é digital, desde os dados no seu celular até os códigos QR.
+
+
+%As an example, let's convert the number 5 (base 10) to binary:
+Como exemplo, vamos converter o número 5 (base 10) para binário:
+\[
+5 = (1 \times 2^2) + (0 \times 2^1) + (1 \times 2^0) = 4 + 0 + 1 = 101_2
+\]
+%Figure \ref{fig:binary_representation} shows the binary representaion of the
+%numbers from 0 to 10 in binary. We also represent the binary number as a black
+%and white linear image where white represents zero and black represents one.
+A Figura \ref{fig:binary_representation} mostra a representação binária dos
+números de 0 a 10 em binário. Também representamos o número binário como uma
+imagem linear em preto e branco, onde o branco representa o zero e o preto
+representa o um.
+
+
+\begin{figure}[htbp]
+  \centering
+  \input{countingsystems/binary.tex}
+  %\caption{Decimal, Binary, and Linear Image Representations of Numbers 0-10.}
+  \caption{Representações Decimal, Binária e de Imagem Linear dos Números 0-10.}
+  \label{fig:binary_representation}
+\end{figure}
+
+
+
+
+\newpage
+\clearpage
+
+%\section*{Hexadecimal: Colors and Code}
+\section*{Hexadecimal: Cores e Código}
+
+%Hexadecimal (base 16) uses digits 0--9 and letters A--F (A=10, B=11, \ldots,
+%F=15). It's commonly used in programming because it compactly represents bytes
+%(a chunk of computer data, 8 bits). You might see it in website color codes,
+%network device MAC addresses, or error codes.
+O hexadecimal (base 16) usa os dígitos 0 a 9 e as letras A a F (A=10, B=11,
+\ldots, F=15). É geralmente usado em programação pois representa, de forma compacta, 
+bytes (um bloco de dados de computador, 8 bits). Você pode vê-lo em códigos de
+cor de sites, endereços MAC de dispositivos de rede ou códigos de erro.
+
+%Imagine you're designing an avatar and picking a bright green color for your
+%character's outfit. Colors in computers use RGB (red, green, blue), where each
+%part is a byte, written as two hexadecimal digits since $2^8 = 16 \times 16 =
+%256$ values. Pure green is \#00FF00 (0, 255, 0 in base 10). Mixing red, green,
+%and blue amounts creates any color, and equal amounts (like \#777777) make
+%gray.
+Imagine que você está criando um avatar e escolhendo um verde-vivo para a roupa
+do seu personagem. As cores em computadores usam RGB (vermelho, verde, azul),
+onde cada parte é um byte, escrito como dois dígitos hexadecimais, já que $2^8 =
+16 \times 16 = 256$ valores. O verde puro é \#00FF00 (0, 255, 0 na base 10).
+Misturar quantidades de vermelho, verde e azul cria qualquer cor, e quantidades
+iguais (como \#777777) formam o cinza.
+
+%As an example, let's convert 255 (base 10, the max for a byte) to hexadecimal:
+Como exemplo, vamos converter 255 (base 10, o valor máximo para um byte) para
+hexadecimal:
+\[
+255 \div 16 = 15 \text{ (F)}, \text{ resto } 15 \text{ (F)} \implies FF_{16}
+\]
+%That's how 255 becomes FF for the green in \#00FF00! Figure \ref{fig:colors}
+%shows some examples of colors, their composition, and code.
+É assim que 255 se torna FF para o verde em \#00FF00! A Figura \ref{fig:colors}
+mostra alguns exemplos de cores, sua composição e código.
+
+\begin{figure}[htbp]
+  \centering
+  \input{countingsystems/colors.pt.tex}
+  %\caption{The basic colors are 16 colors defined in the HTML 4.01 specification (1999).}
+  \caption{As cores básicas são 16 cores definidas na especificação HTML 4.01 (1999).}
+  \label{fig:colors}
+\end{figure}
+
+
+
+\newpage
+\clearpage
+
+%\section*{Roman Numerals: Old-School Counting}
+\section*{Numerais Romanos: Contagem à Moda Antiga}
+
+
+%Roman numerals (I=1, V=5, X=10, L=50, C=100, D=500, M=1000) don't use place
+%values like base systems. You add or subtract symbols (e.g., IV = 5-1 = 4).
+%They're still used in clocks, movie credits, and books to number pages before
+%the main text, like the title page, preface, or table of contents.
+Os numerais romanos (I=1, V=5, X=10, L=50, C=100, D=500, M=1000) não usam
+valores de posição como os sistemas de base. Você soma ou subtrai os símbolos
+(por exemplo, IV = 5-1 = 4). Eles ainda são usados em relógios, créditos de
+filmes e livros para numerar páginas antes do texto principal, como a folha de
+rosto, o prefácio ou o sumário.
+
+%Let's convert 2025 to Roman numerals:
+Vamos converter 2025 para numerais romanos:
+\[
+2025 = 2000 (MM) + 20 (XX) + 5 (V) = MMXXV
+\]
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[width=0.65\textwidth]{images/romanspiral.png}
+\end{figure}
+
+
+
+
+
+
+%\section*{Tally Marks: The Simplest Count}
+\section*{Marcas de Contagem: A Contagem Mais Simples}
+
+%Tally marks are the original counting system--just lines for each item, with every fifth mark crossed for groups.
+%Cavemen used them, and you might too when tracking points in a game.
+As marcas de contagem são o sistema de contagem original -- apenas traços para cada
+item, com a cada quinta marca riscada para formar grupos. Homens das cavernas
+as usavam, e você pode usá-las também ao marcar pontos em um jogo.
+
+
+%Here is an example on how to represent 7 with tally marks:
+Aqui está um exemplo de como representar 7 com marcas de contagem:
+\[
+\begin{tikzpicture}
+  % Group of 5: four vertical lines with a diagonal cross
+  \draw[line width=1pt] (0.1,0) -- (0.1,0.5);
+  \draw[line width=1pt] (0.2,0) -- (0.2,0.5);
+  \draw[line width=1pt] (0.3,0) -- (0.3,0.5);
+  \draw[line width=1pt] (0.4,0) -- (0.4,0.5);
+  \draw[line width=1pt] (0,0.4) -- (0.5,0.1); % Diagonal cross for 5th mark
+  % Two single lines
+  \draw[line width=1pt] (0.7,0) -- (0.7,0.5);
+  \draw[line width=1pt] (0.8,0) -- (0.8,0.5);
+\end{tikzpicture}
+\ \text{(um grupo de 5, dois avulsos)}
+\]
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%From buying a dozen donuts to coding a game or timing a race, number systems shape how we count and measure. Whether it's base 12 for eggs, base 60 for seconds, or binary for your phone, these systems are everywhere. Next time you see a clock or a hex color, you'll know there's a cool counting story behind it!
+De comprar uma dúzia de ovos a programar um jogo ou cronometrar uma corrida, os
+sistemas numéricos moldam a maneira como contamos e medimos. Seja a base 12
+para ovos, a base 60 para segundos ou o binário para o seu celular, esses
+sistemas estão por toda parte. Da próxima vez que você vir um relógio ou um
+código de cor hexadecimal, saberá que há uma história de contagem fascinante por
+trás deles!
+

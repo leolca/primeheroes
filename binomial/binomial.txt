@@ -1,0 +1,36 @@
+Coeficientes Binomiais
+======================
+
+[Quadro 1: Alice e Bob estão sentados em uma mesa com livros didáticos abertos, estudando combinações e coeficientes binomiais.]
+
+Alice: "Então, o professor quer que a gente calcule quantos grupos de 5 alunos podemos sortear de turmas com 10, 15 e 20 alunos."
+
+Bob: "Certo. Vamos precisar usar combinações para isso. Vamos ver..."
+
+[Quadro 2: Alice e Bob estão desenhando o triângulo de Pascal em seus cadernos, com números preenchendo as linhas.]
+
+Alice: "Também precisamos comparar os valores que calculamos com aqueles do triângulo de Pascal. É fascinante como esses números estão conectados."
+
+Bob: "Com certeza. O triângulo de Pascal é uma ferramenta poderosa para entender os coeficientes binomiais."
+
+[Quadro 3: Alice e Bob leem do livro didático, discutindo a definição de coeficientes binomiais.]
+
+Alice: "De acordo com este livro, o coeficiente binomial é amplamente usado em matemática e estatística. É definido como o número de maneiras de escolher r objetos entre n, sem considerar a ordem."
+
+Bob: "E é dado pela razão entre n fatorial e r fatorial vezes n menos r fatorial."
+
+[Quadro 4: Alice e Bob estão calculando o número de grupos de 5 alunos para turmas com 10, 15 e 20 alunos.]
+
+Alice: "Vamos começar com a turma de 10 alunos. Usando a fórmula, obtemos..."
+
+Bob: "E comparando com o triângulo de Pascal, coincide perfeitamente!"
+
+[Quadro 5: Alice e Bob repetem os cálculos para turmas com 15 e 20 alunos, usando o triângulo de Pascal para determinar os coeficientes binomiais correspondentes.]
+
+Alice: "Olha, Bob! Usar o triângulo de Pascal para encontrar esses coeficientes é tão intuitivo. É incrível como esse método gráfico simples simplifica o cálculo de números tão complicados."
+
+Bob: "Com certeza! É fascinante como um padrão emerge desse triângulo, facilitando o cálculo de coeficientes binomiais para qualquer número de alunos na turma."
+
+[Quadro 6: A cena se afasta, mostrando Alice e Bob concentrados em seus estudos, com livros didáticos e anotações espalhados ao redor.]
+
+Narrador: "Enquanto Alice e Bob mergulham mais fundo no mundo das combinações e coeficientes binomiais, eles descobrem a interconexão da matemática e a beleza do triângulo de Pascal, abrindo caminho para mais exploração e descobertas."

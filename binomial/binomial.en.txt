@@ -1,0 +1,92 @@
+Binomial Coefficients
+=====================
+
+
+[Panel 1: Alice and Bob are sitting at a table with textbooks open, studying combinations and binomial coefficients.]
+
+Alice: "So, the teacher wants us to compute how many groups of 5 students we can draw from classes with 10, 15, and 20 students."
+
+Bob: "Right. We'll need to use combinations for that. Let's see..."
+
+[Panel 2: Alice and Bob are drawing Pascal's triangle in their notebooks, with numbers filling the rows.]
+
+Alice: "We also need to compare the values we compute with those from Pascal's triangle. It's fascinating how these numbers are connected."
+
+Bob: "Definitely. Pascal's triangle is a powerful tool for understanding binomial coefficients."
+
+[Panel 3: Alice and Bob read from their textbook, discussing the definition of binomial coefficients.]
+
+Alice: "According to this book, the binomial coefficient is widely used in mathematics and statistics. It's defined as the number of ways of choosing r objects out of n without regard to order."
+
+Bob: "And it's given by the ratio of n factorial and r factorial times n minus r factorial."
+
+[Panel 4: Alice and Bob are calculating the number of groups of 5 students for classes with 10, 15, and 20 students.]
+
+Alice: "Let's start with the class of 10 students. Using the formula, we get..."
+
+Bob: "And comparing it with Pascal's triangle, it matches perfectly!"
+
+
+[Panel 5: Alice and Bob repeat the calculations for classes with 15 and 20 students, using Pascal's triangle to determine the corresponding binomial coefficients.]
+
+Alice: "Look, Bob! Using Pascal's triangle to find these coefficients is so intuitive. It's amazing how this simple graphical method simplifies the computation of such complicated numbers."
+
+Bob: "Absolutely! It's fascinating how a pattern emerges from this triangle, making it easy to calculate binomial coefficients for any number of students in the class."
+
+[Panel 6: The scene zooms out, showing Alice and Bob engrossed in their studies, with textbooks and notes spread out around them.]
+
+Narrator: "As Alice and Bob delve deeper into the realm of combinations and binomial coefficients, they uncover the interconnectedness of mathematics and the beauty of Pascal's triangle, paving the way for further exploration and discovery."
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[Scene: Alice and Bob are at the school cafeteria, looking at a lottery ticket on a phone screen.]
+
+Alice:
+Bob, look — if we pick 6 numbers out of 60, we win the jackpot!
+
+Bob:
+Sounds easy! Let’s try. What are the odds?
+
+Alice: (pulls out notebook)
+Well… it’s not that simple. We need to calculate how many different combinations of 6 numbers we can choose from 60.
+
+Bob:
+Oh! That’s combinatorics, right? Isn’t that what binomial coefficients are for?
+
+Alice:
+Exactly! The number of combinations is written as “60 choose 6”, which is
+(606)=60!6!⋅(60−6)!
+(660)=6!⋅(60−6)!60!
+
+Bob: (types into calculator)
+Whoa… that’s over 50 million combinations!
+
+Teacher: (approaching)
+That’s why it’s so hard to win the lottery — the math is against you.
+
+Bob:
+But binomial coefficients also show up in Pascal’s triangle, right?
+
+Teacher:
+Yes — and in probability, algebra, and even in nature. But most people only notice when dreaming of getting rich.
+
+Alice: (laughs)
+So the real jackpot is understanding the math behind it?
+
+Teacher: (smiling)
+Now you’re thinking like mathematicians.

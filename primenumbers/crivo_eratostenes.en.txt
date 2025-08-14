@@ -1,0 +1,67 @@
+Sieve of Eratosthenes
+=====================
+
+[Panel 1: Alice and Bob are lying on their bellies on the floor, surrounded by math books and papers. They have a large sheet of paper spread out in front of them.]
+
+Alice: "Okay, Bob, let's tackle this math homework. We need to find all prime numbers below 100."
+
+Bob: "Got it, Alice. How do we start?"
+
+[Panel 1: Alice holds up a paper with the title "Sieve of Eratosthenes" written on it, a determined look on her face.]
+
+
+Alice: "We're going to use the Sieve of Eratosthenes. First, we list all the numbers from 2 to 100 on this paper."
+
+---
+
+[Panel 2: Alice and Bob start writing down numbers on the paper, their expressions focused.]
+
+Alice: "Now, we'll start crossing out multiples of the smallest prime number, 2."
+
+[Panel 2: Alice and Bob are busy crossing out multiples of 2 on their paper.]
+
+---
+
+Alice: "See? Now we move to the next unmarked number, 3, and cross out all its multiples. We keep going until we've marked out all non-prime numbers."
+
+[Panel 3: Alice and Bob continue the process, marking out multiples of 3, 5, and so on, their determination evident.]
+
+Alice: "Look, Bob! The sieve is working perfectly. We're narrowing down the list to just the prime numbers."
+
+---
+
+[Panel 4: Finally, Alice and Bob finish their task, revealing a list of prime numbers neatly written on their paper.]
+
+Bob: "Great job, Alice! We did it!"
+
+Alice: "Exactly, Bob."
+
+[Panel 7: Alice and Bob exchange a satisfied look, proud of their accomplishment as they review their list of prime numbers.]
+
+Alice and Bob together: "Prime numbers, conquered!"
+
+---
+
+Note:
+
+The Sieve of Eratosthenes is a method for finding all prime numbers up to a specified integer \( n \). It was created by the ancient Greek mathematician Eratosthenes, who lived in the 3rd century BCE. This method is remarkably efficient and straightforward.
+
+Here's how it works: you start by listing all numbers from 2 to \( n \). Then, you repeatedly identify the smallest unmarked number in the list (which will always be prime), and mark all of its multiples as composite (i.e., not prime). By the time you finish this process, the unmarked numbers remaining on your list will be prime.
+
+One important optimization technique used in the Sieve of Eratosthenes is to limit the checking process to numbers up to the square root of \( n \). This optimization significantly reduces the number of iterations required, improving the algorithm's efficiency. By recognizing that any non-prime number \( m \) must have a prime factor less than or equal to its square root, unnecessary iterations are avoided.
+
+Although there are other algorithms with better theoretical time complexities for specific scenarios, such as the Sieve of Atkin and segmented sieves, the Sieve of Eratosthenes remains a popular choice due to its simplicity and practical efficiency. Its time complexity of \( O(n \log \log n) \) makes it highly suitable for generating prime numbers efficiently in most practical applications, particularly when \( n \) is not exceedingly large.
+
+
+  1  2  3  X  5  X  7  X  X  X
+ 11  X 13  X  X  X 17  X 19  X
+  X  X 23  X  X  X  X  X 29  X
+ 31  X  X  X  X  X 37  X  X  X
+ 41  X 43  X  X  X 47  X  X  X
+  X  X 53  X  X  X  X  X 59  X
+ 61  X  X  X  X  X 67  X  X  X
+ 71  X 73  X  X  X  X  X 79  X
+  X  X 83  X  X  X  X  X 89  X
+  X  X  X  X  X  X 97  X  X  X
+
+

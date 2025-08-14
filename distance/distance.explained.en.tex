@@ -1,0 +1,290 @@
+\epigraph{``\textit{`Would you tell me, please, which way I ought to go from here?'\\
+ `That depends a good deal on where you want to get to,' said the Cat.\\
+`I don't much care where--' said Alice.\\
+`Then it doesn't matter which way you go,' said the Cat.\\
+`--so long as I get somewhere,' Alice added as an explanation.}''}{Lewis Carroll, \textit{Alice's Adventures in Wonderland}}    
+
+
+
+Distance is usually taken as a numerical value that represents how far apart
+two points are in space. But it may also be used to mean a mensure of difference
+between two distinct objects.
+
+\section*{What is Distance?}
+
+You probably know about distance from math or physics class—how far it is from
+point A to point B. But did you know there are tons of ways to measure
+distance, and they’re not just about points or locations? You’re probably using
+some of them in your daily life without even noticing! Let’s explore a few cool
+types of distances, from the one you learn in school to ones that help you
+navigate cities, write a message, play games, or even pick your next Netflix
+binge. 
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{images/distances_board_destinations.png}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{distance/distance.en.pdf}
+
+
+\subsection*{Euclidean Distance: The Straight-Line Classic}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\vspace{-12pt}
+\begin{center}
+\input{distance/euclidean-distance-example-figure.tex}
+\end{center}
+\caption{Drone's straight-line path from school ($A=(2, 3)$) to friend's house ($B=(5, 7)$) in miles.}\label{fig-euclideandistance}
+\end{wrapfigure}
+
+This is the classic distance you learn in math class! Euclidean distance is the
+straight-line path from one point to another, like if you could fly directly to
+a spot, ignoring obstacles like buildings or rivers.
+
+Picture flying your drone from school at point $A=(2, 3)$ to your friend's
+house at $B=(5, 7)$. The Euclidean distance tells you how far it'd travel in a
+straight line.
+
+Here's the equation for the Euclidean distance between points $A=(x_1, y_1)$
+and $B=(x_2, y_2)$:
+\[
+d_{\text{Euclidean}} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} .
+\]
+
+For our map example with points $A=(2, 3)$ and $B=(5, 7)$ in miles, the
+step-by-step calculation is shown in Figure \ref{fig-euclideandistance}. So,
+your drone flies 5 miles straight to your friend's house!
+
+
+\vspace{2.5cm} 
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 80pt 0pt 80pt, clip, width=0.65\textwidth]{images/primenumberheroes_007_map.png}
+\end{figure}
+
+
+
+
+
+
+\newpage
+\clearpage
+\subsection*{Manhattan Distance: City Blocks}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\begin{center}
+\input{distance/manhattan-distance-example-figure.tex}
+\end{center}
+\caption{Autonomous vehicle's three possible paths (in orange, green, and blue) from school ($A=(2, 3)$) to friend's house ($B=(5, 7)$) in miles, all with the same 7-mile length.}
+\label{fig-manhattandistance}
+\end{wrapfigure}
+Manhattan distance, also called taxicab distance, is like navigating a city
+grid where you can only move along streets, not cut through buildings. It's the
+total distance you travel by moving horizontally and vertically.
+%Imagine an
+%autonomous delivery vehicle weaving through city blocks to drop off your
+%favorite snacks! 
+Fun fact: it's also like how a rook moves in chess--straight
+lines only, no diagonals.
+
+Remember that trip from school at point $A=(2, 3)$ to your friend's house at
+$B=(5, 7)$? Now, instead of a drone flying straight over, picture an
+autonomous delivery vehicle driving along the city grid. It has to follow the
+streets, moving right and up, with each block being 1 mile long. Manhattan
+distance shows you how far it has to drive.
+
+
+For points $A=(x_1, y_1)$ and $B=(x_2, y_2)$, the Manhattan distance is given by:
+\[
+d_{\text{Manhattan}} = |x_2 - x_1| + |y_2 - y_1| .
+\]
+
+Considering the trip from $A=(2, 3)$ to $B=(5, 7)$, with each block as 1 mile:
+\[
+d = |5 - 2| + |7 - 3| = 3 + 4 = 7
+\]
+
+So, the vehicle drives 7 miles to get to your friend's house--longer than the
+drone's 5 miles, because it can’t go straight! Figure \ref{fig-manhattandistance}
+shows three possible paths the vehicle could take, all with the same 7-mile length.
+
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 80pt 0pt 80pt, clip, width=0.65\textwidth]{images/primenumberheroes_008_map.png}
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+\newpage
+\clearpage
+\subsection*{Chebyshev Distance: Moving Like a Chess King}
+
+Chebyshev distance is the maximum of the horizontal or vertical distance
+between two points. Think of moving like a king in chess, where you can go one
+step in any direction (up, down, left, right, or diagonal). The distance is the
+biggest single gap you need to cover.
+
+Imagine Alice, straight out of Wonderland, playing a wild chess game against
+the Queen of Hearts! Her king needs to move from point $A=(2, 2)$ to $B=(6, 5)$
+to outsmart the Queen. Unlike a rook, which slides along streets like Manhattan
+distance, or Alice herself zipping straight across the board like a drone with
+Euclidean distance, the king moves diagonally or straight, taking the fewest
+steps possible. Chebyshev distance tells you how many moves the king needs to
+win the match.
+
+%Picture playing a chess game where your king needs to move from point $A=(2,
+%2)$ to $B=(6, 5)$ to outsmart your opponent. Unlike a rook, which slides along
+%streets like Manhattan distance, or Alice who could walk straight over the
+%board with Euclidean distance, the king moves diagonally or straight, taking
+%the fewest steps possible. Chebyshev distance tells you how many moves it
+%takes.
+
+For points $A=(x_1, y_1)$ and $B=(x_2, y_2)$, the Chebyshev distance is given by
+\[
+d_{\text{Chebyshev}} = \max(|x_2 - x_1|, |y_2 - y_1|) .
+\]
+
+For the king's move from $A=(2, 2)$ to $B=(6, 5)$:
+\[
+d = \max(|6 - 2|, |5 - 2|) = \max(4, 3) = 4
+\]
+So, Alice's king takes 4 moves to reach $B$, compared to the rook's 7 or Alice's straight-line 5 units!
+
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.65\textwidth]{images/distances_comicstyle_2.png}
+\end{figure}
+
+
+
+\newpage
+\clearpage
+
+\subsection*{Hamming Distance: Spotting Differences}
+
+Hamming distance measures how many positions differ between two strings of
+equal length. It's like comparing two lists to see how many items don't match.
+This is super useful when you're comparing things like codes or choices.
+
+Suppose you and your friend are picking toppings for a pizza. Your choices are
+``pepperoni, mushrooms, olives'' and your friend's are ``pepperoni, onions,
+olives.'' Hamming distance counts how many toppings differ.
+
+\[
+d_{\text{Hamming}} = \text{number of positions where symbols differ}
+\]
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+  \includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.3\textwidth]{images/pizza_toppings.png}\hspace{1cm}
+\includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.3\textwidth]{images/hammingdistance.png}
+\end{figure}
+
+
+
+
+
+\subsection*{Cosine Distance: How Similar Are You?}
+
+Cosine distance measures how similar two things are by looking at the angle between them, not their physical distance. That means, to acchieve this, everything will have to be represented as vectors in space, so we may compute the angle between them. It's used in recommendation systems to match stuff like movies or songs to your tastes.
+
+Suppose you have a movie represente by the vector $\mathbf{x}$ and another one represented by $\mathbf{y}$, the cosine distance between them is given by
+\[
+d_{\text{Cosine}} = 1 - \cos(\theta) = 1 - \frac{\mathbf{x} \cdot \mathbf{y}}{|\mathbf{x}| |\mathbf{y}|}.
+\]
+Where $\mathbf{x} \cdot \mathbf{y}$ is the dot product, and $|\mathbf{x}|, |\mathbf{y}|$ are the vector lengths.
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+  \includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.2\textwidth]{images/cosine.png}
+\end{figure}
+
+
+
+
+
+\newpage
+\clearpage
+\subsection*{Levenshtein Distance: Fixing Typos}
+
+Levenshtein distance (or edit distance) measures how many changes (insertions,
+deletions, or substitutions) you need to turn one word into another. It’s used
+in spellcheckers to suggest corrections when you mistype.
+
+Imagine you accidentally type ``jitten'' in a text, but you meant ``kitten.'' The j
+and k keys are next to each other, so it's an easy typo! Your phone's
+spellchecker uses Levenshtein distance to figure out how close your typo is to
+the right word.
+
+For two strings, the Levenshtein distance is:
+\[
+d_{\text{Levenshtein}} = \text{minimum number of single-character edits}.
+\]
+
+To fix ``jitten'' to ``kitten'': \[ \text{Substitute j with k: } jitten \to
+kitten \] So, $d = 1$ (one substitution). You could delete j and insert k, but
+that's two edits, and Levenshtein picks the fewest. Now, for a trickier typo
+like ``jiten'' to ``kitten'' ($d=2$, substitute j with k, insert t), your
+spellchecker might also suggest ``jitney'' (2 edits), ``jute'' (2 edits), or
+``gotten'' (3 edits). Note that a spellchecker prioritizes minimum edits and
+common words when listing suggestions.
+
+% https://phiresky.github.io/levenshtein-demo/
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\textwidth]{images/levenshtein_distance.png}
+  \caption{Editing ``jitten'' to ``kitten'' and ``jiten'' to ``kitten.''}\label{fig:levenshteinkitten}
+\end{figure}
+
+
+%Let's suppose you accidentally type ``jitten'' in a text, but you meant ``kitten.''. 
+%After all, the j and k keys are direct neighbours, and you unintentionally made a typo. 
+%Your phone's spellchecker uses Levenshtein distance to figure out how close your typo is to the right word.
+%It tuns out that, you just need on substitution: $j \rightarrow k$. Note that, you could also
+%remove the j and insert a k, but that's two operations, and we choose the minimum effort alternative.
+%
+%We might define the Levenshtein distance as:
+%\[
+%d_{\text{Levenshtein}} = \text{minimum number of single-character edits} .
+%\]
+%
+%Suppose now you typed ``jiten''. Now you not only misttyped the k but also
+%missed the second t. A spellchecker might suggest you ``kitten'' (2),
+%``jitney'' (2), jute'' (2), ``gotten'' (3), etc, where we have shown in
+%parentheses the number of edit operations necessary to convert the typo into a
+%valid word. Notice also that not only the distance matters, but also which
+%words are more frequently used. So, spellcheckers might also suggest based on
+%the words frequency of occurrence or even context (previous or/and next words).
+%
+
+
+\subsection*{Why This Matters}
+
+Distances aren't just about maps or math homework--they're everywhere! Whether
+you're walking to a store, comparing game strategies, picking a movie, or
+fixing a typo, these distances help make sense of the world. Next time you're
+navigating a city or scrolling through recommendations, you might just spot one
+of these distances at work!
+

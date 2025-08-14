@@ -1,0 +1,274 @@
+\epigraph{``The whole without the part is not whole,\\
+The part without the whole is not part,\\
+But if the part makes the whole, being a part,\\
+Do not say it is a part, being the whole.''}{Gregório de Matos, \textit{To the arm of the same Christ Child when it appeared}}
+
+
+Ready to crack numbers and polynomials like a math detective? Factoring is the
+art of splitting them into simpler, bite-sized pieces that, when
+multiplied back together, give you the original expression. Imagine
+you have a complex puzzle, and factoring is the process of finding all the
+individual pieces that fit perfectly to form the complete picture.
+This fundamental concept in mathematics allows us to see the hidden structures.
+
+\vfill
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/nun-sculpture.png}
+\end{figure}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{factoring/factoring.en.pdf}
+
+
+\section*{The Factor Fix: Basics and Fundamental Theorems}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/factoringfun.png}
+\end{wrapfigure}
+
+At its core, \emph{factorization} (or \emph{factoring}) is about decomposing a
+mathematical object into a product of other, usually simpler, objects called
+\emph{factors}. Think of it like this: if you have the number $12$, you can factor
+it into $2 \times 6$, or $3 \times 4$, or even $2 \times 2 \times 3$. Each of
+these numbers ($2, 3, 4, 6$) are factors of $12$.
+
+Now, let's focus on the key figure: the \emph{Fundamental Theorems} that make
+factorization so powerful and unique.
+
+
+
+\subsection*{The Fundamental Theorem of Arithmetic}
+
+This theorem is a cornerstone of number theory. It states that every integer
+greater than $1$ either is a prime number itself or can be represented as a
+product of prime numbers, and this representation is unique, apart from the
+order of the factors. A \emph{prime number} is a whole number greater than $1$
+that has no positive divisors other than $1$ and itself (examples: $2, 3, 5, 7,
+11$).
+
+For example, let's take the number $12$.
+We can break it down:
+$$12 = 2 \times 6$$
+$$6 = 2 \times 3$$
+So, $12 = 2 \times 2 \times 3$.
+No matter how you start factoring $12$, you will always end up with two $2$s
+and one $3$ as its prime factors. This uniqueness is incredibly important for
+many areas of mathematics and computer science.
+
+
+
+\subsection*{The Fundamental Theorem of Algebra}
+
+Moving from numbers to polynomials, this theorem tells us something equally
+profound. It states that every non-constant polynomial with complex
+coefficients has at least one complex root. A powerful consequence of this is
+that every non-constant polynomial can be factored into \emph{linear factors} over
+the complex numbers. This factorization is unique up to the order of the
+factors and multiplication by non-zero constants.
+
+What does ``linear factors over complex numbers'' mean? A linear factor is
+simply something like $(x - a)$, where $a$ is a number. While you'll mostly
+work with \emph{real numbers} (the numbers you're familiar with, like $2$, $-5$,
+$0.5$, $\sqrt{2}$), the Fundamental Theorem of Algebra tells us that to
+guarantee every non-constant polynomial can be factored completely into
+linear factors, we sometimes need to consider a broader set of numbers called
+\emph{complex numbers}. These include the real numbers, but also numbers that
+involve the imaginary unit (often denoted as $i$), which allows us to find
+roots for polynomials that don't have real number solutions.
+
+For example, consider the polynomial $x^2 - 1$.
+Using our factoring skills, we know this is a difference of squares:
+$$x^2 - 1 = (x - 1)(x + 1)$$
+Here, the linear factors are $(x - 1)$ and $(x + 1)$, and the roots are $x=1$
+and $x=-1$, which are real numbers.
+
+Another example: $x^2 + 1$. If you try to find real numbers $x$ such that $x^2
++ 1 = 0$, you'll find there are none (because $x^2$ is always non-negative, so
+$x^2+1$ is always at least $1$). This means $x^2 + 1$ cannot be factored into
+linear factors using only real numbers. However, the Fundamental Theorem of
+Algebra assures us that if we extend our number system to include complex
+numbers, we can factor it. It's good to know that
+some polynomials won't factor nicely using only real numbers, but they always
+will if we consider complex numbers. 
+
+To solve this factorization, we need to deal with \emph{Complex numbers},
+numbers that can be expressed in the form $a + bi$, where $a$ and $b$ are real
+numbers, and $i$ is the imaginary unit, satisfying $i^2 = -1$. While this might
+sound complicated, it means that even if a polynomial doesn't have ``nice'' real
+number roots, it will always have roots (and thus factors) if we allow for
+complex numbers.
+If we only consider real numbers, $x^2+1$ doesn't have any roots. However, using complex numbers, we can factor it:
+$$x^2 + 1 = (x - i)(x + i)$$
+Here, $i$ and $-i$ are the complex roots. 
+This uniqueness of polynomial factorization is a key aspect of polynomial
+algebra, mirroring the uniqueness of prime factorization in integers.
+
+
+
+\section*{How Computers Factor Numbers}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/computerthinking.png}
+\end{wrapfigure}
+
+When you need to factor a number into its prime factors--like breaking $100$
+into $2 \times 2 \times 5 \times 5$--you might use a method you learned in
+school called \emph{trial division}. This is where you try dividing the number by
+small prime numbers (like $2, 3, 5, 7$, and so on) until you find all the
+factors. For small numbers, like $100$ or even $1,000$, trial division is easy
+and works well. You just keep dividing until you can't anymore, and what's left
+is either a prime number or $1$. For example, to factor $28$, you divide by $2$
+to get $14$, divide by $2$ again to get $7$, and since $7$ is prime, you're
+done: $28 = 2 \times 2 \times 7$.
+
+But what happens when the number is huge, like a million, a billion, or even
+bigger? Trial division gets really slow because you might have to check
+thousands or millions of possible divisors. Imagine trying to factor a number
+with $100$ digits--it would take forever by hand! That's where computers come
+in, using smarter and faster methods to tackle big numbers. Let's take a look
+at a few of these advanced techniques that mathematicians and computer
+scientists use in practice.
+
+\begin{itemize}
+
+    \item \emph{Trial Division (The School Method):} Just like in school, the
+computer tries dividing the number by small primes ($2, 3, 5$, etc.) up to a
+certain point, usually the square root of the number. This
+works great for small numbers or when the number has small prime factors.  
+
+    \item \emph{Pollard's Rho Algorithm:} This is a clever method that uses a
+random-like process to find factors. It's like a detective following clues to
+catch just one prime factor, which can then help break down the number further.
+It's great for medium-sized numbers (like those with $10$ to $20$ digits) or
+when the number has a smallish prime factor.  
+It's much faster than trial division for bigger numbers and feels a bit like magic because it uses randomness to solve the problem!
+
+    \item \emph{Quadratic Sieve:} This method is like a super-smart puzzle
+solver. It looks for patterns in numbers to find pairs that can be used to
+split the original number into factors. It's way faster than trial division for
+big numbers. Perfect for numbers with around $50$ to $100$ digits, like those
+used in some computer security systems.  
+
+    \item \emph{General Number Field Sieve (GNFS):} This is the heavyweight
+champion of factoring algorithms. It uses advanced math
+to break down huge numbers into their prime factors.  GNFS
+is the go-to method for massive numbers, like those with $150$ digits or more,
+often found in cryptography (the science of secure communication). It's the
+fastest way to factor really big numbers, and it's used in real-world
+challenges, like breaking encryption codes in math competitions.
+
+\end{itemize}
+
+\subsection*{How Computers Choose}
+
+In practice, computers often combine these methods. They might start with trial division to
+catch small factors, then use Pollard's Rho for medium-sized factors, and
+switch to Quadratic Sieve or GNFS for huge numbers. At each step, the computer
+checks if the remaining number is prime (using fast tests) to avoid extra work.
+This teamwork of algorithms makes factoring faster and practical, even for
+numbers so big you couldn't write them down in a lifetime!
+
+However, even with these incredibly smart algorithms, factoring truly massive
+numbers--especially those that are the product of two very large prime
+numbers--remains an incredibly difficult problem. This inherent difficulty is
+precisely why it forms the backbone of many modern cryptosystems. The security
+of your online banking, secure messages, and digital signatures often relies on
+the fact that it would take even the most powerful computers an impossibly long
+time to factor these enormous numbers and break the code.
+
+
+\section*{Real-World Applications of Factorization}
+
+Factorization isn't just a theoretical concept; it's a workhorse behind many
+technologies and scientific fields. Here's how this ``breaking down'' process
+powers the world around us:
+
+\begin{itemize}
+\item Control Systems:
+In engineering, especially in \emph{control systems} (like the cruise control
+in your car, or the autopilot in an airplane), polynomial factorization is
+crucial. Engineers use polynomials to model the behavior of dynamic systems. By
+factoring these polynomials, they can find the ``poles'' and ``zeros'' of the
+system. The location of these poles in the complex plane determines the
+\emph{stability} of the system. A stable system is one that returns to equilibrium
+after a disturbance, without spiraling out of control. Factoring helps
+engineers design systems that are reliable and safe.
+
+\item Digital Signal Processing (DSP):
+Polynomial factorization is extensively employed in \emph{digital signal
+processing}, particularly for designing \emph{filters}. Filters are essential for
+tasks like removing noise from audio recordings, enhancing images, or
+separating different frequencies in a signal. The design of these digital
+filters often involves finding the roots of polynomials, which is achieved
+through factorization.
+
+A fascinating example of prime factorization is the $44100\text{ Hz}$ sampling rate used in audio.
+This specific frequency was chosen because it's highly factorizable by small
+prime numbers ($44100 = 2^2 \times 3^2 \times 5^2 \times 7^2$). This property
+makes it incredibly useful for \emph{resampling} (changing the sample rate of
+audio) and \emph{filtering} using techniques like \emph{poly-phase decomposition}.
+This allows for efficient and high-quality audio manipulation, ensuring your
+music sounds great!
+
+\item Computer Algebra Systems (CAS):
+Have you ever used a calculator that can solve equations symbolically, not just
+numerically? That's a ``computer algebra system'' (CAS) at work! These powerful
+software tools (like Wolfram Alpha or Maple) are used for \emph{symbolic
+computation}, meaning they manipulate mathematical expressions in terms of
+symbols rather than just numbers. Polynomial factorization is a fundamental
+operation within these systems. When you ask a CAS to simplify an expression or
+solve a polynomial equation, it often relies on sophisticated factorization
+algorithms to break down the expressions into their simplest components.
+
+\item Coding Theory:
+In the world of \emph{coding theory}, polynomials are not just abstract
+mathematical objects; they are used to construct \emph{error-correcting codes}.
+These codes are vital for ensuring reliable data transmission and storage.
+Think about sending data over the internet or storing it on a hard drive --
+sometimes errors can occur. Error-correcting codes add redundancy to data in a
+smart way, often using polynomial algebra. Factorization of polynomials over
+finite fields helps in designing and decoding these codes, allowing systems to
+detect and even correct errors, ensuring your messages arrive intact and your
+data remains uncorrupted.
+
+\item Algebraic Geometry:
+This advanced field of mathematics uses tools from abstract algebra to study
+geometric objects. Polynomial factorization plays a crucial role in \emph{algebraic
+geometry}, where it is used to study the properties of \emph{algebraic
+varieties}. An algebraic variety is essentially the set of all solutions to a
+system of polynomial equations. By factoring the polynomials that define these
+varieties, mathematicians can understand their structure, their intersections,
+and their fundamental geometric properties. It's like using algebraic keys
+(factors) to unlock the secrets of geometric shapes.
+
+\item Numerical Analysis:
+In \emph{numerical analysis}, which deals with algorithms for solving problems
+of continuous mathematics (like calculus and differential equations),
+polynomial interpolation and approximation techniques often involve factoring
+polynomials. When you try to approximate a complex function with a simpler
+polynomial, or find a polynomial that passes through a set of given points
+(interpolation), factorization can simplify the process and improve the
+accuracy and efficiency of the numerical methods. It helps in finding the roots
+of these approximating polynomials, which are often critical for the problem at
+hand.
+
+\end{itemize}
+
+
+
+\section*{Why This Matters}
+
+From the smallest prime numbers to the most complex polynomial equations,
+factorization is a fundamental concept that underpins much of mathematics and
+its real-world applications. It unlocks the hidden secrets of numbers, enables
+advanced technological feats, and provides the mathematical framework for
+understanding complex systems. So, the next time you listen to music, use a
+computer, or even just observe a stable structure, remember that the simple yet
+profound idea of ``breaking things down'' through factorization is likely at
+play!
+

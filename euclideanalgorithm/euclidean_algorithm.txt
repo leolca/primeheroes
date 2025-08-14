@@ -1,0 +1,39 @@
+[Quadro 1: Alice e Bob estão sentados à mesa com seus livros de matemática abertos, parecendo empolgados enquanto leem sobre o Algoritmo de Euclides.]
+
+Alice: "Bob, você sabia que podemos encontrar o maior divisor comum (mdc) de dois números usando o Algoritmo de Euclides? É um método tão simples e elegante!"
+
+Bob: "Sério? Como funciona?"
+
+[Quadro 2: Alice explica o Algoritmo de Euclides a Bob, escrevendo um exemplo em um pedaço de papel.]
+
+Alice: "Certo, vamos pegar dois números, digamos 252 e 105. Aplicamos repetidamente o algoritmo da divisão e pegamos os restos até chegarmos a zero. O último resto não nulo é o mdc."
+
+Bob: "Entendi! Então, dividimos 252 por 105, que dá um resto de 42. Depois dividimos 105 por 42, e assim por diante?"
+
+Alice: "Exatamente. Eventualmente, descobriremos que o mdc é 21."
+
+[Quadro 3: Alice e Bob trabalham em mais alguns exemplos, calculando o mdc de números maiores com entusiasmo.]
+
+Bob: "Uau, isso é tão legal! Podemos encontrar o mdc de números grandes tão facilmente. Parece um jogo divertido."
+
+Alice: "E o melhor de tudo é que nosso professor disse que esse algoritmo tem aplicações no mundo real."
+
+[Quadro 4: O professor, que está por perto, entra na conversa.]
+
+Professor: "Isso mesmo! O Algoritmo de Euclides não é apenas para encontrar o mdc. Ele também é usado para encontrar inversos multiplicativos no algoritmo de criptografia RSA, que roda nos seus navegadores e celulares."
+
+Bob: "Então, esse algoritmo ajuda a proteger nossas comunicações online? Isso é incrível!"
+
+[Quadro 5: O professor continua a explicar mais aplicações enquanto Alice e Bob escutam atentamente.]
+
+Professor: "Sim, e tem mais. O Algoritmo de Euclides também é usado na teoria de codificação para detecção e correção de erros, e em gráficos de computador para desenhar linhas e curvas de forma eficiente."
+
+Alice: "Eu nunca percebi o quão versátil esse algoritmo é. Ele está em toda parte!"
+
+[Quadro 6: Alice e Bob parecem determinados e animados enquanto mergulham novamente em seus livros.]
+
+Alice: "Vamos dominar esse algoritmo, Bob. Entendê-lo profundamente pode abrir tantas possibilidades."
+
+Bob: "Com certeza, Alice! Quem diria que a matemática poderia ser tão divertida e prática?"
+
+Narrador: "Com seu novo conhecimento do Algoritmo de Euclides, Alice e Bob estão ansiosos para explorar suas muitas aplicações, desde a criptografia até gráficos de computador e muito mais."

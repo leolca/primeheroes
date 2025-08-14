@@ -1,0 +1,45 @@
+Criptografia RSA
+================
+
+
+[Quadro 1: Alice e Bob estão sentados à mesa, livros didáticos e papéis espalhados ao redor deles. Ambos têm uma expressão confusa enquanto examinam uma lista de números compostos.]
+
+Professor (fora do painel): "Seu dever de casa é fatorar esses números compostos: 14, 33, 65, 221, 437, 1517, 3869, 8633, 17741, 41087, 620497."
+
+[Quadro 1: Alice e Bob estão trabalhando para fatorar os números, mas começam a parecer cada vez mais perplexos conforme os números ficam maiores.]
+
+Alice: "Isso está ficando realmente difícil, Bob. Fatorar esses números grandes está demorando muito!"
+
+Bob: "Eu sei, Alice. Deve haver uma maneira mais fácil de fazer isso."
+
+---
+
+[Quadro 2: Alice e Bob recorrem aos seus laptops, pesquisando na internet por um atalho para fatorar números grandes.]
+
+Alice: "Vamos ver se conseguimos encontrar um truque ou algo assim para facilitar isso."
+
+---
+
+[Quadro 3: Alice e Bob estão olhando para a tela do laptop, seus olhos se abrindo em surpresa enquanto leem sobre a criptografia RSA.]
+
+Bob: "Espere, Alice, olhe! Essa coisa de criptografia RSA se baseia no fato de que fatorar números grandes é um problema difícil para o qual ainda não foi encontrada uma solução fácil até hoje."
+
+Alice: "É por isso que é tão seguro! É baseado em um problema que nem mesmo a internet consegue resolver rapidamente."
+
+Bob: "Exatamente! Não é à toa que é usado para proteger informações sensíveis online."
+
+[Quadro 3: Alice e Bob estão discutindo animadamente sua descoberta, com exemplos de onde a criptografia RSA é usada exibidos na tela do laptop.]
+
+Alice: "Olha, Bob, a criptografia RSA é usada em bancos online, aplicativos de mensagens seguras e até mesmo para proteger nossas senhas!"
+
+Bob: "Uau, então fatorar esses números não é apenas para o dever de casa. Na verdade, é a base para manter nossas informações seguras online!"
+
+---
+
+[Quadro 4: Alice e Bob compartilham um olhar determinado, percebendo a importância de seu dever de casa para entender a criptografia do mundo real.]
+
+Alice: "Vamos continuar trabalhando nisso, Bob. Quem sabe, talvez um dia sejamos nós que criaremos sistemas de criptografia seguros!"
+
+[Quadro 4: A cena se afasta, mostrando Alice e Bob continuando a trabalhar em seu dever de casa, sua determinação evidente.]
+
+Narrador: "Graças à sua tarefa de casa, Alice e Bob descobrem o papel fundamental da fatoração de números grandes na criptografia RSA, percebendo sua importância na segurança da comunicação e das transações online."

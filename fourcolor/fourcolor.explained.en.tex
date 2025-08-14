@@ -1,0 +1,99 @@
+\epigraph{``Simplicity is the final achievement. After one has played a vast quantity of notes and more notes, it is simplicity that emerges as the crowning reward of art.''}{Frédéric Chopin}
+
+Imagine you have a map of the world, or even just a map of your country, and
+you want to color each different region. The only rule is that any two regions
+sharing a border must have different colors. How many colors do you think you'd
+need? Three? Five? It seems like a simple question, right? Yet, this seemingly
+straightforward problem, known as the \emph{Four Color Theorem}, puzzled
+mathematicians for over a century! It's a mind-blowing idea: no matter how
+complicated a map is, you only ever need a maximum of four colors to color it
+without adjacent regions sharing the same hue. Its proof, finally cracked in
+1976 with the groundbreaking help of computers, marked a significant moment in
+mathematics.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.4\textwidth]{images/selfavoidingwalk.pdf}
+  \caption{Self-avoiding walk (black line) on a grid, where each of the regions created by the path is colored. Four colors are used in a way that no two adjacent regions share a color, demonstrating the four-color theorem (Wikimedia Commons).}\label{fig:selfavoidingwalk}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{fourcolor/fourcolor.en.pdf}
+
+\section*{Four Colors}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/fourcolorsescher.png}
+\end{wrapfigure}
+
+
+The \emph{Four Color Theorem} states that for any map drawn on a flat surface
+(like a piece of paper or a globe), it is always possible to color the regions
+using no more than four colors, such that no two adjacent regions (regions that
+share a common border, not just a single point) have the same color.
+
+The story of this theorem began in 1852 when Francis Guthrie, a student at
+University College London, noticed this pattern while coloring a map of the
+counties of England. He posed the question to his brother, who then passed it
+on to his mathematics professor, Augustus De Morgan. From there, it spread
+through the mathematical community, captivating some of the brightest minds of
+the era. Many attempts were made to prove it, and some even published what they
+thought were proofs, only for errors to be found later. This elusive problem
+became one of the most famous unsolved conjectures in mathematics.
+
+The big breakthrough finally came in 1976, when mathematicians Kenneth Appel
+and Wolfgang Haken, from the University of Illinois, announced they had proven
+the theorem. What made their proof so revolutionary, and at the time,
+controversial, was its heavy reliance on computers.
+
+
+
+
+\section*{Beyond Maps}
+
+%This theorem isn't just for maps! It helps in scheduling (e.g., assigning exam
+%times), resource allocation (e.g., dividing tasks), telecommunications (e.g.,
+%frequency planning), network security (e.g., encryption paths), and even game
+%level design.
+
+
+While the theorem's origin is rooted in maps, its core idea--how to efficiently
+assign ``labels'' or ``properties'' to interconnected items without
+conflict--has surprising applications in many other fields. This is because
+many real-world problems can be represented as ``graphs'' where items are
+``nodes'' and connections are ``edges,'' similar to regions and borders on a
+map. ``Coloring'' these graphs then means assigning a property.
+
+Here are some examples of applications of these ideas:
+\begin{itemize}
+\item Scheduling: For instance, assigning exam times so no student has two exams at once.
+\item Resource Allocation: Like dividing tasks among workers or machines to avoid conflicts.
+\item Telecommunications: Planning which frequencies different cell phone towers should use to avoid interference.
+\item Network Security: Designing secure computer networks to prevent conflicting access or vulnerabilities.
+\item Game Level Design: Even in video games, ensuring different interactive elements or zones within a level don't conflict in unexpected ways.
+\end{itemize}
+
+
+\section*{Why This Matters}
+
+The Four Color Theorem shows that simple ideas can hide epic, complex
+proofs--it took a while and was finally nailed with computer power in 1976!
+Computers cracked it by checking millions of cases. Plus, some puzzles stay
+unsolved--like the Collatz Conjecture, where you start with any number, halve
+if even, or do $3n+1$ if odd, and see if it always hits 1 (still a mystery!).
+Even crazier, Gödel said in 1931 that some truths might never have proof,
+blowing our minds about math's limits.
+
+
+
+% https://en.wikipedia.org/wiki/Collatz_conjecture#/media/File:Collatz_conjecture_tree_visualization.png
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{images/collatz.png}
+  \caption{Visualization of Collatz conjecture tree (Dkobak, 2025).}\label{fig:collatz}
+\end{figure}

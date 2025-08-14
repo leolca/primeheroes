@@ -1,0 +1,16 @@
+Alice:
+Você já reparou que o número π aparece em tudo que é redondo? Até na pizza!
+
+Bob:
+Uau! Que legal! Será que existem outras constantes que também aparecem no nosso dia a dia?
+
+Alice:
+Vamos descobrir…
+Segundo a IA, o π está em tudo que é cíclico — rodas, ondas, oscilações...
+Tem também o número de Euler, o e, que aparece quando algo cresce ou decai continuamente: populações, elementos radioativos, investimentos…
+
+Bob (interrompendo, animado):
+E aquela tal de razão áurea? Já vi isso em arte, plantas, até em conchas!
+
+Alice:
+Exato! Essas constantes estão por toda parte. A matemática tá escondida até nas coisas mais bonitas.

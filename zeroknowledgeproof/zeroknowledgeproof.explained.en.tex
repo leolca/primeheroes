@@ -1,0 +1,173 @@
+\epigraph{``(...) when you have eliminated the impossible whatever remains, however improbable, must be the truth.''}{Arthur Conan Doyle, \textit{The Sign of the Four}}
+
+Ever wanted to prove something amazing without revealing how you did it?
+Imagine you know a secret, but you don't want to tell anyone the secret itself,
+just prove that you do know it. Sounds like something out of a spy movie,
+right? Well, thanks to some seriously clever math, this is exactly what
+\emph{Zero-Knowledge Proofs (ZKPs)} allow us to do!
+
+Born in the 1980s, ZKPs are like magical mathematical tools that let one person
+(the ``prover'') convince another person (the ``verifier'') that they possess
+certain information, without actually giving away any details about that
+information. It's all about proving knowledge, not revealing the knowledge
+itself. These proofs use advanced mathematical concepts, but the core idea is
+surprisingly intuitive. 
+
+\vfill
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/peephole.png}
+\end{figure}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{zeroknowledgeproof/zeroknowledgeproof.en.pdf}
+
+
+\section*{The Secret Trick: What Are ZKPs?}
+
+At its heart, a zero-knowledge proof is a method where you can convince someone
+you know something without revealing what you know. Think of it as a
+super-smart game of ``show, don't tell.''
+
+
+
+\subsection*{The Waldo Challenge}
+
+Let's say you're looking at a ``Where's Waldo?'' book, and you instantly spot
+Waldo. You want to prove to your friend that you know exactly where he is, but
+you don't want to ruin the fun for them by pointing him out directly. How would
+you do it?
+
+You could take a huge piece of paper with a small hole cut out, just big enough
+to show Waldo's face. You'd place this paper over the picture, carefully
+aligning the hole directly over Waldo. Your friend could then look through the
+hole and see Waldo, confirming you knew his location, but they still wouldn't
+know where he was on the entire page. This is a perfect example of a
+zero-knowledge proof: you proved you knew the secret (Waldo's location) without
+revealing the secret itself.
+
+
+\subsection*{The Jelly Bean Mystery}
+
+\begin{wrapfigure}[9]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/jellybeans.png}
+\end{wrapfigure}
+
+Here's another fun example that shows how these proofs can be interactive:
+
+Imagine you have a jar full of jelly beans of many different colors. You
+secretly pick out two jelly beans. Without showing them to your friend, you
+claim: ``These two jelly beans are different colors.'' How can you prove this
+without revealing their colors?
+
+\vspace{4ex}
+You can follow a simple, interactive protocol:
+\begin{enumerate}
+    \item You place each jelly bean under a separate, identical white coffee cup.
+    \item You close your eyes.
+    \item You ask your friend to either swap the positions of the two cups or leave them as they are.
+    \item You open your eyes, and now you then tell your friend whether they swapped the cups or not.
+\end{enumerate}
+How do you do this? Because you know the colors, you can tell if the cups were
+swapped by observing (without revealing to your friend) the positions of the
+two different colored jelly beans. If they were the same color, you wouldn't be
+able to tell if they were swapped!
+
+You repeat this process many times. If you consistently guess correctly, your
+friend becomes increasingly convinced that you must know the jelly beans are
+different colors. Why? Because if they were the same color, you'd be guessing
+randomly and would eventually get it wrong. This interactive process makes it
+almost certain you couldn't answer correctly every time without knowing the
+fact that the two jelly beans have different colors.
+
+
+
+
+\subsection*{The Math Behind the Magic}
+
+While the Waldo and jelly bean examples are simplified, real-world ZKPs in
+cryptography use a lot of fascinating mathematical concepts. Two important ones
+are \emph{prime factorization} and \emph{modular arithmetic}.
+
+\begin{itemize}
+
+    \item Prime Factorization: This is about breaking down a large number into
+its prime building blocks (e.g., $15 = 3 \times 5$). It's easy to multiply
+primes to get a big number, but incredibly hard to find the original primes if
+you only have the big number. This ``one-way'' property is key to many
+cryptographic puzzles.
+
+    \item Modular Arithmetic: Often called ``clock arithmetic,'' this is where
+numbers ``wrap around'' after reaching a certain value (the ``modulus''). For
+example, in modulo 12 (like a clock), $13 \equiv 1 \pmod{12}$. This creates
+unique patterns and relationships that are vital for constructing secure
+proofs.
+
+\end{itemize}
+
+Protocols like the \emph{Fiat-Shamir zero-knowledge protocol} are simple
+examples that leverage these mathematical ideas to allow a prover to convince a
+verifier of their knowledge without revealing the secret itself. It's truly
+amazing how math creates tools that, when combined with the right protocols,
+lead to the possibility of ascertaining someone knows something without the
+necessity of revealing that information!
+
+
+
+\section*{Real-World Applications}
+
+ZKPs aren't just theoretical puzzles; they're already making a big impact in
+the real world, especially in areas where privacy and security are crucial.
+
+\begin{itemize}
+\item Cryptography:
+ZKPs allow for secure
+authentication. Imagine logging into a website where you could prove you know
+your password without actually sending the password over the internet. This
+would make your login much more secure, as there would be no password to
+intercept, and not even the website administrators would have any glimpse of what your password might be!
+
+\item Blockchain Privacy:
+Blockchains are public ledgers, meaning everyone
+can see transactions. But what if you want privacy? Cryptocurrencies like Zcash
+use ZKPs to allow users to send and receive money privately. You can prove that
+you have enough funds and that the transaction is valid, without revealing the
+sender, receiver, or amount. This adds a layer of confidentiality to otherwise
+transparent systems.
+
+\item Secure Game Challenges:
+Think about online games. ZKPs could be used
+to prove you've completed a complex puzzle or achieved a high score without
+revealing the solution or any cheats. This ensures fair play and prevents
+players from reverse-engineering game logic.
+
+\item Social Media Logins:
+Beyond just passwords, ZKPs could be used to
+verify your age or identity for social media platforms without revealing your
+birth date or government ID. This protects your personal data while still
+meeting verification requirements.
+
+\item Verifying Knowledge Without Leaks:
+In broader terms, ZKPs can verify
+any kind of knowledge. For instance, a company could prove to an auditor that
+they meet certain financial criteria without revealing their sensitive
+financial records. Or, in a voting system, you could prove you're eligible to
+vote without revealing your personal details, ensuring both privacy and
+integrity.
+\end{itemize}
+
+
+
+\section*{Why This Matters}
+
+Zero-Knowledge Proofs are transforming how we think about privacy and security
+in the digital age. They turn complex mathematical concepts into tools that
+protect our data, enhance our online interactions, and even make games more
+secure and fair. They empower us to have greater control over our personal
+information, allowing us to prove what's necessary without oversharing.
+
+

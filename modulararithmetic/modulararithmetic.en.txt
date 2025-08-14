@@ -1,0 +1,25 @@
+[Panel 1: Alice and Bob are doing some calculations in a notebook. A clock is drawn nearby.]
+
+Alice: “Look, Bob! When we add 9 + 4 in ‘clock arithmetic’, it equals 1, not 13!”
+Bob: “It’s like the numbers wrap around… That’s weird!”
+[Panel 2: The teacher notices the conversation and walks over, smiling.]
+
+Teacher: “You’ve just rediscovered modular arithmetic! It’s used when numbers ‘reset’ after reaching a certain value — like in clocks or calendars.”
+[Panel 3: The teacher writes on the board: ‘modular arithmetic’ with examples: 9 + 4 ≡ 1 (mod 12).]
+
+Teacher: “But it goes way beyond clocks. Modular arithmetic shows up in things like ISBN codes, credit card validation, cryptography, random number generation, and hash functions.”
+Alice: “Wow... so we use it all the time without realizing it?”
+[Panel 4: The teacher continues, excited, and shows a musical scale where notes repeat in octaves.]
+
+Teacher: “Exactly! It also appears in music — go up 12 semitones, and you’re back to the same note. And in artistic patterns or color wheels, where everything repeats cyclically.”
+[Panel 5: The teacher writes a quote on the board and reads it aloud:]
+
+Teacher: “When we see it [modular arithmetic] for the first time, it looks so abstract that it seems impossible something like this could have any real-world applications.”
+Teacher: “— Edward Frenkel, Love and Math”
+[Panel 6: Alice and Bob are wide-eyed, looking around as if everything around them is somehow modular.]
+
+Bob: “Modular arithmetic is everywhere! Where else could we find it?”
+Alice: “I bet it even shows up in games or nature…”
+[Panel 7: Wide shot of the classroom with the teacher smiling as Alice and Bob excitedly write down ideas.]
+
+Narrator: “By discovering modular arithmetic, Alice and Bob started to see hidden patterns and cycles everywhere... a math that always returns to the beginning — but with something new to reveal.”

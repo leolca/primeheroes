@@ -1,0 +1,73 @@
+Conjectura de Goldbach
+======================
+
+[Quadro 1: Alice e Bob estão sentados em suas mesas, livros abertos à frente deles. Ambos têm uma expressão confusa enquanto leem a tarefa escrita no quadro-negro.]
+
+Professor (fora do quadro): "Sua próxima tarefa é explorar a Conjectura de Goldbach: expressar os números pares até 70 como soma de números primos."
+
+[Quadro 1: Alice e Bob estão coçando a cabeça, claramente confusos com a tarefa.]
+
+Alice: "Conjectura de Goldbach? O que é isso?"
+
+Bob: "Não tenho certeza, mas parece importante. Vamos pesquisar."
+
+---
+
+[Quadro 2: Alice e Bob estão em seus laptops, procurando informações sobre a Conjectura de Goldbach.]
+
+Alice: "Ah, aqui está. A Conjectura de Goldbach é uma afirmação proposta por Christian Goldbach em 1742."
+
+Bob: "Afirma que todo número par maior que 2 pode ser expresso como a soma de dois números primos."
+
+[Quadro 2: Alice e Bob se olham, impressionados com o conceito.]
+
+Alice: "Fascinante! Mas espera, se é uma conjectura, isso significa que foi comprovada?"
+
+Bob: "Não exatamente. Uma conjectura é uma proposição que se acredita ser verdadeira com base em evidências ou intuição, mas não foi formalmente comprovada."
+
+[Quadro 2: Alice e Bob estão agora discutindo as implicações da conjectura.]
+
+Alice: "Então, mesmo que tenhamos encontrado exemplos onde funciona, não há garantia de que seja verdadeiro para todos os números pares?"
+
+Bob: "Exatamente. Matemáticos testaram exaustivamente e encontraram casos em que é verdade, mas até que alguém prove para todos os números pares, ela permanece uma conjectura."
+
+---
+
+[Quadro 3: Alice e Bob compartilham um olhar determinado, prontos para enfrentar o desafio da Conjectura de Goldbach.]
+
+Alice: "Bem, vamos começar. Talvez não provemos a conjectura nós mesmos, mas podemos certamente explorar sua validade para esses números."
+
+Bob: "Concordo. Vamos ver o que podemos descobrir!"
+
+[Quadro 3: A cena amplia, mostrando Alice e Bob mergulhando em sua tarefa com entusiasmo.]
+
+Narrador: "Armados com curiosidade e determinação, Alice e Bob partem para explorar os mistérios da Conjectura de Goldbach, ansiosos para descobrir seus segredos."
+
+[Quadro 3: Alice e Bob são vistos agora escrevendo em uma folha de papel, anotando suas descobertas.]
+
+Alice: "Vamos começar com os números pares menores e ver se conseguimos encontrar pares de primos que os somem."
+
+---
+
+Bob: "Boa ideia. Aqui está o que temos até agora..."
+
+[Quadro 4: A folha de papel é mostrada, com seus cálculos escritos.]
+
+4 = 2 + 2
+6 = 3 + 3
+8 = 3 + 5
+10 = 5 + 5 ou 5 + 7
+12 = 5 + 7
+14 = 7 + 7 ou 3 + 11
+
+---
+
+[Quadro 5: Alice e Bob trocam olhares de realização.]
+
+Alice: "Olha, Bob! Para alguns números pares, há mais de uma solução!"
+
+Bob: "Fascinante! Parece que a Conjectura de Goldbach é ainda mais complexa do que pensávamos."
+
+[Quadro 5: Alice e Bob continuam trabalhando em sua tarefa, animados por sua descoberta.]
+
+Narrador: "À medida que se aprofundam na Conjectura de Goldbach, Alice e Bob são surpreendidos pela complexidade e beleza dos padrões matemáticos, impulsionando-os ainda mais em sua exploração."

@@ -1,0 +1,26 @@
+[Painel 1: Alice e Bob estão na sala de aula. O professor escreve no quadro: “Números Naturais: 0, 1, 2, 3, ...”]
+
+Professor: “Toda a aritmética é construída a partir de um pequeno conjunto de axiomas.”
+
+Bob (sussurrando para Alice): “O que é um axioma?”
+[Painel 2: Close do professor, que se vira para responder.]
+
+Professor: “Um axioma é uma afirmação que aceitamos como verdadeira sem prova. É um ponto de partida — como ‘0 é um número’ ou ‘todo número tem um sucessor’.”
+
+Alice (pensativa): “Então é tipo... uma crença? Isso parece meio religioso.”
+[Painel 3: O professor sorri, divertido, mas sério.]
+
+Professor: “Bem... tanto os axiomas na matemática quanto os dogmas na religião servem como fundamentos para construir seus sistemas. Mas, enquanto a religião busca sentido, a matemática constrói estruturas lógicas.”
+[Painel 4: Alice e Bob estão de olhos arregalados, refletindo profundamente.]
+
+Bob: “Isso é... meio bonito. Tão simples e tão poderoso ao mesmo tempo.”
+
+Professor: “Sim. Mas entender isso exige abstração.”
+[Painel 5: Bob levanta a mão, confuso.]
+
+Bob: “O que é abstração?”
+
+Professor: “É quando focamos apenas nas ideias essenciais e deixamos de lado os detalhes — como descrever uma casa dizendo que tem quatro paredes e um telhado, sem se importar com a cor das paredes.”
+[Painel 6: Alice e Bob encaram o professor, meio esclarecidos, meio confusos.]
+
+Narrador: “Todos pareciam esclarecidos... e confusos ao mesmo tempo.”

@@ -1,0 +1,408 @@
+\epigraph{``\textit{`Poderia me dizer, por favor, que caminho devo seguir?'\\
+`Isso depende bastante de onde você quer chegar,' disse o Gato.\\
+`Eu não me importo muito com onde...' disse Alice.\\
+`Então não importa o caminho que você siga,' disse o Gato.\\
+`...contanto que eu chegue a algum lugar,' Alice acrescentou, como uma explicação.}''}{Lewis Carroll, \textit{Alice no País das Maravilhas}}    
+
+
+
+%Distance is usually taken as a numerical value that represents how far apart
+%two points are in space. But it may also be used to mean a mensure of difference
+%between two distinct objects.
+A distância é geralmente entendida como um valor numérico que representa o quão
+distantes dois pontos estão no espaço. Mas também pode ser usada para
+significar uma medida de diferença entre dois objetos distintos.
+
+%\section*{What is Distance?}
+\section*{O que é Distância?}
+
+%You probably know about distance from math or physics class—how far it is from
+%point A to point B. But did you know there are tons of ways to measure
+%distance, and they’re not just about points or locations? You’re probably using
+%some of them in your daily life without even noticing! Let’s explore a few cool
+%types of distances, from the one you learn in school to ones that help you
+%navigate cities, write a message, play games, or even pick your next Netflix
+%binge. 
+Você provavelmente conhece `distância' das aulas de matemática ou física -- o
+quão longe é de um ponto A a um ponto B. Mas você sabia que existem inúmeras
+maneiras de medir a distância, e elas não se referem apenas a pontos ou locais?
+Você provavelmente está usando algumas delas no seu dia a dia sem nem perceber!
+Vamos explorar alguns tipos de distâncias interessantes, daquela que você
+aprende na escola a outras que ajudam a navegar em cidades, escrever uma
+mensagem, jogar ou até mesmo escolher sua próxima maratona de séries na
+Netflix.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.4\textwidth]{images/distances_board_destinations.png}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{distance/distance.pt.pdf}
+
+
+%\subsection*{Euclidean Distance: The Straight-Line Classic}
+\subsection*{Distância Euclidiana: O Clássico da Linha Reta}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\vspace{-12pt}
+\begin{center}
+\input{distance/euclidean-distance-example-figure.tex}
+\end{center}
+%\caption{Drone's straight-line path from school ($A=(2, 3)$) to friend's house ($B=(5, 7)$) in miles.}\label{fig-euclideandistance}
+\caption{Caminho em linha reta do drone da escola ($A=(2, 3)$) até a casa do amigo ($B=(5, 7)$) em quilômetros.}\label{fig-euclideandistance}
+\end{wrapfigure}
+
+%This is the classic distance you learn in math class! Euclidean distance is the
+%straight-line path from one point to another, like if you could fly directly to
+%a spot, ignoring obstacles like buildings or rivers.
+Esta é a distância clássica que você aprende na aula de matemática! A distância
+euclidiana é o caminho em linha reta de um ponto a outro, como se você pudesse
+voar diretamente para um local, ignorando obstáculos como edifícios ou rios.
+
+%Picture flying your drone from school at point $A=(2, 3)$ to your friend's
+%house at $B=(5, 7)$. The Euclidean distance tells you how far it'd travel in a
+%straight line.
+Imagine pilotar seu drone da escola no ponto $A=(2, 3)$ até a casa do seu amigo
+no ponto $B=(5, 7)$. A distância euclidiana informa o quão longe ele viajaria em
+linha reta.
+
+
+%Here's the equation for the Euclidean distance between points $A=(x_1, y_1)$
+%and $B=(x_2, y_2)$:
+Aqui está a equação para a distância euclidiana entre os pontos $A=(x_1, y_1)$
+e $B=(x_2, y_2)$:
+\[
+d_{\text{euclidiana}} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} .
+\]
+
+%For our map example with points $A=(2, 3)$ and $B=(5, 7)$ in miles, the
+%step-by-step calculation is shown in Figure \ref{fig-euclideandistance}. So,
+%your drone flies 5 miles straight to your friend's house!
+Para nosso exemplo de mapa com os pontos $A=(2, 3)$ e $B=(5, 7)$ em quilômetros, o
+cálculo passo a passo é mostrado na Figura \ref{fig-euclideandistance}. Assim,
+seu drone voa 5 quilômetros em linha reta até a casa do seu amigo!
+
+\vspace{2.5cm} 
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 80pt 0pt 80pt, clip, width=0.65\textwidth]{images/primenumberheroes_007_map.png}
+\end{figure}
+
+
+
+
+
+
+\newpage
+\clearpage
+%\subsection*{Manhattan Distance: City Blocks}
+\subsection*{Distância de Manhattan: Quadras da Cidade}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\begin{center}
+\input{distance/manhattan-distance-example-figure.tex}
+\end{center}
+\caption{Três caminhos possíveis (em laranja, verde e azul) para um veículo autônomo a partir da escola ($A=(2, 3)$) até a casa do seu amigo ($B=(5, 7)$) em quilômetros, todos com o mesmo comprimento de 7 km.}
+\label{fig-manhattandistance}
+\end{wrapfigure}
+%Manhattan distance, also called taxicab distance, is like navigating a city
+%grid where you can only move along streets, not cut through buildings. It's the
+%total distance you travel by moving horizontally and vertically. Imagine an
+%autonomous delivery vehicle weaving through city blocks to drop off your
+%favorite snacks! Fun fact: it's also like how a rook moves in chess--straight
+%lines only, no diagonals.
+A distância de Manhattan, também chamada de distância do táxi, é como navegar
+por uma grade urbana onde você só pode se mover pelas ruas, sem atravessar
+edifícios. É a distância total que você percorre movendo-se horizontal e
+verticalmente. 
+%Imagine um veículo de entrega autônomo ziguezagueando pelas
+%quadras da cidade para entregar seus lanches favoritos! 
+Curiosidade: é também
+como um movimento de uma torre no xadrez -- apenas em linhas retas, sem
+diagonais.
+
+%Remember that trip from school at point $A=(2, 3)$ to your friend's house at
+%$B=(5, 7)$? Now, instead of a drone flying straight over, picture an
+%autonomous delivery vehicle driving along the city grid. It has to follow the
+%streets, moving right and up, with each block being 1 mile long. Manhattan
+%distance shows you how far it has to drive.
+Lembra daquela viagem da escola no ponto $A=(2, 3)$ até a casa do seu amigo no
+ponto $B=(5, 7)$? Agora, em vez de um drone voando em linha reta, imagine um
+veículo de entrega autônomo dirigindo pela grade urbana. Ele precisa seguir as
+ruas, movendo-se para a direita e para cima, com cada quadra tendo 1 kilometro de
+comprimento. A distância de Manhattan mostra o quão longe ele tem que dirigir.
+
+%For points $A=(x_1, y_1)$ and $B=(x_2, y_2)$, the Manhattan distance is given by:
+Para os pontos $A=(x_1, y_1)$ e $B=(x_2, y_2)$, a distância de Manhattan é dada por:
+\[
+d_{\text{Manhattan}} = |x_2 - x_1| + |y_2 - y_1| .
+\]
+
+%Considering the trip from $A=(2, 3)$ to $B=(5, 7)$, with each block as 1 mile:
+Considerando a viagem de $A=(2, 3)$ a $B=(5, 7)$, com cada quadra como 1 quilometro:
+\[
+d = |5 - 2| + |7 - 3| = 3 + 4 = 7
+\]
+
+%So, the vehicle drives 7 miles to get to your friend's house--longer than the
+%drone's 5 miles, because it can’t go straight! Figure \ref{fig-manhattandistance}
+%shows three possible paths the vehicle could take, all with the same 7-mile length.
+Assim, o veículo percorre 7 quilômetros para chegar à casa do seu amigo -- um percurso maior
+do que os 5 quilômetros do drone, porque ele não pode ir em linha reta! A Figura
+\ref{fig-manhattandistance} mostra três caminhos possíveis que o veículo poderia
+fazer, todos com o mesmo comprimento de 7 quilômetros.
+
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 80pt 0pt 80pt, clip, width=0.65\textwidth]{images/primenumberheroes_008_map.png}
+\end{figure}
+
+
+
+
+
+
+
+
+
+
+\newpage
+\clearpage
+%\subsection*{Chebyshev Distance: Moving Like a Chess King}
+\subsection*{Distância de Chebyshev: Movendo-se como um Rei do Xadrez}
+
+%Chebyshev distance is the maximum of the horizontal or vertical distance
+%between two points. Think of moving like a king in chess, where you can go one
+%step in any direction (up, down, left, right, or diagonal). The distance is the
+%biggest single gap you need to cover.
+A distância de Chebyshev é o máximo da distância horizontal ou vertical entre
+dois pontos. Pense em se mover como um rei no xadrez, onde você pode dar um
+passo em qualquer direção (para cima, para baixo, para a esquerda, para a
+direita ou na diagonal). A distância é a maior diferença individual que você precisa
+cobrir.
+
+%Imagine Alice, straight out of Wonderland, playing a wild chess game against
+%the Queen of Hearts! Her king needs to move from point $A=(2, 2)$ to $B=(6, 5)$
+%to outsmart the Queen. Unlike a rook, which slides along streets like Manhattan
+%distance, or Alice herself zipping straight across the board like a drone with
+%Euclidean distance, the king moves diagonally or straight, taking the fewest
+%steps possible. Chebyshev distance tells you how many moves the king needs to
+%win the match.
+Imagine Alice, vinda direto do País das Maravilhas, jogando uma partida de
+xadrez frenética contra a Rainha de Copas! O rei dela precisa se mover do ponto
+$A=(2,2)$ para $B=(6,5)$ para superar a Rainha. Ao contrário de uma torre, que
+desliza pelas ruas como na distância de Manhattan, ou da própria Alice, voando
+direto pelo tabuleiro como um drone com a distância euclidiana, o rei se move
+na diagonal ou em linha reta, dando o menor número de passos possível. A
+distância de Chebyshev informa quantos movimentos o rei precisa para vencer a
+partida.
+
+
+%Picture playing a chess game where your king needs to move from point $A=(2,
+%2)$ to $B=(6, 5)$ to outsmart your opponent. Unlike a rook, which slides along
+%streets like Manhattan distance, or Alice who could walk straight over the
+%board with Euclidean distance, the king moves diagonally or straight, taking
+%the fewest steps possible. Chebyshev distance tells you how many moves it
+%takes.
+%Imagine que você está jogando uma partida de xadrez onde seu rei precisa se mover
+%do ponto $A=(2, 2)$ para $B=(6, 5)$ para superar seu oponente.
+%Ao contrário de uma torre, que desliza pelas ruas como na distância de Manhattan,
+%ou de alguém que poderia andar direto sobre o tabuleiro com a distância
+%euclidiana, o rei se move na diagonal ou em linha reta, dando o menor número de
+%passos possível. A distância de Chebyshev informa quantos movimentos são
+%necessários.
+
+
+
+%For points $A=(x_1, y_1)$ and $B=(x_2, y_2)$, the Chebyshev distance is given by
+Para os pontos $A=(x_1, y_1)$ e $B=(x_2, y_2)$, a distância de Chebyshev é dada por
+\[
+d_{\text{Chebyshev}} = \max(|x_2 - x_1|, |y_2 - y_1|) .
+\]
+
+%For the king's move from $A=(2, 2)$ to $B=(6, 5)$:
+Para o movimento do rei de $A=(2,2)$ a $B=(6,5)$:
+\[
+d = \max(|6 - 2|, |5 - 2|) = \max(4, 3) = 4
+\]
+%So, Alice's king takes 4 moves to reach $B$, compared to the rook's 7 miles or Alice’s straight-line 5 units!
+Assim, o rei de Alice leva 4 movimentos para chegar a B, em comparação com os 7 da torre ou com o 5 em linha reta de Alice!
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+\includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.65\textwidth]{images/distances_comicstyle_2.png}
+\end{figure}
+
+
+
+\newpage
+\clearpage
+
+%\subsection*{Hamming Distance: Spotting Differences}
+\subsection*{Distância de Hamming: Identificando Diferenças}
+
+%Hamming distance measures how many positions differ between two strings of
+%equal length. It's like comparing two lists to see how many items don't match.
+%This is super useful when you're comparing things like codes or choices.
+A distância de Hamming mede quantas posições diferem entre duas \textit{strings} de
+mesmo comprimento. É como comparar duas listas para ver quantos itens não
+correspondem. Isso é super útil ao comparar coisas como códigos ou escolhas.
+
+
+%Suppose you and your friend are picking toppings for a pizza. Your choices are
+%``pepperoni, mushrooms, olives'' and your friend's are ``pepperoni, onions,
+%olives.'' Hamming distance counts how many toppings differ.
+Suponha que você e seu amigo estão escolhendo coberturas para uma pizza. Suas
+escolhas são ``pepperoni, cogumelos, azeitonas'' e as do seu amigo são
+``pepperoni, cebolas, azeitonas.'' A distância de Hamming conta quantas
+coberturas são diferentes.
+
+\[
+d_{\text{Hamming}} = \text{número de posições onde os símbolos diferem}
+\]
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+  \includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.3\textwidth]{images/pizza_toppings.png}\hspace{1cm}
+\includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.3\textwidth]{images/hammingdistance.png}
+\end{figure}
+
+
+
+
+
+%\subsection*{Cosine Distance: How Similar Are You?}
+\subsection*{Distância de Cosseno: o quão semelhantes vocês são?}
+
+%Cosine distance measures how similar two things are by looking at the angle between them, not their physical distance. That means, to acchieve this, everything will have to be represented as vectors in space, so we may compute the angle between them. It's used in recommendation systems to match stuff like movies or songs to your tastes.
+A distância de cosseno mede o quão semelhantes duas coisas são, analisando o
+ângulo entre elas, e não a distância física. Isso significa que, para conseguir
+isso, tudo precisará ser representado como vetores no espaço, para que possamos
+calcular o ângulo entre eles. Ela é usada em sistemas de recomendação para
+combinar coisas como filmes ou músicas com os seus gostos.
+
+%Suppose you have a movie represente by the vector $\mathbf{x}$ and another one represented by $\mathbf{y}$, the cosine distance between them is given by
+Suponha que você tenha um filme representado pelo vetor $\mathbf{x}$ e outro
+representado por $\mathbf{y}$, a distância de cosseno entre eles é dada por:
+\[
+d_{\text{Cosine}} = 1 - \cos(\theta) = 1 - \frac{\mathbf{x} \cdot \mathbf{y}}{|\mathbf{x}| |\mathbf{y}|}.
+\]
+%Where $\mathbf{x} \cdot \mathbf{y}$ is the dot product, and $|\mathbf{x}|, |\mathbf{y}|$ are the vector lengths.
+Onde $\mathbf{x} \cdot \mathbf{y}$ é o produto escalar, e $|\mathbf{x}|, |\mathbf{y}|$ são os
+comprimentos dos vetores.
+
+
+\begin{figure}[htbp]
+  \centering
+  %trim=left_value bottom_value right_value top_value
+  \includegraphics[trim=0pt 0pt 0pt 0pt, clip, width=0.2\textwidth]{images/cosine.png}
+\end{figure}
+
+
+
+
+
+\newpage
+\clearpage
+%\subsection*{Levenshtein Distance: Fixing Typos}
+\subsection*{Distância de Levenshtein: corrigindo erros de digitação}
+
+%Levenshtein distance (or edit distance) measures how many changes (insertions,
+%deletions, or substitutions) you need to turn one word into another. It’s used
+%in spellcheckers to suggest corrections when you mistype.
+A distância de Levenshtein (ou distância de edição) mede quantas mudanças
+(inserções, deleções ou substituições) você precisa fazer para transformar
+uma palavra em outra. Ela é usada em corretores ortográficos para sugerir
+correções quando você digita algo errado.
+
+
+%Imagine you accidentally type ``jitten'' in a text, but you meant ``kitten.'' The j
+%and k keys are next to each other, so it's an easy typo! Your phone's
+%spellchecker uses Levenshtein distance to figure out how close your typo is to
+%the right word.
+Imagine que você acidentalmente digita ``vola'' em uma mensagem, mas queria
+dizer ``bola.'' As teclas v e b ficam uma ao lado da outra, então é um
+erro de digitação fácil! O corretor ortográfico do seu celular usa a distância
+de Levenshtein para descobrir o quão perto o seu erro está da palavra correta.
+
+
+%For two strings, the Levenshtein distance is:
+Para duas strings, a distância de Levenshtein é:
+\[
+d_{\text{Levenshtein}} = \text{minimum number of single-character edits}.
+\]
+
+%To fix ``jitten'' to ``kitten'': \[ \text{Substitute j with k: } jitten \to
+%kitten \] So, $d = 1$ (one substitution). You could delete j and insert k, but
+%that's two edits, and Levenshtein picks the fewest. Now, for a trickier typo
+%like ``jiten'' to ``kitten'' ($d=2$, substitute j with k, insert t), your
+%spellchecker might also suggest ``jitney'' (2 edits), ``jute'' (2 edits), or
+%``gotten'' (3 edits). Note that a spellchecker prioritizes minimum edits and
+%common words when listing suggestions.
+Para corrigir ``vola'' para ``bola'': \[ \text{Substituir v por b: } vola
+\to bola \] Assim, $d = 1$ (uma substituição). Você poderia deletar v e
+inserir b, mas isso seriam duas edições, e Levenshtein escolhe o número mínimo.
+Agora, para um erro de digitação mais difícil como ``volaa'' para ``bola''
+($d=2$, substituir v por b, apagar a), o seu corretor ortográfico pode também
+sugerir ``viola'' (2 edições), ``volta'' (2 edições) ou ``vela'' (3 edições).
+Note que um corretor ortográfico prioriza o mínimo de edições e palavras comuns
+ao listar as sugestões.
+
+
+
+% https://phiresky.github.io/levenshtein-demo/
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\textwidth]{images/levenshtein_distance.pt.png}
+  \caption{Corrigindo ``vola'' para ``bola'' e ``volaa'' para ``bola.''}\label{fig:levenshteinkitten}
+\end{figure}
+
+
+%Let's suppose you accidentally type ``jitten'' in a text, but you meant ``kitten.''. 
+%After all, the j and k keys are direct neighbours, and you unintentionally made a typo. 
+%Your phone's spellchecker uses Levenshtein distance to figure out how close your typo is to the right word.
+%It tuns out that, you just need on substitution: $j \rightarrow k$. Note that, you could also
+%remove the j and insert a k, but that's two operations, and we choose the minimum effort alternative.
+%
+%We might define the Levenshtein distance as:
+%\[
+%d_{\text{Levenshtein}} = \text{minimum number of single-character edits} .
+%\]
+%
+%Suppose now you typed ``jiten''. Now you not only misttyped the k but also
+%missed the second t. A spellchecker might suggest you ``kitten'' (2),
+%``jitney'' (2), jute'' (2), ``gotten'' (3), etc, where we have shown in
+%parentheses the number of edit operations necessary to convert the typo into a
+%valid word. Notice also that not only the distance matters, but also which
+%words are more frequently used. So, spellcheckers might also suggest based on
+%the words frequency of occurrence or even context (previous or/and next words).
+%
+
+
+%\subsection*{Why This Matters}
+\section*{Por que isso importa}
+
+%Distances aren't just about maps or math homework--they're everywhere! Whether
+%you're walking to a store, comparing game strategies, picking a movie, or
+%fixing a typo, these distances help make sense of the world. Next time you're
+%navigating a city or scrolling through recommendations, you might just spot one
+%of these distances at work!
+As distâncias não se limitam a mapas ou tarefas de matemática -- elas estão por
+toda parte! Seja ao caminhar para uma loja, comparar estratégias de jogo,
+escolher um filme ou corrigir um erro de digitação, essas distâncias ajudam a
+dar sentido ao mundo. Da próxima vez que você estiver navegando em uma cidade
+ou rolando a tela por recomendações, você pode identificar uma dessas
+distâncias em ação!
+

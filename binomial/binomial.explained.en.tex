@@ -1,0 +1,206 @@
+\epigraph{``Is it possible! (...) Yes. And a beautiful world we live in, when it is possible, and when many other such things are possible, and not only possible, but done--done, see you!''}{Charles Dickens, \textit{A Tale of Two Cities}}
+
+Ever wondered how many ways you can win a lottery, pick a team for a project,
+or find a unique path through a city grid? These kinds of intriguing questions,
+which involve counting combinations and arrangements, are at the heart of a
+fascinating area of mathematics called \emph{combinatorics}.
+
+Binomial coefficients are a fundamental mathematical tool designed precisely
+for solving these types of counting problems. They allow us to move beyond
+simple guesswork, providing a precise and powerful way to quantify
+possibilities and understand the likelihood of various events in the world
+around us. 
+
+\vfill
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{images/galtonboard.png}
+\end{figure}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{binomial/binomial.en.pdf}
+
+
+
+\section*{Binomial Basics}
+
+Binomial coefficients, written as $\binom{n}{k}$, count ways to choose $k$
+items from $n$ without order. The Binomial Theorem expands $(a + b)^n =
+\sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$, linking them to powers and patterns.
+
+
+
+
+
+\section*{Pascal's Triangle}
+
+Pascal's Triangle is a fascinating number pattern where each number is the sum
+of the two directly above it, with 1s always forming the edges. Starting with
+row 0 at the very top, row $n$ beautifully displays the binomial coefficients
+$\binom{n}{k}$ for $k$ ranging from $0$ to $n$. For instance, row 3 features
+$\binom{3}{0} = 1$, $\binom{3}{1} = 3$, $\binom{3}{2} = 3$, and $\binom{3}{3} = 1$.
+Figure \ref{fig:pascaltriangle} presents a few lines of Pascal's Triangle.
+Notice how easily each element can be computed from the elements in the line
+directly above it.  This elegant triangle is deeply tied to binomial
+coefficients, making remarkable appearances in the expansions of expressions
+like $(a + b)^n$ (known as the Binomial Theorem) and in calculating the number
+of combinations, all thanks to the brilliant insights of Blaise Pascal in the
+17th century!
+
+
+
+
+\begin{figure}[htbp]
+  \centering
+  \input{binomial/pascal.tex} 
+  \caption{Pascal's Triangle.}\label{fig:pascaltriangle}
+\end{figure}
+
+
+
+\section*{Computation Caution: Avoiding Factorial Overload}
+
+While the formula $\binom{n}{k} = \frac{n!}{k!(n-k)!}$ is mathematically
+precise, directly calculating large factorials can quickly overwhelm even
+powerful calculators and computers. For example, $20!$ is an enormous number
+(over $2.43 \times 10^{18}$), and trying to compute such massive intermediate
+values often leads to errors or numerical overflows.
+
+Fortunately, there are smarter and more efficient ways to compute binomial
+coefficients, especially for larger numbers:
+
+\begin{enumerate}
+\item Simplifying the Factorial Expression: Instead of calculating all
+factorials separately, you can strategically cancel terms before performing
+multiplications. For instance, to compute $\binom{20}{5}$, it's much more
+efficient to write it as $\frac{20 \times 19 \times \cdots \times 16}{5 \times 4 \times \cdots \times 1}$. 
+This method avoids calculating the astronomically
+large $20!$, $15!$ and $5!$ separately, dealing with smaller products that are much
+less likely to cause overflows.
+
+\item Using Pascal's Identity (Recursive Formula): Just like in Pascal's
+Triangle, any binomial coefficient can be found by summing the two coefficients
+directly above it: $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$. You can
+use this recursive relationship to build up to the desired value from smaller,
+already known binomial coefficients (starting with $\binom{n}{0} = 1$ and
+$\binom{n}{n} = 1$).
+
+\item Dynamic Programming (Building a Table): This computational technique is
+particularly useful for building an entire row or even the whole Pascal's
+Triangle. It applies Pascal's Identity by systematically filling out a table
+(much like constructing the triangle row by row), storing previously calculated
+values. This prevents redundant calculations and is a very efficient approach
+for handling large numbers of coefficients.
+\end{enumerate}
+
+Understanding these computational nuances is essential when applying binomial
+coefficients in programming or for solving real-world problems involving large
+sets of numbers.
+
+
+
+\section*{Combinatorics in Action}
+
+Binomial coefficients are incredibly powerful tools that shine brightly in the
+world of combinatorics, which is essentially the art of counting. They help us
+figure out `how many ways' certain events can happen, especially when the order
+of selection doesn't matter.
+
+Take the lottery, for example. When you pick 6 numbers from a pool of 49,
+you're not concerned about the order in which you pick them -- as long as your
+chosen numbers match the winning ones, you win! This is precisely where
+binomial coefficients come in.  For a common lottery where you pick 6 numbers
+from 49, the calculation is $\binom{49}{6} = 13,983,816$. A staggering number
+of different possible combinations! This massive number vividly illustrates
+just how incredibly challenging it is to win the jackpot. 
+
+
+
+
+
+\section*{Paths in a Lattice Grid}
+
+In a lattice grid, imagine a simplified scenario where you can only move right
+(R) or up (U) to travel between two points. Among all the possible routes, we
+are interested in the shortest paths connecting these two points. Crucially,
+all shortest paths in such a grid will have the same total length.
+
+Let's consider starting at point (0,0) and aiming for the destination (3,2). To
+reach (3,2) from (0,0) by only moving right or up, you must take exactly 3
+steps to the right and 2 steps up, for a total of 5 steps. The question then
+becomes: in which order can you take these 3 'R' steps and 2 'U' steps?
+
+The number of unique shortest paths is given by a binomial coefficient. For our
+example, with 3 right moves and 2 up moves, the number of ways is
+$\binom{3+2}{3} = \binom{5}{3} = 10$. This means there are 10 distinct ways to
+make this shortest trip (for example, RURUR, URRUR, and UURRR are just a few of
+them). Three of these possible paths are illustrated in Figure
+\ref{fig:latticepath}.
+
+
+\begin{figure}[htbp]
+  \centering
+  \input{binomial/lattice.tex}
+  \caption{Three possible lattice paths from the points (0,0) to (3,2).}\label{fig:latticepath}
+\end{figure}
+
+
+
+
+
+\section*{Sampling}
+
+\begin{wrapfigure}[13]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/sampling.png}
+\end{wrapfigure}
+
+In statistics, \emph{sampling} is about choosing a smaller group from a larger
+population to study, so we can make inferences about the whole group without
+having to examine every single member. A very common type of sampling is
+\emph{sampling without replacement}. This means that once an item (like a
+person for a survey, or a product on a production line) is chosen for the sample, it's not
+put back into the pool to be chosen again. The order in which you pick the
+items also doesn't matter for the final sample.
+
+This is precisely where binomial coefficients, or $\binom{n}{k}$, become
+incredibly important. They tell us the total number of unique ways to select a
+sample of $k$ items from a larger group of $n$ items when the order of
+selection isn't important and items aren't replaced.
+
+If you have a class of 25 students and need to pick a committee of 3, the
+number of different committees you could form is $\binom{25}{3}$. Once a
+student is on the committee, they can't be picked again (no replacement), and
+the order you picked them in doesn't change who is on the committee.
+Similarly, if you're drawing 5 cards from a standard 52-card deck, the number
+of different 5-card hands you can get is $\binom{52}{5}$.
+
+Understanding these combinations is key for survey design and experiments. When
+statisticians design a survey, they need to know how many different samples of
+a certain size could theoretically be drawn from a population. This helps them
+determine the probability of selecting specific individuals, ensure the sample
+is representative, and understand the potential variability of their results.
+In experiments, if you're randomly assigning participants to different
+treatment groups, binomial coefficients can help calculate the various ways
+these groups can be formed, which is fundamental to the statistical analysis of
+the experiment's outcomes. It ensures fairness and provides a solid
+mathematical foundation for drawing conclusions.
+
+
+
+
+\section*{Why This Matters}
+
+Understanding binomial coefficients gives us a powerful tool to quantify
+choices and probabilities in countless real-world scenarios. Whether you're
+calculating the odds of winning a lottery, designing a fair experiment by
+picking representative samples, or optimizing the pathways data can take in a
+network, these coefficients provide the mathematical foundation. They unlock
+the ability to systematically count combinations, moving beyond simple guessing
+to precise analysis, a skill invaluable in fields from data science and
+engineering to strategic decision-making in everyday life.
+
+

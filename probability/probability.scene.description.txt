@@ -1,0 +1,31 @@
+Comic Style description:
+Use clear, precise lines that define his characters and environments. Use line economy effectively to convey emotion and form without excessive detail, making pages easy to read and visually appealing. Use a sense of realism in their proportions and expressions. Use a classic style, timelessness, to make stories resonate across different eras. While not striving for realism, the art should includes a good level of detail in the characters' clothing, hair, and even background elements. 
+
+Alice character description:
+Alice, a 12-year-old girl, has long, wavy brown hair that often seems to have a mind of its own. Her fair skin and bushy brown eyebrows frame bright brown eyes that miss nothing. She's of average height for her age, and today she's wearing a simple white shirt with a twirly blue A-line midi skirt. Even at 12, she often stands with a slightly bossy posture and a determined expression, as if she's always ready to take charge.
+
+Bob character description:
+Bob, who is also 12 years old, has blond hair that often falls into his eyes, just above his large, round glasses. His fair skin is dotted with freckles, and his blue eyes hold a curious glint. He's tall and lanky for his age, with a slightly gangly, awkward demeanor that makes him seem like he hasn't quite grown into his limbs yet. Today, he's wearing a simple white shirt and dark blue pants.
+
+Scene description:
+Alice is seated on a bench. Bob is walking, approaching. Bob has a BlackBerry Classic mobile on his hands. Bob is enthusiastic, looking at his mobile phone. Alice is contemplative, distracted.
+
+Scene description:
+Alice is seated on a bench. Bob has arrived and is just sitting by her side. Bob has a BlackBerry Classic mobile on his hands. Bob is enthusiastic, looking at his mobile phone. Alice is curious, also looking at Bob's mobile phone.
+
+Scene description:
+Screen of a BlackBerry Classic mobile phone with the text 'exam' being inputted. A hand holds the mobile phone and with the thumb presses the space button. 
+
+Scene description:
+Screen of a BlackBerry Classic mobile phone with the text "Exam today will be canceled because the Queen of Hearts carried the King's crown on a little shriek, and went in." on the screen.
+
+Scene description:
+Alice and Bob are seated on a bench. Bob has a BlackBerry Classic mobile on his hands. They both are laughing.
+
+
+Bob: - Hey Alice, look! I've installed a new keyboard app with text prediction!
+Alice: - Wow! Nice! Show me what it can do!
+Bob: Ok! Let's start with the word 'exam' ... and let it autocomplete.
+Bob: "Exam today will be canceled because the Queen of Hearts carried the King's crown on a little shriek, and went in."
+Alce: The Queen of Hearts?! And a shriek?! Oh, Bob, I love this app! Does it predict what the Mad Hatter is doing to postpone our school work due date?
+

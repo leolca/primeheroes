@@ -1,0 +1,31 @@
+**Esboço: Alice e Bob Aprendem Diferentes Maneiras de Medir Distâncias**  
+
+**[Painel 1: Alice e Bob estão sentados em um banco de parque com um mapa aberto entre eles. Eles estão marcando pontos no mapa — um rotulado como "Casa da Alice" e o outro "Casa do Bob."]**  
+**Alice:** "Certo, vamos calcular a distância entre nossas casas usando o que aprendemos na aula: a distância euclidiana."  
+**Bob:** "Claro! Sua casa está em (3, 4) e a minha em (7, 8). Usando a fórmula, a distância é \(\sqrt{(7-3)^2 + (8-4)^2} = \sqrt{16 + 16} = \sqrt{32}\)."  
+**Alice:** "Ótimo! Mas... tem um problema. A gente não pode atravessar o quarteirão no meio!"  
+
+**[Painel 2: Alice desenha um caminho no mapa mostrando a rota que realmente teriam que seguir pelas ruas, ziguezagueando entre os cruzamentos.]**  
+**Bob:** "Ah não! Isso é totalmente diferente. Como calculamos a distância para esse tipo de caminho?"  
+**Alice:** "Podemos simplesmente somar o número de blocos que temos que caminhar. É isso que importa, certo?"  
+
+**[Painel 3: O professor ouve a conversa e se junta, sorrindo.]**  
+**Professor:** "Exatamente, Alice! Isso é chamado de distância de Manhattan, ou distância do táxi. É perfeita para medir distâncias em cidades organizadas em grades. Em vez de calcular a distância em linha reta, você apenas soma as diferenças nas coordenadas x e y."  
+**Bob:** "Então, para nossas casas, seria \(|7-3| + |8-4| = 4 + 4 = 8 blocos. Isso faz muito mais sentido!"  
+
+**[Painel 4: O professor aponta para o mapa e continua explicando.]**  
+**Professor:** "Existem muitas outras formas de medir distâncias, dependendo do problema. Por exemplo, no processamento de texto, usamos a distância mínima de edição. Ela mede quantas operações — como inserir, excluir ou substituir um caractere — são necessárias para transformar uma palavra em outra."  
+**Alice:** "Ah! Então é assim que os corretores ortográficos sugerem palavras parecidas quando digito algo errado?"  
+**Professor:** "Exatamente! E também existe a similaridade do cosseno, que compara os ângulos entre vetores em espaços de alta dimensão, útil para encontrar documentos ou músicas semelhantes."  
+
+**[Painel 5: Bob começa a listar exemplos enquanto rabisca no mapa.]**  
+**Bob:** "Então, a distância euclidiana é boa para caminhos mais curtos, a distância de Manhattan é para quarteirões, e a distância de edição é para palavras. O que mais?"  
+**Professor:** "Existe a distância de Chebyshev, que mede a diferença máxima em qualquer direção. Ela é útil no xadrez para calcular como o rei se move no tabuleiro. E na ciência, usamos a distância de Mahalanobis para analisar dados estatísticos."  
+**Alice:** "Uau, existe um universo inteiro de distâncias por aí!"  
+
+**[Painel 6: Alice e Bob estão de volta às suas mesas, desenhando gráficos e resolvendo problemas com diferentes distâncias.]**  
+**Alice:** "Isso é tão legal! Cada tipo de distância tem sua própria aplicação, como ferramentas em uma caixa de ferramentas."  
+**Bob:** "Fico imaginando quantos outros tipos de distâncias vamos encontrar no futuro. As possibilidades parecem infinitas!"  
+
+**[Painel 7: Zoom para mostrar Alice e Bob imersos no trabalho, com o professor sorrindo orgulhosamente ao fundo.]**  
+**Narrador:** "Enquanto Alice e Bob exploram as várias formas de medir distâncias, eles aprendem como a matemática se adapta para resolver problemas do mundo real, desde caminhar por quarteirões até editar textos e muito mais."  

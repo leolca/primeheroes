@@ -1,0 +1,41 @@
+[Panel 1: Alice and Bob are sitting at a table with textbooks open, looking excited as they read about triangular numbers.]
+
+Alice: "Did you know that Gauss, when he was just a kid, figured out a simple way to compute triangular numbers?"
+
+Bob: "No way! That's incredible. Let's see what our teacher asked us to do with them."
+
+[Panel 2: Alice and Bob read the assignment from their teacher, who has written on the blackboard: "Compute the number of logs we would stack if we start with 10, 20, or 40 in the first layer."]
+
+Alice: "So, we need to use triangular numbers to solve this problem. The formula is T_n = n(n + 1) / 2, right?"
+
+Bob: "Exactly. Let's start with 10 logs in the first layer."
+
+[Panel 3: Alice and Bob are calculating the triangular numbers for 10, 20, and 40 logs.]
+
+Alice: "For 10 logs, T_10 = 10(10 + 1) / 2 = 55 logs."
+
+Bob: "For 20 logs, T_20 = 20(20 + 1) / 2 = 210 logs."
+
+Alice: "And for 40 logs, T_40 = 40(40 + 1) / 2 = 820 logs."
+
+[Panel 4: Alice and Bob are discussing another example their teacher mentioned, involving handshakes at a party.]
+
+Alice: "The teacher also said we could use triangular numbers to figure out the number of handshakes at a party."
+
+Bob: "Oh yeah! If there are n participants, the number of handshakes is T_(n-1) because each person shakes hands with n-1 others."
+
+Alice: "So, if there are 10 people at the party, the number of handshakes is T_9 = 9(9 + 1) / 2 = 45."
+
+Bob: "For 20 people, it's T_19 = 19(19 + 1) / 2 = 190."
+
+Alice: "And for 40 people, it's T_39 = 39(39 + 1) / 2 = 780."
+
+[Panel 5: Alice and Bob are looking amazed as they think of another application of triangular numbers.]
+
+Alice: "You know, another cool application is figuring out the number of objects needed to form a triangular arrangement. Like arranging bowling pins or stacking cannonballs in a pyramid shape."
+
+Bob: "That's awesome! Triangular numbers are so useful in so many ways."
+
+[Panel 6: The scene zooms out, showing Alice and Bob engaged in their studies with notes and books spread out around them.]
+
+Narrator: "As Alice and Bob explore the fascinating world of triangular numbers, they discover their practical applications in everyday problems, from stacking logs to counting handshakes and beyond."

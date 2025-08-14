@@ -1,0 +1,52 @@
+# Load the ggplot2 library for plotting
+if (!requireNamespace("ggplot2", quietly = TRUE)) {
+  install.packages("ggplot2")
+}
+library(ggplot2)
+
+# --- Parameters for the Logistic Map ---
+r <- 3
+#r <- 3.15
+#r <- 3.56995
+#r <- 3.82843         # The growth rate parameter (for chaotic behavior, r = 4)
+x0 <- 0.5      # Initial population proportion
+num_iterations <- 100 # Number of iterations to observe the behavior
+
+# --- Initialize a vector to store the values of x ---
+x_values <- numeric(num_iterations + 1)
+x_values[1] <- x0
+
+# --- Iterate the Logistic Map equation ---
+# The equation is: x_{n+1} = r * x_n * (1 - x_n)
+for (n in 1:num_iterations) {
+  x_values[n+1] <- r * x_values[n] * (1 - x_values[n])
+}
+
+# --- Create a data frame for plotting ---
+# We need iteration numbers (n) and the corresponding x values
+plot_data <- data.frame(
+  Iteration = 0:num_iterations,
+  X_n = x_values
+)
+
+# --- Plot the chaotic behavior using ggplot2 ---
+ggplot(plot_data, aes(x = Iteration, y = X_n)) +
+  geom_line(color = "darkblue", linewidth = 0.8) + # Line plot with dark blue color
+  geom_point(color = "red", size = 1.5) +   # Add points for each iteration
+  labs(
+    title = "Chaotic Behavior of the Logistic Map",
+    subtitle = paste0("r = ", r, ", x0 = ", x0),
+    x = "Iteration (n)",
+    y = expression(x[n]) # Use expression for subscript in y-axis label
+  ) +
+  theme_minimal() + # Minimal theme for a clean look
+  theme(
+    plot.title = element_text(hjust = 0.5, face = "bold", size = 16),
+    plot.subtitle = element_text(hjust = 0.5, size = 12),
+    axis.title = element_text(size = 14),
+    axis.text = element_text(size = 10),
+    panel.grid.major = element_line(color = "grey90"),
+    panel.grid.minor = element_line(color = "grey95")
+  ) +
+  ylim(0, 1) # Set y-axis limits from 0 to 1 as x_n is a proportion
+

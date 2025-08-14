@@ -1,0 +1,155 @@
+\epigraph{``A simplicidade é a conquista final. Depois de ter tocado uma vasta quantidade de notas e mais notas, é a simplicidade que emerge como a recompensa suprema da arte.''}{Frédéric Chopin}
+
+%Imagine you have a map of the world, or even just a map of your country, and
+%you want to color each different region. The only rule is that any two regions
+%sharing a border must have different colors. How many colors do you think you'd
+%need? Three? Five? It seems like a simple question, right? Yet, this seemingly
+%straightforward problem, known as the \emph{Four Color Theorem}, puzzled
+%mathematicians for over a century! It's a mind-blowing idea: no matter how
+%complicated a map is, you only ever need a maximum of four colors to color it
+%without adjacent regions sharing the same hue. Its proof, finally cracked in
+%1976 with the groundbreaking help of computers, marked a significant moment in
+%mathematics.
+Imagine que você tenha um mapa-múndi, ou mesmo apenas um mapa do seu país, e
+queira colorir cada região diferente. A única regra é que quaisquer duas
+regiões que compartilham uma fronteira devam ter cores diferentes. Quantas
+cores você acha que precisaria? Três? Cinco? Parece uma pergunta simples,
+certo? No entanto, este problema aparentemente direto, conhecido como o
+\emph{Teorema das Quatro Cores}, intrigou matemáticos por mais de um século! É
+uma ideia alucinante: não importa quão complicado seja um mapa, você só precisa
+de um máximo de quatro cores para colori-lo sem que regiões adjacentes
+compartilhem a mesma tonalidade. Sua prova, finalmente desvendada em 1976 com a
+ajuda inovadora de computadores, marcou um momento significativo na matemática.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.4\textwidth]{images/selfavoidingwalk.pdf}
+  \caption{Caminhada auto-evitante (linha preta) em uma grade, onde cada uma das regiões criadas pelo caminho é colorida. Quatro cores são usadas de forma que nenhuma região adjacente compartilhe uma cor, demonstrando o teorema das quatro cores (Wikimedia Commons).}\label{fig:selfavoidingwalk}
+\end{figure}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{fourcolor/fourcolor.pt.pdf}
+
+%\section*{Four Colors}
+\section*{Quatro Cores}
+
+\begin{wrapfigure}{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/fourcolorsescher.png}
+\end{wrapfigure}
+
+
+%The \emph{Four Color Theorem} states that for any map drawn on a flat surface
+%(like a piece of paper or a globe), it is always possible to color the regions
+%using no more than four colors, such that no two adjacent regions (regions that
+%share a common border, not just a single point) have the same color.
+O \emph{Teorema das Quatro Cores} afirma que, para qualquer mapa desenhado em
+uma superfície plana (como um pedaço de papel ou um globo), é sempre possível
+colorir as regiões usando no máximo quatro cores, de modo que nenhuma de duas
+regiões adjacentes (regiões que compartilham uma fronteira comum, não apenas um
+único ponto) tenham a mesma cor.
+
+%The story of this theorem began in 1852 when Francis Guthrie, a student at
+%University College London, noticed this pattern while coloring a map of the
+%counties of England. He posed the question to his brother, who then passed it
+%on to his mathematics professor, Augustus De Morgan. From there, it spread
+%through the mathematical community, captivating some of the brightest minds of
+%the era. Many attempts were made to prove it, and some even published what they
+%thought were proofs, only for errors to be found later. This elusive problem
+%became one of the most famous unsolved conjectures in mathematics.
+A história deste teorema começou em 1852, quando Francis Guthrie, um estudante
+do University College London, notou este padrão enquanto coloria um mapa dos
+condados da Inglaterra. Ele colocou a questão para seu irmão, que então a
+repassou para seu professor de matemática, Augustus De Morgan. A partir daí,
+ela se espalhou pela comunidade matemática, cativando algumas das mentes mais
+brilhantes da época. Muitas tentativas foram feitas para prová-lo, e alguns até
+publicaram o que pensavam ser provas, apenas para que erros fossem encontrados
+mais tarde. Este problema elusivo se tornou uma das conjecturas não resolvidas
+mais famosas da matemática.
+
+%The big breakthrough finally came in 1976, when mathematicians Kenneth Appel
+%and Wolfgang Haken, from the University of Illinois, announced they had proven
+%the theorem. What made their proof so revolutionary, and at the time,
+%controversial, was its heavy reliance on computers.
+A grande descoberta finalmente veio em 1976, quando os matemáticos Kenneth
+Appel e Wolfgang Haken, da Universidade de Illinois, anunciaram que haviam
+provado o teorema. O que tornou a prova deles tão revolucionária e, na época,
+controversa, foi sua forte dependência de computadores.
+
+
+
+
+%\section*{Beyond Maps}
+\section*{Além dos Mapas}
+
+%This theorem isn't just for maps! It helps in scheduling (e.g., assigning exam
+%times), resource allocation (e.g., dividing tasks), telecommunications (e.g.,
+%frequency planning), network security (e.g., encryption paths), and even game
+%level design.
+%Este teorema não é apenas para mapas! Ele ajuda no agendamento (por exemplo,
+%atribuir horários de exames), alocação de recursos (por exemplo, dividir
+%tarefas), telecomunicações (por exemplo, planejamento de frequências),
+%segurança de redes (por exemplo, caminhos de criptografia) e até mesmo no
+%design de níveis de jogos.
+
+
+%While the theorem's origin is rooted in maps, its core idea--how to efficiently
+%assign ``labels'' or ``properties'' to interconnected items without
+%conflict--has surprising applications in many other fields. This is because
+%many real-world problems can be represented as ``graphs'' where items are
+%``nodes'' and connections are ``edges,'' similar to regions and borders on a
+%map. ``Coloring'' these graphs then means assigning a property.
+Embora a origem do teorema esteja enraizada em mapas, sua ideia central -- como
+atribuir eficientemente ``rótulos'' ou ``propriedades'' a itens
+interconectados sem conflito -- tem aplicações surpreendentes em muitos outros
+campos. Isso ocorre porque muitos problemas do mundo real podem ser
+representados como ``grafos'' onde os itens são ``nós'' e as conexões são
+``arestas'', semelhantes a regiões e fronteiras em um mapa. ``Colorir'' esses
+grafos significa então atribuir uma propriedade.
+
+%Here are some examples of applications of these ideas:
+Aqui estão alguns exemplos de aplicações dessas ideias:
+\begin{itemize}
+%\item Scheduling: For instance, assigning exam times so no student has two exams at once.
+\item Agendamento: Por exemplo, atribuir horários de exames para que nenhum aluno tenha dois exames ao mesmo tempo.
+%\item Resource Allocation: Like dividing tasks among workers or machines to avoid conflicts.
+\item Alocação de Recursos: Como dividir tarefas entre trabalhadores ou máquinas para evitar conflitos.
+%\item Telecommunications: Planning which frequencies different cell phone towers should use to avoid interference.
+\item Telecomunicações: Planejar quais frequências diferentes torres de celular devem usar para evitar interferência.
+%\item Network Security: Designing secure computer networks to prevent conflicting access or vulnerabilities.
+\item Segurança de Redes: Projetar redes de computadores seguras para evitar acessos conflitantes ou vulnerabilidades.
+%\item Game Level Design: Even in video games, ensuring different interactive elements or zones within a level don't conflict in unexpected ways.
+\item Design de Níveis de Jogos: Mesmo em videogames, garantir que diferentes elementos interativos ou zonas dentro de um nível não entrem em conflito de maneiras inesperadas.
+\end{itemize}
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%The Four Color Theorem shows that simple ideas can hide epic, complex
+%proofs--it took a while and was finally nailed with computer power in 1976!
+%Computers cracked it by checking millions of cases. Plus, some puzzles stay
+%unsolved--like the Collatz Conjecture, where you start with any number, halve
+%if even, or do $3n+1$ if odd, and see if it always hits 1 (still a mystery!).
+%Even crazier, Gödel said in 1931 that some truths might never have proof,
+%blowing our minds about math's limits.
+O Teorema das Quatro Cores mostra que ideias simples podem esconder provas
+épicas e complexas -- demorou um pouco e foi finalmente provado com o poder dos
+computadores em 1976! Computadores o desvendaram verificando milhões de casos.
+Além disso, alguns enigmas permanecem sem solução -- como a Conjectura de
+Collatz, onde você começa com qualquer número, divide pela metade se for par,
+ou faz $3n+1$ se for ímpar, e vê se ele sempre chega a 1 (ainda é um mistério!).
+Ainda mais louco, Gödel disse em 1931 que algumas verdades podem nunca ter uma
+prova, explodindo nossas mentes sobre os limites da matemática.
+
+
+% https://en.wikipedia.org/wiki/Collatz_conjecture#/media/File:Collatz_conjecture_tree_visualization.png
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{images/collatz.png}
+  %\caption{Visualization of Collatz conjecture tree (Dkobak, 2025).}\label{fig:collatz}
+  \caption{Visualização da árvore da conjectura de Collatz (Dkobak, 2025).}\label{fig:collatz}
+\end{figure}

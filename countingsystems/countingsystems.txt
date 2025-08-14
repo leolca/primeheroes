@@ -1,0 +1,43 @@
+[Painel 1: Alice e Bob estão sentados em suas mesas, com cadernos e livros didáticos abertos. Eles parecem curiosos enquanto leem sobre diferentes sistemas de contagem.]
+
+Alice: "Bob, você sabia que não precisamos usar a base 10 para contar? Existem tantas outras bases por aí!"
+
+Bob: "Sério? Eu pensei que a base 10 fosse a escolha natural porque temos dez dedos."
+
+Alice: "Isso é verdade, mas outras culturas usaram bases diferentes. Por exemplo, a base 12 era comum nos tempos antigos. Ela ainda é usada hoje para medir produtos em dúzias, e para dividir as horas do dia."
+
+[Painel 2: Bob está intrigado, e Alice continua a explicar.]
+
+Alice: "Os babilônios usavam a base 12, e algumas pessoas acham que eles poderiam ter usado as falanges dos dedos para contar. Mas o que é realmente interessante é que 12 é divisível por 2, 3, 4 e 6, tornando-a super versátil para frações e divisões."
+
+Bob: "Uau, isso seria muito útil para o comércio."
+
+[Painel 3: Bob continua...]
+
+Bob: "Mas e os nossos meses? Por que temos 12 meses em um ano?"
+
+Alice: "Na verdade, é por causa da lua! Existem cerca de 12 ciclos lunares, ou luas cheias, em um ano. As culturas antigas dividiram o ano em 12 meses com base nesses ciclos."
+
+Bob: "Isso faz sentido! Então, eles usavam a lua para medir o tempo?"
+
+[Painel 4: A cena muda para Alice desenhando um relógio em um pedaço de papel.]
+
+Alice: "Exatamente! Os antigos egípcios dividiam o dia e a noite em 12 segmentos cada, correspondendo aos 12 signos do zodíaco ou horas marcadas pelo movimento das estrelas. E tem mais—os antigos sumérios e babilônios usavam um sistema de base 60. É por isso que temos 60 segundos em um minuto e 360 graus em um círculo!"
+
+Bob: "Base 60? Parece complexo, mas eu consigo ver como é útil. Você pode dividir 60 por tantos números."
+
+[Painel 5: Alice segura um livro sobre computadores.]
+
+Alice: "Os computadores usam o sistema binário, que é a base 2. É tudo 1s e 0s, e é perfeito para como os computadores processam dados. E também tem o hexadecimal, que é a base 16, frequentemente usada em programação para representar bytes."
+
+Bob: "Binário e hexadecimal... Isso é fascinante! Mas como você converte números entre esses sistemas?"
+
+[Painel 6: Alice pega uma calculadora e começa a explicar o processo de conversão.]
+
+Alice: "Na verdade, não é tão difícil depois que você pega o jeito. Para converter um número de uma base para outra, você pode dividi-lo em potências da base e depois converter cada parte. Por exemplo, converter da base 10 para a base 2 envolve dividir por 2 repetidamente e manter o controle dos restos."
+
+Bob: "Parece um desafio divertido! Vamos tentar converter alguns números juntos."
+
+[Painel 7: A cena se afasta enquanto Alice e Bob, animadamente, começam a converter números de uma base para outra, sua curiosidade os impulsionando a explorar o mundo dos diferentes sistemas de contagem.]
+
+Narrador: "À medida que Alice e Bob mergulham no mundo dos diferentes sistemas de contagem, eles descobrem a rica história e as aplicações práticas por trás de cada um, e a lógica que os conecta."

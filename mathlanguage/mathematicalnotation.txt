@@ -1,0 +1,29 @@
+https://www.stephenwolfram.com/publications/mathematical-notation-past-future/
+
+evolution of mathematical notation
+While the history stretches back millennia, in the last 500 years, the vast majority of modern mathematical notation, along with its systematization and standardization, was developed. 
+The 16th–18th centuries laid the foundation with symbols like +, −, =, variables, and calculus notation, while the 19th century refined and expanded these for new fields like set theory and logic. The 20th century added minor tweaks and computer-related notations. 
+
+
+Sapir--Whorf hypothesis : language shapes thought and perception, the structure of a language influences the ways its speakers conceptualize their world.
+
+the development of mathematical notation was crucial to the development of mathematics itself, and this aligns with the Sapir-Whorf hypothesis
+- notation is important for Clarity and Abstraction
+  - Example: François Viète’s use of letters for variables (1591) transformed algebra from specific numerical problems to general systems, making it possible to formulate and solve equations abstractly. 
+- Cognitive Facilitation: Notation acts as a cognitive tool, reducing mental load and enabling focus on higher-level concepts.
+- Universal Communication: Standardized notation created a universal language, allowing mathematicians across cultures to share ideas without translation barriers.
+
+The same principle may also apply for computer programming languages. 
+Computer programming languages have distinct paradigms (e.g., procedural, object-oriented, functional, logic-based), each with notations and structures suited to specific problems.
+
+Key Mathematical Frameworks (Paradigms):
+- Algebraic: Variables (x, y), operators (+, −, *), equations, polynomials.
+- Geometric: Points (A, B), lines, angles (∠), coordinates ((x, y)), vectors.
+- Analytic: Limits (lim), derivatives, integrals.
+- Set-Theoretic/Logical: Sets, logical symbols 
+- Probabilistic/Statistical: Probability, expectation, variance, distributions.
+- Computational/Numerical: Algorithms, matrices, numerical approximations 
+
+Despite their distinct notations and approaches, the multiple mathematical frameworks (or paradigms) work together to form a cohesive, unified field of mathematics, whereas programming language paradigms often operate more independently, with less seamless integration. Some programming languages (like Python, Scala, and Rust) already support multiple paradigms. These languages allow programmers to mix approaches, using the notation and style best suited to each part of a problem. 
+
+

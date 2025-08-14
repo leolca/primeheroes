@@ -1,0 +1,27 @@
+Comic Style description:
+Use clear, precise lines that define his characters and environments. Use line economy effectively to convey emotion and form without excessive detail, making pages easy to read and visually appealing. Use a sense of realism in their proportions and expressions. Use a classic style, timelessness, to make stories resonate across different eras. While not striving for realism, the art should includes a good level of detail in the characters' clothing, hair, and even background elements. 
+
+Alice character description:
+Alice, a 12-year-old girl, has long, wavy brown hair that often seems to have a mind of its own. Her fair skin and bushy brown eyebrows frame bright brown eyes that miss nothing. She's of average height for her age, and today she's wearing a simple white shirt with a twirly blue A-line midi skirt. Even at 12, she often stands with a slightly bossy posture and a determined expression, as if she's always ready to take charge.
+
+Bob character description:
+Bob, who is also 12 years old, has blond hair that often falls into his eyes, just above his large, round glasses. His fair skin is dotted with freckles, and his blue eyes hold a curious glint. He's tall and lanky for his age, with a slightly gangly, awkward demeanor that makes him seem like he hasn't quite grown into his limbs yet. Today, he's wearing a simple white shirt and dark blue pants.
+
+Scene description:
+Alice and Bob are seated next to each other, their backs partially visible as they face their individual desktop computers. Each desk is equipped with a CRT monitor, a keyboard, and a mouse. They appear to be engaged in work on their computers while also conversing with one another.
+
+
+Scene description:
+Alice and Bob are seated next to each other, their backs partially visible as they face their individual desktop computers. Each desk is equipped with a CRT monitor, a keyboard, and a mouse. They appear to be engaged in work on their computers while also conversing with one another. Alice is looking at her screen and Bob is looking at his screen. They both seem slightly happy and focused on their work.
+
+
+Scene description:
+Alice and Bob are seated next to each other, their backs partially visible as they face their individual desktop computers. Each desk is equipped with a CRT monitor, a keyboard, and a mouse. They appear to be engaged in work on their computers while also conversing with one another. Alice is looking at her screen and Bob is looking at his screen. They both seem slightly happy and focused on their work. The scene is now seen from a slight distance and a man wearing jeans and black t-shits appears (we can't see his face nor feet).
+
+Scene description:
+Alice and Bob are seated next to each other, their backs partially visible as they face their individual desktop computers. Each desk is equipped with a CRT monitor, a keyboard, and a mouse. They appear to be engaged in work on their computers while also conversing with one another. Alice is looking at her screen and Bob is looking at his screen (they are not looking on each other, they are focused on their own screens). They both seem slightly happy and focused on their work.
+
+Scene description:
+A CRT monitor showing a logistic map.
+
+

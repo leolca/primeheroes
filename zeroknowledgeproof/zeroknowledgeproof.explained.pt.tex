@@ -1,0 +1,281 @@
+\epigraph{``(...) quando você elimina o impossível, o que sobra por mais incrível que pareça só pode ser a verdade.''}{Arthur Conan Doyle, \textit{The Sign of the Four}}
+
+%Ever wanted to prove something amazing without revealing how you did it?
+%Imagine you know a secret, but you don't want to tell anyone the secret itself,
+%just prove that you do know it. Sounds like something out of a spy movie,
+%right? Well, thanks to some seriously clever math, this is exactly what
+%\emph{Zero-Knowledge Proofs (ZKPs)} allow us to do!
+Já quis provar algo incrível sem revelar como o fez? Imagine que você sabe um
+segredo, mas não quer contar a ninguém o segredo em si, apenas provar que o sabe.
+Parece algo saído de um filme de espionagem, certo? Bem, graças a uma matemática
+muito inteligente, é exatamente isso que as \emph{Provas de Conhecimento Zero
+(PCZ)} nos permitem fazer!
+
+
+%Born in the 1980s, ZKPs are like magical mathematical tools that let one person
+%(the ``prover'') convince another person (the ``verifier'') that they possess
+%certain information, without actually giving away any details about that
+%information. It's all about proving knowledge, not revealing the knowledge
+%itself. These proofs use advanced mathematical concepts, but the core idea is
+%surprisingly intuitive. 
+Nascidas na década de 1980, as PCZ são como ferramentas matemáticas mágicas que
+deixam uma pessoa (``o provador'') convencer outra pessoa (``o verificador'') de
+que possui certas informações, sem na verdade revelar quaisquer detalhes sobre
+essas informações. Trata-se de provar o conhecimento, não de revelar o
+conhecimento em si. Estas provas usam conceitos matemáticos avançados, mas a
+ideia central é surpreendentemente intuitiva.
+
+\vfill
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=0.5\textwidth]{images/peephole.png}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{zeroknowledgeproof/zeroknowledgeproof.pt.pdf}
+
+
+%\section*{The Secret Trick: What Are ZKPs?}
+\section*{O Truque Secreto: o que são as PCZ?}
+
+%At its heart, a zero-knowledge proof is a method where you can convince someone
+%you know something without revealing what you know. Think of it as a
+%super-smart game of ``show, don't tell.''
+Na sua essência, uma prova de conhecimento zero é um método onde você pode
+convencer alguém de que sabe algo sem revelar o que sabe. Pense nisso como um
+jogo super inteligente de ``mostre, não diga''.
+
+
+%\subsection*{The Waldo Challenge}
+\subsection*{O Desafio do Wally}
+
+%Let's say you're looking at a ``Where's Waldo?'' book, and you instantly spot
+%Waldo. You want to prove to your friend that you know exactly where he is, but
+%you don't want to ruin the fun for them by pointing him out directly. How would
+%you do it?
+Digamos que você está olhando para um livro ``Onde está o Wally?'' e
+instantaneamente encontra o Wally. Você quer provar ao seu amigo que sabe
+exatamente onde ele está, mas não quer estragar a diversão para ele,
+apontando-o diretamente. Como faria isso?
+
+%You could take a huge piece of paper with a small hole cut out, just big enough
+%to show Waldo's face. You'd place this paper over the picture, carefully
+%aligning the hole directly over Waldo. Your friend could then look through the
+%hole and see Waldo, confirming you knew his location, but they still wouldn't
+%know where he was on the entire page. This is a perfect example of a
+%zero-knowledge proof: you proved you knew the secret (Waldo's location) without
+%revealing the secret itself.
+Você poderia pegar uma cartolina enorme com um pequeno buraco recortado,
+apenas grande o suficiente para mostrar o rosto do Wally. Você colocaria este
+papel sobre a imagem, alinhando cuidadosamente o buraco diretamente sobre o
+Wally. O seu amigo poderia então olhar através do buraco e ver o Wally,
+confirmando que você sabia a sua localização, mas ele ainda não saberia onde
+ele estava em toda a página. Este é um exemplo perfeito de uma prova de
+conhecimento zero: você provou que sabia o segredo (a localização do Wally)
+sem revelar o segredo em si.
+
+
+%\subsection*{The Jelly Bean Mystery}
+\subsection*{O Mistério da Jujuba}
+
+\begin{wrapfigure}[9]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/jellybeans.png}
+\end{wrapfigure}
+
+%Here's another fun example that shows how these proofs can be interactive:
+Aqui está outro exemplo divertido que mostra como estas provas podem ser
+interativas:
+
+%Imagine you have a jar full of jelly beans of many different colors. You
+%secretly pick out two jelly beans. Without showing them to your friend, you
+%claim: ``These two jelly beans are different colors.'' How can you prove this
+%without revealing their colors?
+Imagine que você tem um frasco cheio de gomas de muitas cores diferentes. Você
+secretamente pega duas gomas. Sem as mostrar ao seu amigo, você afirma:
+``Estas duas balas são de cores diferentes.'' Como pode provar isso sem revelar
+as suas cores?
+
+\vspace{4ex}
+%You can follow a simple, interactive protocol:
+Você pode seguir um protocolo simples e interativo:
+\begin{enumerate}
+    %\item You place each jelly bean under a separate, identical white coffee cup.
+    \item Você coloca cada bala debaixo de um copo de papel branco, separados e idênticos.
+    %\item You close your eyes.
+    \item Feche os olhos.
+    %\item You ask your friend to either swap the positions of the two cups or leave them as they are.
+    \item Peça a seu amigo para trocar as posições dos dois copos ou deixá-los como estão.
+    %\item You open your eyes, and now you then tell your friend whether they swapped the cups or not.
+    \item Você abre os olhos, e então diz a seu amigo se ele trocou os copos ou não.
+\end{enumerate}
+%How do you do this? Because you know the colors, you can tell if the cups were
+%swapped by observing (without revealing to your friend) the positions of the
+%two different colored jelly beans. If they were the same color, you wouldn't be
+%able to tell if they were swapped!
+Como faz isso? Porque você conhece as cores, pode dizer se os copos foram
+trocados observando (sem revelar ao seu amigo) as posições das duas gomas de
+cores diferentes. Se fossem da mesma cor, você não seria capaz de dizer se
+foram trocados!
+
+%You repeat this process many times. If you consistently guess correctly, your
+%friend becomes increasingly convinced that you must know the jelly beans are
+%different colors. Why? Because if they were the same color, you'd be guessing
+%randomly and would eventually get it wrong. This interactive process makes it
+%almost certain you couldn't answer correctly every time without knowing the
+%fact that the two jelly beans have different colors.
+Você repete este processo muitas vezes. Se você adivinhar corretamente de forma
+consistente, o seu amigo fica cada vez mais convencido de que você deve saber
+que as gomas são de cores diferentes. Porquê? Porque se fossem da mesma cor,
+você estaria adivinhando aleatoriamente e acabaria por errar. Este processo
+interativo torna quase certo que você não conseguiria responder corretamente
+todas as vezes sem saber que as duas gomas têm cores diferentes.
+
+
+
+%\subsection*{The Math Behind the Magic}
+\subsection*{A Matemática por Trás da Magia}
+
+%While the Waldo and jelly bean examples are simplified, real-world ZKPs in
+%cryptography use a lot of fascinating mathematical concepts. Two important ones
+%are \emph{prime factorization} and \emph{modular arithmetic}.
+Embora os exemplos do Wally e das gomas sejam simplificados, as PCZ do mundo
+real em criptografia usam muitos conceitos matemáticos fascinantes. Dois
+importantes são a \emph{fatoração de primos} e a \emph{aritmética modular}.
+\begin{itemize}
+
+%    \item Prime Factorization: This is about breaking down a large number into
+%its prime building blocks (e.g., $15 = 3 \times 5$). It's easy to multiply
+%primes to get a big number, but incredibly hard to find the original primes if
+%you only have the big number. This ``one-way'' property is key to many
+%cryptographic puzzles.
+
+    \item Fatoração de Primos: Trata-se de decompor um número grande nos seus
+blocos de construção primos (por exemplo, $15 = 3 \times 5$). É fácil
+multiplicar primos para obter um número grande, mas incrivelmente difícil
+encontrar os primos originais se você só tem o número grande. Esta propriedade
+``de sentido único'' é a chave para muitos quebra-cabeças criptográficos.
+
+%    \item Modular Arithmetic: Often called ``clock arithmetic,'' this is where
+%numbers ``wrap around'' after reaching a certain value (the ``modulus''). For
+%example, in modulo 12 (like a clock), $13 \equiv 1 \pmod{12}$. This creates
+%unique patterns and relationships that are vital for constructing secure
+%proofs.
+
+    \item Aritmética Modular: Frequentemente chamada de aritmética do relógio'', é quando os números dão a volta'' depois de atingir um certo
+valor (o ``módulo''). Por exemplo, em módulo 12 (como um relógio), $13 \equiv 1 \pmod{12}$. Isto cria padrões e relações únicas que são vitais para a
+construção de provas seguras.
+\end{itemize}
+
+%Protocols like the \emph{Fiat-Shamir zero-knowledge protocol} are simple
+%examples that leverage these mathematical ideas to allow a prover to convince a
+%verifier of their knowledge without revealing the secret itself. It's truly
+%amazing how math creates tools that, when combined with the right protocols,
+%lead to the possibility of ascertaining someone knows something without the
+%necessity of revealing that information!
+
+Protocolos como o \emph{protocolo de conhecimento zero de Fiat-Shamir} são
+exemplos simples que usam estas ideias matemáticas para permitir que um
+provador convença um verificador do seu conhecimento sem revelar o segredo em
+si. É realmente incrível como a matemática cria ferramentas que, quando
+combinadas com os protocolos certos, levam à possibilidade de verificar que
+alguém sabe algo sem a necessidade de revelar essa informação!
+
+%\section*{Real-World Applications}
+\section*{Aplicações no Mundo Real}
+
+%ZKPs aren't just theoretical puzzles; they're already making a big impact in
+%the real world, especially in areas where privacy and security are crucial.
+As PCZ não são apenas quebra-cabeças teóricos; elas já possuem um grande
+impacto no mundo real, especialmente em áreas onde a privacidade e a segurança
+são cruciais.
+
+\begin{itemize}
+%\subsection*{Cryptography}
+\item Criptografia: 
+%ZKPs allow for secure
+%authentication. Imagine logging into a website where you could prove you know
+%your password without actually sending the password over the internet. This
+%would make your login much more secure, as there would be no password to
+%intercept, and not even the website administrators would have any glimpse of what your password might be!
+As PCZ permitem uma autenticação segura. Imagine entrar num site onde você
+poderia provar que sabe a sua senha sem na verdade enviar a
+senha pela internet. Isso tornaria o seu login muito mais seguro, pois
+não haveria senha para interceptar, e nem mesmo os administradores do
+site teriam qualquer vislumbre de qual poderia ser a sua senha!
+
+
+%\subsection*{Blockchain Privacy}
+\item Privacidade na Blockchain:
+%Blockchains are public ledgers, meaning everyone
+%can see transactions. But what if you want privacy? Cryptocurrencies like Zcash
+%use ZKPs to allow users to send and receive money privately. You can prove that
+%you have enough funds and that the transaction is valid, without revealing the
+%sender, receiver, or amount. This adds a layer of confidentiality to otherwise
+%transparent systems.
+Blockchains são registos públicos, o que
+significa que todos podem ver as transações. Mas e se você quiser privacidade?
+Criptomoedas como o Zcash usam as PCZ para permitir que os utilizadores enviem
+e recebam dinheiro de forma privada. Você pode provar que tem fundos
+suficientes e que a transação é válida, sem revelar o remetente, o destinatário
+ou o valor. Isto adiciona uma camada de confidencialidade a sistemas que de
+outra forma seriam transparentes.
+
+%\subsection*{Secure Game Challenges}
+\item Desafios de Jogos Seguros:
+%Think about online games. ZKPs could be used
+%to prove you've completed a complex puzzle or achieved a high score without
+%revealing the solution or any cheats. This ensures fair play and prevents
+%players from reverse-engineering game logic.
+Pense em jogos online. As PCZ poderiam ser
+usadas para provar que você completou um quebra-cabeça complexo ou alcançou uma
+pontuação alta sem revelar a solução ou quaisquer dica. Isso garante o jogo
+justo e impede que os jogadores façam engenharia reversa da lógica do jogo.
+
+%\subsection*{Social Media Logins}
+\item Logins em Redes Sociais:
+%Beyond just passwords, ZKPs could be used to
+%verify your age or identity for social media platforms without revealing your
+%birth date or government ID. This protects your personal data while still
+%meeting verification requirements.
+Para além de serem utilizadas apenas para senhas, as PCZ
+poderiam ser usadas para verificar a sua idade ou identidade para plataformas
+de redes sociais sem revelar a sua data de nascimento ou documento de
+identificação do governo. Isso protege os seus dados pessoais, ao mesmo tempo que
+cumpre os requisitos de verificação.
+
+%\subsection*{Verifying Knowledge Without Leaks}
+\item Verificar Conhecimento sem Vazamentos:
+%In broader terms, ZKPs can verify
+%any kind of knowledge. For instance, a company could prove to an auditor that
+%they meet certain financial criteria without revealing their sensitive
+%financial records. Or, in a voting system, you could prove you're eligible to
+%vote without revealing your personal details, ensuring both privacy and
+%integrity.
+Em termos mais amplos, as PCZ
+podem verificar qualquer tipo de conhecimento. Por exemplo, uma empresa poderia
+provar a um auditor que cumpre certos critérios financeiros sem revelar os
+seus registos financeiros sensíveis. Ou, num sistema de votação, você poderia
+provar que é elegível para votar sem revelar os seus dados pessoais, garantindo
+tanto a privacidade como a integridade.
+\end{itemize}
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Zero-Knowledge Proofs are transforming how we think about privacy and security
+%in the digital age. They turn complex mathematical concepts into tools that
+%protect our data, enhance our online interactions, and even make games more
+%secure and fair. They empower us to have greater control over our personal
+%information, allowing us to prove what's necessary without oversharing.
+As Provas de Conhecimento Zero estão transformando a forma como pensamos sobre a
+privacidade e a segurança na era digital. Elas transformam conceitos
+matemáticos complexos em ferramentas que protegem os nossos dados, melhoram as
+nossas interações online e até tornam os jogos mais seguros e justos. Elas
+capacitam-nos a ter maior controle sobre as nossas informações pessoais,
+permitindo-nos provar o que é necessário sem partilhar em excesso.

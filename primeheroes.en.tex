@@ -1,0 +1,254 @@
+\documentclass[twoside]{book} % Use 'book' for double-sided printing
+
+% Define trim size and bleed
+\newlength{\trimwidth}
+\newlength{\trimheight}
+\setlength{\trimwidth}{6.69in}
+\setlength{\trimheight}{9.61in}
+\newlength{\bleed}
+\setlength{\bleed}{0.125in}
+\newlength{\textmargin}
+\setlength{\textmargin}{0.5in}
+\newlength{\topbottommargin}
+\setlength{\topbottommargin}{0.75in}
+\newlength{\innermargin}
+\setlength{\innermargin}{0.75in}
+
+% Calculate total paper dimensions
+\newlength{\mypaperwidth}
+\newlength{\mypaperheight}
+\setlength{\mypaperwidth}{\trimwidth} % Base width
+\addtolength{\mypaperwidth}{\bleed}   % Add outer bleed
+\setlength{\mypaperheight}{\trimheight}
+\addtolength{\mypaperheight}{2\bleed} % Add top and bottom bleeds
+\usepackage[paperwidth=\mypaperwidth,paperheight=\mypaperheight]{geometry} % Temporary base paper size for compilation
+\usepackage{lipsum} % For dummy text (optional)
+
+% Set up geometry with asymmetric margins for odd/even pages
+\geometry{
+  left=\textmargin,
+  right=\textmargin,
+  inner=\innermargin,
+  top=\topbottommargin,
+  bottom=\topbottommargin,
+}
+
+
+
+\usepackage{wrapfig}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+
+\usepackage{parskip}   
+\usepackage{textcomp}
+\usepackage{tikz,pgfplots}
+\usepackage{tikz-qtree}
+\usepackage{subcaption} % Required for subfigures
+\usepackage[makeroom]{cancel}
+
+\usepackage{pdfpages}
+\usepackage{fancyhdr} % For custom headers/footers (often used in books)
+\usepackage{graphicx}
+\usepackage{eso-pic}
+
+% --- Custom Header/Footer Setup (Example using fancyhdr) ---
+% You might already have this set up in your book's class or style file
+\pagestyle{fancy}
+\fancyhf{} % Clear all header and footer fields
+\fancyhead[LE,RO]{\thepage} % Page number on left even, right odd
+\fancyhead[LO]{\rightmark} % Chapter title on left odd
+\fancyhead[RE]{\leftmark}  % Section title on right even (if using sections)
+%\fancyfoot[C]{\textit{Your Author Name}} % Author in the center footer
+
+\renewcommand{\headrulewidth}{0pt} % NO line under header
+\renewcommand{\footrulewidth}{0pt} % NO line above footer
+% -----------------------------------------------------------
+
+
+\usepackage{chngcntr} % Required for counter manipulation
+\counterwithout{figure}{chapter} % Make figure numbers independent of chapter
+
+\usepackage{fontspec}
+%\setmainfont{Comic Sans MS}
+\setmainfont{Comic Neue}
+
+
+\usepackage{epigraph}
+\setlength{\epigraphwidth}{0.6\textwidth}
+
+
+% Command to add a background image (persists on subsequent pages)
+\newcommand{\setbackgroundimage}[2][]{%
+  % Use the non-starred version to make it apply to all subsequent pages
+  \AddToShipoutPictureBG{%
+    \put(0,0){%
+      \includegraphics[#1,width=\paperwidth,height=\paperheight,keepaspectratio]{#2}% % Added keepaspectratio for safety
+    }%
+  }%
+}
+
+% Command to clear background for subsequent pages
+\newcommand{\clearbackgroundimage}{%
+  % Clear all layers of eso-pic backgrounds for subsequent pages
+  \ClearShipoutPicture
+}
+
+
+
+
+
+\usepackage{fontspec}
+\newfontfamily{\epifont}{DejaVu Sans} 
+\DeclareTextFontCommand{\textepi}{\epifont}
+
+
+
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks,
+    citecolor=black,
+    filecolor=black,
+    linkcolor=black,
+    urlcolor=black
+}
+
+
+\usepackage{enumitem}
+
+\title{Prime Heroes}
+\author{Leonardo Araújo}
+\date{\today} 
+
+\begin{document}
+\thispagestyle{empty}
+\includepdf[pages=-]{cover.en.pdf}
+
+\thispagestyle{empty} % No page number on this page
+\newpage
+
+\frontmatter
+\maketitle % Title page
+
+\input{copyright.en.tex}
+
+\tableofcontents % Table of contents
+
+\chapter{Preface} % -- Embrace the journey of knowledge}
+\input{preface.en.tex}
+
+\mainmatter
+
+%\cleardoublepage 
+\clearpage
+\chapter{In Many Ways}
+\input{countingsystems/countingsystems.explained.en.tex}
+%\clearpage
+%\clearbackgroundimage
+
+%\cleardoublepage
+\clearpage
+%\setbackgroundimage{distance/distance_bg.pdf}
+\chapter{How Far?}
+\input{distance/distance.explained.en.tex}
+
+%\clearpage
+%\clearbackgroundimage
+%\chapter{Number Systems}
+%\input{countingsystems/countingsystems.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Unveiling The Atoms}
+\input{primenumbers/primenumbers.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{When Things Get Wild}
+\input{logisticmap/logisticmap.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Stacking Up}
+\input{triangularnumbers/triangularnumbers.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{The Rulebook}
+\input{axioms/axioms.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{A Prime Puzze}
+\input{goldbach/goldbach.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{A Persistent Truth}
+\input{mathconstants/mathconstants.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Reasoning Tales}
+\input{mathlanguage/mathlanguage.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Harmony in Numbers}
+\input{pythagoreantuning/pythagoreantuning.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{A Colorful Challenge}
+\input{fourcolor/fourcolor.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Counting the Possibilities}
+\input{binomial/binomial.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Keeping Secret and Mendable}
+\input{polynomials/polynomials.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Cracking a Common Ground}
+\input{euclideanalgorithm/euclideanalgorithm.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Clock Arithmetic}
+\input{modulararithmetic/modulararithmetic.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Breaking Down}
+\input{factoring/factoring.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{Zero-Knowledge}
+\input{zeroknowledgeproof/zeroknowledgeproof.explained.en.tex}
+
+\clearpage
+%\clearbackgroundimage
+\chapter{What Are the Odds?}
+\input{probability/probability.explained.en.tex}
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{closing.en.pdf}
+
+\clearpage
+\chapter*{Postface: Departing Words}
+\input{postface.en.tex}
+
+
+\thispagestyle{empty}
+\includepdf[pages=-]{backcover.en.pdf}
+
+\end{document}

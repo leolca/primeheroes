@@ -1,0 +1,32 @@
+\begin{tikzpicture}
+    % Draw x-axis
+    \draw[->] (0,0) -- (6,0) node[right] {$x$};
+    % Draw y-axis
+    \draw[->] (0,0) -- (0,8) node[above] {$y$};
+
+    % Mark points on x-axis
+    \foreach \x in {1,2,3,4,5}
+        \draw (\x,0.1) -- (\x,-0.1) node[below] {$\x$};
+    % Mark points on y-axis
+    \foreach \y in {1,2,3,4,5,6,7}
+        \draw (0.1,\y) -- (-0.1,\y) node[left] {$\y$};
+
+    % Draw point (2,3)
+    \filldraw[blue] (2,3) circle (2pt) node[below left, fill=white, inner sep=1pt, yshift=-5pt] {$(x_1,y_1)=(2,3)$};
+    % Draw point (5,7)
+    \filldraw[red] (5,7) circle (2pt) node[above] {$(x_2,y_2)=(5,7)$};
+
+    % Draw the segment connecting the points
+    \draw[thick, dashed, purple] (2,3) -- (5,7) node[midway, below, fill=white, xshift=21pt] {\LARGE\textasteriskcentered\normalsize{}drone};
+
+    \node at (4.5,2) {\begin{minipage}{5cm}
+            \begin{align*}
+            d &= \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}\\
+              &= \sqrt{(5 - 2)^2 + (7 - 3)^2}\\
+              &= \sqrt{3^2 + 4^2} \\
+              &= \sqrt{9 + 16} = \sqrt{25} = 5
+            \end{align*}
+            \end{minipage}
+            };
+
+\end{tikzpicture}

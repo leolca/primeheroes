@@ -1,0 +1,43 @@
+    % Factor Tree of 7
+    \begin{subfigure}[b]{0.25\textwidth}
+        \centering
+        \begin{tikzpicture}
+            \node (7) {7};
+        \end{tikzpicture}
+        \caption{Factor Tree of 7}
+        \label{fig:tree7}
+    \end{subfigure}
+    % Factor Tree of 9
+    \begin{subfigure}[b]{0.25\textwidth}
+        \centering
+        \begin{tikzpicture}
+            \tikzset{every tree node/.style={},
+                     blank/.style={draw=none}}
+            \Tree [.9
+                    [.3 ]
+                    [.3 ] ]
+        \end{tikzpicture}
+        \caption{Factor Tree of 9}
+        \label{fig:tree9}
+    \end{subfigure}
+    % Factor Tree of 900
+    \begin{subfigure}[b]{0.35\textwidth}
+        \centering
+        \begin{tikzpicture}
+            \tikzset{every tree node/.style={},
+                     blank/.style={draw=none}}
+            \Tree [.900
+                    [.2 ]
+                    [.450
+                        [.2 ]
+                        [.225
+                            [.3 ]
+                            [.75
+                                [.3 ]
+                                [.25
+                                    [.5 ]
+                                    [.5 ] ] ] ] ] ]
+        \end{tikzpicture}
+        \caption{Factor Tree of 900}
+        \label{fig:tree900}
+    \end{subfigure}

@@ -1,0 +1,64 @@
+Peneira de Eratóstenes
+======================
+
+[Quadro 1: Alice e Bob estão deitados de bruços no chão, cercados por livros e papéis de matemática. Eles têm uma grande folha de papel estendida na frente deles.]
+
+Alice: "Ok, Bob, vamos encarar essa lição de matemática. Precisamos encontrar todos os números primos abaixo de 100."
+
+Bob: "Entendi, Alice. Por onde começamos?"
+
+[Quadro 1: Alice segura um papel com o título "Criba de Eratóstenes" escrito nele, com uma expressão determinada em seu rosto.]
+
+Alice: "Vamos usar a Criba de Eratóstenes. Primeiro, listamos todos os números de 2 a 100 neste papel."
+
+---
+
+[Quadro 2: Alice e Bob começam a escrever números no papel, com expressões concentradas.]
+
+Alice: "Agora, começamos a riscar os múltiplos do menor número primo, o 2."
+
+[Quadro 2: Alice e Bob estão ocupados riscando os múltiplos de 2 em seu papel.]
+
+---
+
+Alice: "Viu? Agora passamos para o próximo número não marcado, o 3, e riscamos todos os seus múltiplos. Continuamos assim até marcarmos todos os números não primos."
+
+[Quadro 3: Alice e Bob continuam o processo, marcando os múltiplos de 3, 5 e assim por diante, sua determinação evidente.]
+
+Alice: "Olhe, Bob! A peneira está funcionando perfeitamente. Estamos reduzindo a lista apenas aos números primos."
+
+---
+
+[Quadro 4: Finalmente, Alice e Bob terminam sua tarefa, revelando uma lista de números primos escrita com cuidado em seu papel.]
+
+Bob: "Ótimo trabalho, Alice! Conseguimos!"
+
+Alice: "Exatamente, Bob."
+
+[Quadro 7: Alice e Bob trocam um olhar satisfeito, orgulhosos de sua realização enquanto revisam sua lista de números primos.]
+
+Alice e Bob juntos: "Números primos, conquistados!"
+
+---
+
+Nota:
+
+O Crivo (Peneira) de Eratóstenes é um método para encontrar todos os números primos até um inteiro especificado \( n \). Foi criado pelo matemático grego antigo Eratóstenes, que viveu no século III a.C. Este método é notavelmente eficiente e direto.
+
+Veja como funciona: você começa listando todos os números de 2 a \( n \). Em seguida, você identifica repetidamente o menor número não marcado na lista (que sempre será primo) e marca todos os seus múltiplos como compostos (ou seja, não primos). Quando terminar esse processo, os números não marcados restantes em sua lista serão primos.
+
+Uma técnica de otimização importante usada no Crivo de Eratóstenes é limitar o processo de verificação a números até a raiz quadrada de \( n \). Essa otimização reduz significativamente o número de iterações necessárias, melhorando a eficiência do algoritmo. Reconhecendo que qualquer número não primo \( m \) deve ter um fator primo menor ou igual à sua raiz quadrada, são evitadas iterações desnecessárias.
+
+Embora existam outros algoritmos com complexidades de tempo teoricamente melhores para cenários específicos, como o Crivo de Atkin e crivos segmentados, o Crivo de Eratóstenes continua sendo uma escolha popular devido à sua simplicidade e eficiência prática. Sua complexidade de tempo de \( O(n \log \log n) \) o torna altamente adequado para gerar números primos de forma eficiente na maioria das aplicações práticas, especialmente quando \( n \) não é excessivamente grande.
+
+  1  2  3  X  5  X  7  X  X  X
+ 11  X 13  X  X  X 17  X 19  X
+  X  X 23  X  X  X  X  X 29  X
+ 31  X  X  X  X  X 37  X  X  X
+ 41  X 43  X  X  X 47  X  X  X
+  X  X 53  X  X  X  X  X 59  X
+ 61  X  X  X  X  X 67  X  X  X
+ 71  X 73  X  X  X  X  X 79  X
+  X  X 83  X  X  X  X  X 89  X
+  X  X  X  X  X  X 97  X  X  X
+

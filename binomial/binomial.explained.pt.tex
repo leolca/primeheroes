@@ -1,0 +1,329 @@
+\epigraph{``É possível! (...) Sim. E num belo mundo vivemos, quando isso é possível, e quando muitas outras coisas assim são possíveis, e não apenas possíveis, mas feitas -- feitas, entende!''}{Charles Dickens, \textit{A Tale of Two Cities}}
+
+%Ever wondered how many ways you can win a lottery, pick a team for a project,
+%or find a unique path through a city grid? These kinds of intriguing questions,
+%which involve counting combinations and arrangements, are at the heart of a
+%fascinating area of mathematics called \emph{combinatorics}.
+Já se perguntou de quantas maneiras você pode ganhar na loteria, escolher uma equipe para um projeto
+ou encontrar um caminho único em uma grade urbana? Esse tipo de questão intrigante,
+que envolve a contagem de combinações e arranjos, está no cerne de uma
+área fascinante da matemática chamada combinatória.
+
+%Binomial coefficients are a fundamental mathematical tool designed precisely
+%for solving these types of counting problems. They allow us to move beyond
+%simple guesswork, providing a precise and powerful way to quantify
+%possibilities and understand the likelihood of various events in the world
+%around us. 
+
+Coeficientes binomiais são uma ferramenta matemática fundamental desenvolvida precisamente
+para resolver esses tipos de problemas de contagem. Eles nos permitem ir além
+de simples suposições, fornecendo uma maneira precisa e poderosa de quantificar
+possibilidades e entender a probabilidade de vários eventos no mundo
+ao nosso redor.
+
+\vfill
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.5\textwidth]{images/galtonboard.png}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{binomial/binomial.pt.pdf}
+
+
+
+%\section*{Binomial Basics}
+\section*{Fundamentos Binomiais}
+
+%Binomial coefficients, written as $\binom{n}{k}$, count ways to choose $k$
+%items from $n$ without order. The Binomial Theorem expands $(a + b)^n =
+%\sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$, linking them to powers and patterns.
+
+Coeficientes binomiais, escritos como $\binom{n}{k}$, contam maneiras de escolher $k$
+itens de $n$ sem ordenamento. O Teorema Binomial expande $(a + b)^n =
+\sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k$, ligando-os a potências e padrões.
+
+
+
+
+%\section*{Pascal's Triangle}
+\section*{Triângulo de Pascal}
+
+%Pascal's Triangle is a fascinating number pattern where each number is the sum
+%of the two directly above it, with 1s always forming the edges. Starting with
+%row 0 at the very top, row $n$ beautifully displays the binomial coefficients
+%$\binom{n}{k}$ for $k$ ranging from $0$ to $n$. For instance, row 3 features
+%$\binom{3}{0} = 1$, $\binom{3}{1} = 3$, $\binom{3}{2} = 3$, and $\binom{3}{3} = 1$.
+%Figure \ref{fig:pascaltriangle} presents a few lines of Pascal's Triangle.
+%Notice how easily each element can be computed from the elements in the line
+%directly above it.  This elegant triangle is deeply tied to binomial
+%coefficients, making remarkable appearances in the expansions of expressions
+%like $(a + b)^n$ (known as the Binomial Theorem) and in calculating the number
+%of combinations, all thanks to the brilliant insights of Blaise Pascal in the
+%17th century!
+
+O Triângulo de Pascal é um padrão numérico fascinante em que cada número é a soma
+dos dois diretamente acima dele, com 1s sempre formando as arestas. Começando com
+a linha 0 no topo, a linha $n$ exibe de forma elegante os coeficientes binomiais
+$\binom{n}{k}$ para $k$ variando de $0$ a $n$. Por exemplo, a linha 3 apresenta
+$\binom{3}{0} = 1$, $\binom{3}{1} = 3$, $\binom{3}{2} = 3$ e $\binom{3}{3} = 1$.
+A Figura \ref{fig:pascaltriangle} apresenta algumas linhas do Triângulo de Pascal.
+Observe como cada elemento pode ser facilmente calculado a partir dos elementos na linha
+diretamente acima dele. Este elegante triângulo está profundamente ligado aos coeficientes binomiais, 
+fazendo aparições notáveis nas expansões de expressões como $(a + b)^n$ (conhecido como Teorema Binomial)
+e no cálculo do número de combinações, tudo graças ao brilhante \textit{insight} de Blaise Pascal no século XVII!
+
+
+\begin{figure}[htbp]
+  \centering
+  \input{binomial/pascal.tex} 
+  \caption{Triângulo de Pascal.}\label{fig:pascaltriangle}
+\end{figure}
+
+
+
+%\section*{Computation Caution: Avoiding Factorial Overload}
+\section*{Atenção ao Cálculo: Evitando a Sobrecarga de Fatoriais}
+
+%While the formula $\binom{n}{k} = \frac{n!}{k!(n-k)!}$ is mathematically
+%precise, directly calculating large factorials can quickly overwhelm even
+%powerful calculators and computers. For example, $20!$ is an enormous number
+%(over $2.43 \times 10^{18}$), and trying to compute such massive intermediate
+%values often leads to errors or numerical overflows.
+Embora a fórmula $\binom{n}{k} = \frac{n!}{k!(n-k)!}$ seja matematicamente
+precisa, o cálculo direto de fatoriais grandes pode rapidamente sobrecarregar
+até mesmo as calculadoras e computadores mais potentes. Por exemplo, $20!$ é um
+número enorme (mais de $2,43 \times 10^{18}$), e tentar computar valores intermediários
+tão grandes muitas vezes leva a erros ou a \textit{overflows} numéricos.
+
+%Fortunately, there are smarter and more efficient ways to compute binomial
+%coefficients, especially for larger numbers:
+Felizmente, existem maneiras mais inteligentes e eficientes de calcular
+os coeficientes binomiais, especialmente para números maiores:
+
+
+\begin{enumerate}
+%\item Simplifying the Factorial Expression: Instead of calculating all
+%factorials separately, you can strategically cancel terms before performing
+%multiplications. For instance, to compute $\binom{20}{5}$, it's much more
+%efficient to write it as $\frac{20 \times 19 \times \cdots \times 16}{5 \times 4 \times \cdots \times 1}$. 
+%This method avoids calculating the astronomically
+%large $20!$, $15!$ and $5!$ separately, dealing with smaller products that are much
+%less likely to cause overflows.
+\item Simplificando a Expressão Fatorial: Em vez de calcular todos os
+fatoriais separadamente, você pode cancelar termos estrategicamente antes de
+realizar as multiplicações. Por exemplo, para calcular $\binom{20}{5}$, é
+muito mais eficiente escrevê-lo como $\frac{20 \times 19 \times \cdots \times 16}{5 \times 4 \times \cdots \times 1}$. 
+Este método evita o cálculo dos astronomicamente
+grandes $20!$, $15!$ e $5!$ de forma separada, lidando com produtos menores que
+são muito menos propensos a causar \textit{overflows}.
+
+%\item Using Pascal's Identity (Recursive Formula): Just like in Pascal's
+%Triangle, any binomial coefficient can be found by summing the two coefficients
+%directly above it: $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$. You can
+%use this recursive relationship to build up to the desired value from smaller,
+%already known binomial coefficients (starting with $\binom{n}{0} = 1$ and
+%$\binom{n}{n} = 1$).
+\item Usando a Identidade de Pascal (Fórmula Recursiva): Assim como no Triângulo
+de Pascal, qualquer coeficiente binomial pode ser encontrado somando os dois
+coeficientes diretamente acima dele: $\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k}$.
+Você pode usar essa relação recursiva para chegar ao valor desejado a partir de
+coeficientes binomiais menores, que já são conhecidos (começando com $\binom{n}{0} = 1$
+e $\binom{n}{n} = 1$).
+
+%\item Dynamic Programming (Building a Table): This computational technique is
+%particularly useful for building an entire row or even the whole Pascal's
+%Triangle. It applies Pascal's Identity by systematically filling out a table
+%(much like constructing the triangle row by row), storing previously calculated
+%values. This prevents redundant calculations and is a very efficient approach
+%for handling large numbers of coefficients.
+\item Programação Dinâmica (Construindo uma Tabela): Esta técnica computacional é
+particularmente útil para construir uma linha inteira ou até mesmo o Triângulo
+de Pascal completo. Ela aplica a Identidade de Pascal preenchendo
+sistematicamente uma tabela (muito parecido com a construção do triângulo linha
+por linha), armazenando valores previamente calculados. Isso evita cálculos
+redundantes e é uma abordagem muito eficiente para lidar com um grande número de
+coeficientes.
+\end{enumerate}
+
+%Understanding these computational nuances is essential when applying binomial
+%coefficients in programming or for solving real-world problems involving large
+%sets of numbers.
+Compreender essas nuances computacionais é essencial ao aplicar os coeficientes
+binomiais na programação ou na resolução de problemas do mundo real que envolvem
+grandes conjuntos de números.
+
+
+%\section*{Combinatorics in Action}
+\section*{A Combinatória em Ação}
+
+%Binomial coefficients are incredibly powerful tools that shine brightly in the
+%world of combinatorics, which is essentially the art of counting. They help us
+%figure out `how many ways' certain events can happen, especially when the order
+%of selection doesn't matter.
+Os coeficientes binomiais são ferramentas de grande utilidade e têm um papel 
+central na combinatória, que é essencialmente a arte da contagem. Eles nos ajudam
+a descobrir de quantas maneiras certos eventos podem acontecer,
+especialmente quando a ordem da seleção não importa.
+
+%Take the lottery, for example. When you pick 6 numbers from a pool of 49,
+%you're not concerned about the order in which you pick them -- as long as your
+%chosen numbers match the winning ones, you win! This is precisely where
+%binomial coefficients come in.  For a common lottery where you pick 6 numbers
+%from 49, the calculation is $\binom{49}{6} = 13,983,816$. A staggering number
+%of different possible combinations! This massive number vividly illustrates
+%just how incredibly challenging it is to win the jackpot. 
+Pegue a loteria, por exemplo. Quando você escolhe 6 números de um total de 49,
+a ordem em que você os escolhe não importa -- contanto que os números que você
+escolheu correspondam aos números sorteados, você ganha! É precisamente aqui
+que os coeficientes binomiais entram em jogo. Para uma loteria comum, onde
+você escolhe 6 números de 49, o cálculo é $\binom{49}{6} = 13.983.816$. Um
+número impressionante de diferentes combinações possíveis! Esse número enorme
+ilustra vividamente o quão difícil é ganhar o prêmio principal.
+
+
+
+
+%\section*{Paths in a Lattice Grid}
+\section*{Caminhos em uma Grade de Pontos}
+
+%In a lattice grid, imagine a simplified scenario where you can only move right
+%(R) or up (U) to travel between two points. Among all the possible routes, we
+%are interested in the shortest paths connecting these two points. Crucially,
+%all shortest paths in such a grid will have the same total length.
+Em uma grade de pontos, imagine um cenário simplificado onde você só pode se mover
+para a direita (D) ou para cima (C) para viajar entre dois pontos. Dentre todas
+as rotas possíveis, estamos interessados nos caminhos mais curtos que conectam
+esses dois pontos. Fundamentalmente, todos os caminhos mais curtos em uma grade
+assim terão o mesmo comprimento total.
+
+%Let's consider starting at point (0,0) and aiming for the destination (3,2). To
+%reach (3,2) from (0,0) by only moving right or up, you must take exactly 3
+%steps to the right and 2 steps up, for a total of 5 steps. The question then
+%becomes: in which order can you take these 3 'R' steps and 2 'U' steps?
+Vamos considerar começar no ponto (0,0) e ter como destino (3,2). Para chegar
+a (3,2) a partir de (0,0) movendo-se apenas para a direita ou para cima, você
+deve dar exatamente 3 passos para a direita e 2 passos para cima, totalizando 5
+passos. A questão então se torna: em qual ordem você pode dar esses 3 passos 'D' e
+2 passos 'C'?
+
+%The number of unique shortest paths is given by a binomial coefficient. For our
+%example, with 3 right moves and 2 up moves, the number of ways is
+%$\binom{3+2}{3} = \binom{5}{3} = 10$. This means there are 10 distinct ways to
+%make this shortest trip (for example, RURUR, URRUR, and UURRR are just a few of
+%them). Three of these possible paths are illustrated in Figure
+%\ref{fig:latticepath}.
+O número de caminhos mais curtos e únicos é dado por um coeficiente binomial.
+Para nosso exemplo, com 3 movimentos para a direita e 2 para cima, o número de
+maneiras é $\binom{3+2}{3} = \binom{5}{3} = 10$. Isso significa que existem 10
+maneiras distintas de fazer essa viagem mais curta (por exemplo, DCDCD, CDDCD e
+CCDDD são apenas algumas delas). Três desses caminhos possíveis estão
+ilustrados na Figura \ref{fig:latticepath}. 
+\begin{figure}[htbp]
+  \centering
+  \input{binomial/lattice.tex}
+  %\caption{Three possible lattice paths from the points (0,0) to (3,2).}\label{fig:latticepath}
+  \caption{Três caminhos possíveis a partir do ponto (0,0) e em direção ao ponto (3,2).}\label{fig:latticepath}
+\end{figure}
+
+
+
+
+
+%\section*{Sampling}
+\section*{Amostragem}
+
+\begin{wrapfigure}[13]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/sampling.png}
+\end{wrapfigure}
+
+%In statistics, \emph{sampling} is about choosing a smaller group from a larger
+%population to study, so we can make inferences about the whole group without
+%having to examine every single member. A very common type of sampling is
+%\emph{sampling without replacement}. This means that once an item (like a
+%person for a survey, or a card from a deck) is chosen for the sample, it's not
+%put back into the pool to be chosen again. The order in which you pick the
+%items also doesn't matter for the final sample.
+Em estatística, a \emph{amostragem} consiste em escolher um grupo menor a partir de uma
+população maior para estudo. Assim, podemos fazer inferências sobre o grupo
+inteiro sem ter que examinar cada um de seus membros. Um tipo muito comum de amostragem
+é a \emph{amostragem sem reposição}. Isso significa que, uma vez que um item (como uma
+pessoa para uma pesquisa ou um produto em uma linha de produção) é escolhido para a amostra,
+ele não é devolvido ao conjunto para ser escolhido novamente. A ordem em que os
+itens são escolhidos também não importa para a amostra final.
+
+
+%This is precisely where binomial coefficients, or $\binom{n}{k}$, become
+%incredibly important. They tell us the total number of unique ways to select a
+%sample of `k' items from a larger group of `n' items when the order of
+%selection isn't important and items aren't replaced.
+É precisamente aqui que os coeficientes binomiais, ou $\binom{n}{k}$, se tornam
+incrivelmente importantes. Eles nos dizem o número total de maneiras únicas de
+selecionar uma amostra de $k$ itens de um grupo maior de $n$ itens, quando
+a ordem da seleção não importa e os itens não são repostos.
+
+
+%If you have a class of 25 students and need to pick a committee of 3, the
+%number of different committees you could form is $\binom{25}{3}$. Once a
+%student is on the committee, they can't be picked again (no replacement), and
+%the order you picked them in doesn't change who is on the committee.
+%Similarly, if you're drawing 5 cards from a standard 52-card deck, the number
+%of different 5-card hands you can get is $\binom{52}{5}$.
+Se você tem uma turma de 25 alunos e precisa escolher uma comissão de 3, o
+número de comissões diferentes que você poderia formar é $\binom{25}{3}$.
+Uma vez que um aluno está na comissão, ele não pode ser escolhido novamente
+(sem reposição), e a ordem em que foram escolhidos não muda quem está na
+comissão. Da mesma forma, se você está tirando 5 cartas de um baralho padrão de
+52 cartas, o número de mãos de 5 cartas diferentes que você pode obter é
+$\binom{52}{5}$.
+
+%Understanding these combinations is key for survey design and experiments. When
+%statisticians design a survey, they need to know how many different samples of
+%a certain size could theoretically be drawn from a population. This helps them
+%determine the probability of selecting specific individuals, ensure the sample
+%is representative, and understand the potential variability of their results.
+%In experiments, if you're randomly assigning participants to different
+%treatment groups, binomial coefficients can help calculate the various ways
+%these groups can be formed, which is fundamental to the statistical analysis of
+%the experiment's outcomes. It ensures fairness and provides a solid
+%mathematical foundation for drawing conclusions.
+Compreender essas combinações é fundamental para o design de pesquisas e
+experimentos. Quando os estatísticos projetam uma pesquisa, eles precisam saber
+quantas amostras diferentes de um certo tamanho poderiam, em teoria, ser
+retiradas de uma população. Isso os ajuda a determinar a probabilidade de
+selecionar indivíduos específicos, garantir que a amostra seja representativa e
+entender a variabilidade potencial de seus resultados. Em experimentos, se você
+está alocando participantes aleatoriamente em diferentes grupos de tratamento,
+os coeficientes binomiais podem ajudar a calcular as várias maneiras pelas
+quais esses grupos podem ser formados, o que é fundamental para a análise
+estatística dos resultados do experimento. Isso garante a equidade e fornece uma
+base matemática sólida para tirar conclusões.
+
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Understanding binomial coefficients gives us a powerful tool to quantify
+%choices and probabilities in countless real-world scenarios. Whether you're
+%calculating the odds of winning a lottery, designing a fair experiment by
+%picking representative samples, or optimizing the pathways data can take in a
+%network, these coefficients provide the mathematical foundation. They unlock
+%the ability to systematically count combinations, moving beyond simple guessing
+%to precise analysis, a skill invaluable in fields from data science and
+%engineering to strategic decision-making in everyday life.
+
+Compreender os coeficientes binomiais nos dá uma ferramenta valiosa para quantificar
+escolhas e probabilidades em inúmeros cenários do mundo real. Quer você esteja
+calculando as chances de ganhar na loteria, projetando um experimento justo ao
+escolher amostras representativas ou otimizando os caminhos que os dados podem
+seguir em uma rede, esses coeficientes fornecem a base matemática. Eles
+permitem que contemos combinações de forma sistemática, indo além
+de suposições simples para uma análise precisa, uma habilidade inestimável em
+campos que vão da ciência de dados e engenharia à tomada de decisões
+estratégicas na vida cotidiana.

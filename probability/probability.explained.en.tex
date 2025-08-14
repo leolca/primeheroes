@@ -1,0 +1,187 @@
+\epigraph{``(...) chance is also a corrector of lies. A man who starts by lying discreetly or blatantly often ends up being exact and sincere.''.}{Machado de Assis, \textit{Memorial de Aires}}
+
+
+Ever wondered how your phone magically suggests the next word you're about to
+type, or how meteorologists forecast tomorrow's weather with surprising
+accuracy? What about the thrill of trying to predict the outcome of a game or
+understanding the ups and downs of the stock market? The answer to all these
+questions lies in a fascinating branch of mathematics called
+\emph{Probability}. It's the use of math for predicting the
+unpredictable! From guiding decisions in complex financial markets to unlocking
+the secrets of data compression and even helping computers understand human
+languages, probability is everywhere. 
+
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{probability/probability.en.pdf}
+
+
+\section*{The Prediction Game: Probability Basics}
+
+At its heart, probability is simply a way to measure the \emph{chance} of
+something happening. Think about rolling a standard six-sided die. There's only
+one way to roll a `3', and there are six possible outcomes in total. So, the
+probability of rolling a `3' is $1/6$. Probabilities are always numbers between
+0 and 1, where 0 means an event is \emph{impossible} (like rolling a `7' on a
+six-sided die) and 1 means an event is \emph{certain} to happen (like the sun
+rising tomorrow).
+
+
+
+Probability isn't just for games; it's a fundamental tool that powers countless
+decisions in the real world. From predicting the likelihood of rain to
+calculating the odds in a card game, understanding probability helps us make
+informed choices. One of the most powerful tools in a probabilist's toolkit is
+something called a \emph{Markov chain}. Imagine a system where the future
+only depends on its current state, not on how it got there. That's a Markov
+chain! It's like being on a journey where your next step only depends on where
+you are right now, or just the recent past, not on all the steps you took to get to your
+current spot. This seemingly simple idea has profound implications.
+
+
+
+\subsection*{Getting a Little Philosophical about Certainty}
+
+\begin{wrapfigure}[12]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/alanturing.png}
+\end{wrapfigure}
+
+You know, when we say a probability of 1 means an event is absolutely certain,
+it opens up a interesting philosophical debate! Eighteenth-century mathematician
+Pierre-Simon Laplace famously wrote about the probability of the sun rising
+tomorrow. Even he, a brilliant mind, wouldn't assign it a perfect 1, because,
+well, what if it doesn't? (Don't worry, it almost certainly will!)
+
+This idea, that even seemingly certain events should be treated with a pinch of
+uncertainty, became incredibly important in the real world. In fact, these
+probabilistic ideas were absolutely crucial to winning World War II! How? Think
+about codebreaking. At Bletchley Park, brilliant minds like Alan Turing used
+advanced probabilistic and statistical techniques (including concepts related
+to what we now call Bayesian inference) to break the seemingly unbreakable
+German Enigma codes. They understood that even if a specific letter sequence
+had never appeared before, it didn't mean its probability was zero. By
+assigning tiny, non-zero probabilities to all possibilities, and then updating
+those probabilities as new information came in, they could deduce the most
+likely settings for the Enigma machine. This work helped the Allies anticipate
+enemy movements, significantly shortening the war and saving millions of lives.
+
+This practical approach to uncertainty even leads to a clever technique called
+\emph{Laplace Smoothing} (or ``add-one smoothing''). Imagine you're building a
+text prediction model, and you've never seen the word ``flumph'' before. If your
+model assigns it a probability of 0, it would never predict ``flumph,'' even if
+it becomes common later! Laplace Smoothing helps by adding a tiny little bit to
+the count of every possible event, even those you haven't seen. It's like
+saying, ``Hey, maybe that unseen event could happen, so let's give it a tiny
+chance, just in case.''
+
+
+
+
+
+
+\section*{Real-World Odds: Amazing Applications}
+
+\begin{wrapfigure}[12]{r}{0.5\textwidth}
+\includegraphics[width=0.5\textwidth]{images/chineseroom.png}
+\end{wrapfigure}
+
+Let's explore some of the exciting ways probability and Markov chains are put
+to use every single day:
+
+\begin{itemize}
+\item Text Prediction and Autocomplete:
+Have you ever noticed how your smartphone or tablet seems to know what you're
+going to type next? This isn't magic; it's a brilliant application of
+\emph{Markov chains}! When you type, your device analyzes sequences of words
+you've used before and, based on the probability of one word following another,
+suggests the most likely next word. For example, after ``How are,'' the
+probability of ``you'' following is very high. This makes typing faster and more
+efficient, showcasing how probability helps streamline our digital lives.
+\end{itemize}
+
+\begin{itemize}
+\item Stock Market Predictions:
+The stock market can seem incredibly complex and unpredictable, but probability
+plays a crucial role in trying to understand its behavior. Financial analysts
+use \emph{Markov chains} and other probabilistic models to analyze historical
+stock price movements. While no one can predict the market with absolute
+certainty, these models help identify trends, estimate the likelihood of prices
+going up or down, and assess risk. This information is vital for investors to
+make informed decisions about buying, selling, or holding stocks.
+
+
+\item Language Translation:
+When you use an online translator to convert text from one language to another,
+probability is working behind the scenes. \emph{Language translation models}
+often use sophisticated probabilistic methods, including variations of Markov
+chains, to determine the most likely translation of a word or phrase in a given
+context. They analyze vast amounts of text in different languages to understand
+the statistical relationships between words and sentences, allowing them to
+make intelligent guesses about the best translation.
+
+
+\item Data Compression: Arithmetic Coding and Dasher:
+Imagine trying to send a huge file over the internet. You want it to be as
+small as possible to save time and bandwidth. This is where \emph{data
+compression} comes in, and probability is at its core. \emph{Arithmetic
+coding} is a powerful compression technique that assigns shorter codes to more
+probable streams symbols (like common sentences) and longer codes to less
+probable ones. This is a bit like Morse code, where common letters like `E'
+have shorter dot-dash sequences, but considering strem of symbols, rather then
+individual ones, and even more efficient!
+
+You encounter this kind of compression daily, even if you don't realize it!
+Probability-based compression techniques, including arithmetic coding (or
+closely related methods like \emph{Huffman coding} and \emph{Context-Adaptive
+Binary Arithmetic Coding}), are fundamental to make digital files smaller.
+They are used in: \emph{JPEG files} for images (though Huffman coding
+is more common due to historical patent issues); \emph{PDF files} for
+documents; Video compression standards like \emph{HEVC} (High Efficiency Video
+Coding, also known as H.265), which is what makes high-quality streaming of 4K
+and 8K video possible without constantly buffering. These standards rely
+heavily on probabilistic models to efficiently encode the vast amount of data
+in video.
+
+Another fantastic example of this is \emph{Dasher}, a text entry system created by David
+MacKay. Dasher uses probability to predict what you're likely to type next and
+then presents those options prominently, allowing you to ``zoom'' towards the
+desired characters. The more probable a character or word, the larger its
+``target'' becomes. This design makes it incredibly efficient for rapid text
+input, and it was particularly designed to be an effective communication tool
+for individuals who might have difficulty with traditional keyboards or speech,
+such as those with motor disabilities. It's a brilliant demonstration of how
+understanding the probabilities of language can revolutionize how we interact
+with computers and make technology more accessible for everyone.
+
+
+\item Weather Forecasting:
+Have you ever checked the weather forecast before heading out? Meteorologists
+use complex probabilistic models to predict everything from temperature and
+rainfall to wind speed and hurricane paths. They analyze vast amounts of
+historical weather data and current atmospheric conditions, using probability
+to estimate the likelihood of different weather events occurring. This allows
+them to provide us with valuable information that helps us plan our days.
+
+\item Sports Analytics:
+In the world of sports, probability is a game-changer. Coaches and analysts use
+it to evaluate player performance, predict game outcomes, and even develop
+strategies. For example, in baseball, probability helps calculate a player's
+batting average or the likelihood of a team winning a game based on various
+factors. In basketball, teams analyze the probability of a shot going in from
+different parts of the court. This data-driven approach helps teams make
+smarter decisions and gain a competitive edge.
+\end{itemize}
+
+\section*{Why This Matters}
+
+Probability isn't just a theoretical concept; it's a powerful tool that unlocks
+incredible possibilities in games, technology, and real-life decision-making.
+By understanding the basics of probability and how tools like Markov chains
+work, you're gaining insight into how many modern technologies function.
+
+

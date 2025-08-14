@@ -1,0 +1,237 @@
+\epigraph{``Dois podem guardar um segredo, se um for posto de lado.''}{William Shakespeare, \textit{Romeo and Juliet}}
+
+
+%Have you ever drawn a straight line between two points? What about a curve that smoothly passes through three or more points? Believe it or not, you were already using the basic idea behind \emph{polynomials}!
+Já alguma vez desenhou uma linha reta entre dois pontos? E uma curva que passa
+suavemente por três ou mais pontos? Acredite ou não, você já estava a usar a ideia
+básica por detrás dos \emph{polinômios}!
+
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.6\textwidth]{images/cpoly.jpg}
+  \caption{Visualizações impressionantes das raízes de polinômios complexos, criadas por Simone Conradi.}
+\end{figure}
+
+
+\newpage
+\includepdf[pages={1},
+            pagecommand={\thispagestyle{fancy}}, % Apply your custom 'fancy' style
+            fitpaper=true,
+            noautoscale
+           ]{polynomials/polynomials.pt.pdf}
+
+
+%\section*{Polynomials}
+\section*{Polinômios}
+
+%Think of a polynomial as a mathematical expression made up of variables and coefficients, combined using only addition, subtraction, multiplication, and non-negative integer exponents. The equation $x+1$ or $x^2 +2x +1$ are two examples of simple polynomials, a straight line and a parabola, respectively. The \emph{degree} of a polynomial is the highest power of the variable in the expression. The degrees for the previous examples are 1 and 2, respectively.
+Pense num polinômio como uma expressão matemática composta por variáveis e
+coeficientes, combinados usando apenas adição, subtração, multiplicação e
+expoentes inteiros não negativos. As equações $x+1$ ou $x^2 +2x +1$ são dois
+exemplos de polinômios simples, uma linha reta e uma parábola,
+respetivamente. O \emph{grau} de um polinômio é a maior potência da variável na
+expressão. Os graus para os exemplos anteriores são 1 e 2, respetivamente.
+
+\begin{itemize}
+%\item Two points uniquely define a straight line, which is a first-degree polynomial (like $y = mx + b$).
+\item Dois pontos definem unicamente uma linha reta, que é um polinômio de
+primeiro grau (como $y = mx + b$).
+%\item Three points uniquely define a parabola, which is a second-degree polynomial (like $y = ax^2 + bx + c$).
+\item Três pontos definem unicamente uma parábola, que é um polinômio de
+segundo grau (como $y = ax^2 + bx + c$).
+%\item In general, $n+1$ points uniquely define a polynomial of degree $n$.
+\item Em geral, $n+1$ pontos definem unicamente um polinômio de grau $n$.
+\end{itemize}
+
+%This idea of finding a polynomial that passes through a given set of points is called \emph{polynomial interpolation}. It's like finding the perfect curve that connects all the dots you've laid out. But why is this "dot-connecting" so important? Because it's the secret sauce behind some incredibly cool applications, from hiding sensitive information to fixing errors in digital streaming!
+Esta ideia de encontrar um polinômio que passa por um dado conjunto de pontos é
+chamada de \emph{interpolação polinomial}. É como encontrar a curva perfeita
+que conecta todos os pontos que você dispôs. Mas por que esta ``conexão de
+pontos'' é tão importante? Porque é o ingrediente secreto por detrás de algumas
+aplicações incrivelmente interessantes, desde esconder informações sensíveis a
+corrigir erros em streaming digital!
+
+
+%\section*{What is Polynomial Interpolation?}
+\section*{O que é Interpolação Polinomial?}
+
+%At its heart, \emph{polynomial interpolation} is the process of constructing a polynomial that goes through a specific set of data points. Imagine you have a few scattered points on a graph, and you want to find a single, smooth curve that touches every single one of them. That's exactly what polynomial interpolation does!
+Na sua essência, a \emph{interpolação polinomial} é o processo de construir um
+polinômio que passa por um conjunto específico de pontos de dados. Imagine que
+você tem alguns pontos espalhados num gráfico, e quer encontrar uma única curva
+suave que toque em cada um deles. É exatamente isso que a interpolação
+polinomial faz!
+
+%For example, if you have two points $(x_1, y_1)$ and $(x_2, y_2)$, you can always find a unique straight line (a first-degree polynomial) that connects them. If you add a third point $(x_3, y_3)$ (and it's not on the same line as the first two), you can find a unique parabola (a second-degree polynomial) that passes through all three. The more points you have, the higher the degree of the polynomial you'll need to perfectly connect them all.
+Por exemplo, se você tem dois pontos $(x_1, y_1)$ e $(x_2, y_2)$, pode-se
+sempre encontrar uma única linha reta (um polinômio de primeiro grau) que os
+conecta. Ao se adicionar um terceiro ponto $(x_3, y_3)$ (e ele não estiver na
+mesma linha que os dois primeiros), pode-se encontrar uma única parábola (um
+polinômio de segundo grau) que passa por todos os três. Quanto mais pontos
+tivermos, maior será o grau do polinômio necessário para os conectar perfeitamente.
+
+%Let's illustrate this with the points $(-2, -1)$, $(0, -1)$, and $(1, 2)$. 
+%If you have two points $(-2, -1)$ and $(1, 2)$, you can always find a unique straight line (a first-degree polynomial) that connects them.
+%The unique straight line passing through these two points is $y = x + 1$.
+%If you add a third point $(0, -1)$ (and it's not on the same line as the first two), you can find a unique parabola (a second-degree polynomial) that passes through all three.
+%The unique parabola passing through these three points is $y = x^2 + 2x - 1$.
+%The more points you have, the higher the degree of the polynomial you'll need to perfectly connect them all.
+Vamos ilustrar isso com os pontos $(-2, -1)$, $(0, -1)$, e $(1, 2)$.
+Se você tem dois pontos $(-2, -1)$ e $(1, 2)$, pode-se sempre encontrar uma
+única linha reta (um polinômio de primeiro grau) que os conecta.
+A única linha reta que passa por estes dois pontos é $y = x + 1$.
+Com a adição de um terceiro ponto $(0, -1)$ (e ele não estiver na mesma linha
+que os dois primeiros), pode-se encontrar uma única parábola (um polinômio de
+segundo grau) que passa por todos os três.
+A única parábola que passa por estes três pontos é $y = x^2 + 2x - 1$.
+Quanto mais pontos se tiver, maior será o grau do polinômio necessário para os
+conectar perfeitamente. 
+
+\begin{figure}[h!]
+    \centering
+    \input{polynomials/polyinterpfig.tex}
+    %\caption{A straight line (1st degree) defined by two points, and a parabola (2nd degree) defined by three non-collinear points.}
+    \caption{Uma linha reta (1º grau) definida por dois pontos, e uma parábola (2º grau) definida por três pontos não colineares.}
+    \label{fig:interpolation_examples}
+\end{figure}
+
+
+%The magic of this is that once you have the polynomial, you can use it to estimate values between your known points (interpolation) or even outside your known points (extrapolation, though that can be less reliable). But more importantly for our applications, if you have enough points, you can fully reconstruct the unique polynomial that generated them.
+A magia disto é que, uma vez que se tem o polinômio, pode-se usá-lo para
+estimar valores entre os pontos conhecidos (interpolação) ou até mesmo fora
+deles (extrapolação, embora isso possa ser menos confiável). Mas, mais
+importante para as nossas aplicações, se tivermos pontos suficientes, podemos
+reconstruir totalmente o polinômio único que os gerou.
+
+
+
+
+%\section*{Shamir's Secret Split: Polynomial Magic for Hiding Secrets}
+\section*{Partilha de Segredos de Shamir: magia polinomial para esconder segredos}
+
+%Ever wanted to hide a secret so well that no single person could betray you, but a small group could reveal it together? That's exactly what \emph{Shamir's Secret Sharing Scheme} (invented by Adi Shamir in 1979) achieves, using the power of polynomial interpolation!
+Já quis esconder um segredo tão bem que nenhuma pessoa sozinha pudesse traí-lo,
+mas um pequeno grupo puderia revelá-lo junto? É exatamente isso que o
+\emph{Esquema de Partilha de Segredos de Shamir} (inventado por Adi Shamir em 1979)
+consegue, usando a capacidade da interpolação polinomial!
+
+
+%Here's how it works:
+Funciona assim:
+\begin{enumerate}
+
+%\item The Secret is a Polynomial: Imagine you have a secret, let's call it $S$. To hide it, you choose a degree $t-1$ polynomial. For instance, if you want any 3 people out of a group to be able to reconstruct the secret (meaning $t=3$), you'd use a second-degree polynomial ($t-1 = 2$), something like $f(x) = S + a_1 x + a_2 x^2$. The crucial part is that the secret $S$ is the constant term of this polynomial ($f(0) = S$). The other coefficients ($a_1, a_2$, etc.) are chosen randomly.
+\item O Segredo é um Polinômio: Imagine que tem um segredo, vamos chamá-lo
+$S$. Para escondê-lo, escolha um polinômio de grau $t-1$. Por exemplo, se quiser
+que 3 pessoas de um grupo sejam capazes de reconstruir o segredo (o que significa
+$t=3$), usaria um polinômio de segundo grau ($t-1 = 2$), algo como $f(x) = S + a_1 x + a_2 x^2$. A parte crucial é que o segredo $S$ é o termo constante deste
+polinômio ($f(0) = S$). Os outros coeficientes ($a_1, a_2$, etc.) são escolhidos
+aleatoriamente.
+
+%\item Creating Shares (Points): Now, you generate several points on this polynomial. You pick different $x$ values (e.g., $x=1, x=2, x=3, \dots$) and calculate the corresponding $y$ values using your polynomial $f(x)$. Each pair $(x_i, y_i)$ is a "share" of the secret.
+\item Criar Partes (Pontos): Agora, gere vários pontos neste polinômio. Escolha
+diferentes valores de $x$ (por exemplo, $x=1, x=2, x=3, \dots$) e calcule os
+valores de $y$ correspondentes usando o seu polinômio $f(x)$. Cada par $(x_i, y_i)$ é uma ``parte'' do segredo.
+
+%\item Distributing Shares: You give each share $(x_i, y_i)$ to a different person.
+\item Distribuir as Partes: Dê cada parte $(x_i, y_i)$ a uma pessoa diferente.
+
+%\item Reconstructing the Secret: The amazing part is that if any $t$ people come together with their shares, they effectively have $t$ points. Since $t$ points uniquely define a polynomial of degree $t-1$ (the same degree as your secret polynomial), they can use polynomial interpolation to reconstruct the entire polynomial. Once they have the polynomial, they just need to calculate $f(0)$, and \textit{voilà}, they've got the secret $S$! If fewer than $t$ people try to pool their shares, they won't have enough information to uniquely determine the polynomial, and thus the secret remains safe.
+\item Reconstruir o Segredo: A parte incrível é que se quaisquer $t$ pessoas
+se juntarem com as suas partes, elas têm efetivamente $t$ pontos. Como $t$
+pontos definem unicamente um polinômio de grau $t-1$ (o mesmo grau do seu
+polinômio secreto), elas podem usar a interpolação polinomial para reconstruir
+todo o polinômio. Uma vez que tenham o polinômio, elas só precisam de calcular
+$f(0)$, e \textit{voilà}, têm o segredo $S$! Se menos de $t$ pessoas tentarem
+juntar as suas partes, elas não terão informação suficiente para determinar
+unicamente o polinômio, e assim o segredo permanece seguro.
+
+\end{enumerate}
+
+%This scheme is incredibly robust and is used in various security applications, such as securing cryptographic keys, managing access to sensitive systems, and even in some cryptocurrency wallets.
+Este esquema é incrivelmente robusto e é usado em várias aplicações de
+segurança, como proteger chaves criptográficas, gerir o acesso a sistemas
+sensíveis e até em algumas carteiras de criptomoedas.
+
+%\section*{Reed-Solomon Rescue: Error Correction for Flawless Data}
+\section*{Resgate de Reed-Solomon: correção de erros para dados impecáveis}
+
+%Have you ever wondered how a scratched CD can still play music, or how a QR code with a smudge can still be scanned? The answer often lies in \emph{Reed-Solomon codes}, a brilliant application of polynomial interpolation for error correction! Developed in 1960 by Irving S. Reed and Gustave Solomon, these codes are vital for reliable data storage and transmission.
+Já se perguntou como um CD arranhado ainda consegue tocar música, ou como um
+código QR com uma mancha ainda pode ser lido? A resposta reside muitas vezes
+nos \emph{códigos de Reed-Solomon}, uma aplicação brilhante da interpolação
+polinomial para a correção de erros! Desenvolvidos em 1960 por Irving S. Reed e
+Gustave Solomon, estes códigos são vitais para o armazenamento e transmissão de
+dados fiáveis.
+
+%Here's the basic idea:
+Aqui está a ideia básica:
+\begin{enumerate}
+%\item Data as Polynomial Coefficients: Instead of thinking of data as just a string of bits, Reed-Solomon codes treat your data as the coefficients of a polynomial. For example, if your data is a sequence of numbers like $(d_0, d_1, d_2)$, you could form a polynomial $P(x) = d_0 + d_1 x + d_2 x^2$.
+\item Dados como Coeficientes Polinomiais: Em vez de pensar nos dados apenas como uma cadeia de bits, os códigos de Reed-Solomon tratam os seus dados como os coeficientes de um polinômio. Por exemplo, se os seus dados são uma sequência de números como $(d_0, d_1, d_2)$, pode-se formar um polinômio $P(x) = d_0 + d_1 x + d_2 x^2$.
+
+%\item Adding Redundancy (More Points): To make the data resilient to errors, the system doesn't just send the coefficients. It calculates additional points on this polynomial. These extra points are called parity symbols or redundancy. If you have $k$ data symbols, you'll choose to send $n$ total symbols, where $n > k$. The difference $n-k$ determines how many errors the code can fix.
+\item Adicionar Redundância (Mais Pontos): Para tornar os dados resistentes a
+erros, o sistema não envia apenas os coeficientes. Ele calcula pontos
+adicionais neste polinômio. Estes pontos extra são chamados de símbolos de
+paridade ou redundância. Se você tiver $k$ símbolos de dados, irá escolher
+enviar $n$ símbolos no total, onde $n>k$. A diferença $n-k$ determina quantos
+erros o código pode corrigir.
+
+%\item Transmission/Storage: The $n$ points (data points and parity points) are then transmitted or stored.
+\item Transmissão/Armazenamento: Os $n$ pontos (pontos de dados e pontos de paridade) são então transmitidos ou armazenados.
+
+%\item Detecting and Correcting Errors (Interpolation to the Rescue!): When the data is received or read, some of the points might be corrupted due to noise, scratches, or other interference. The brilliant part is that as long as the number of corrupted points is below a certain threshold (which depends on the amount of redundancy added), the original polynomial can still be reconstructed!
+\item Detecção e Correção de Erros (Interpolação ao Resgate!): Quando os dados
+são recebidos ou lidos, alguns dos pontos podem estar corrompidos devido a
+ruído, arranhões ou outras interferências. A parte brilhante é que, enquanto o
+número de pontos corrompidos estiver abaixo de um certo limite (que depende da
+quantidade de redundância adicionada), o polinômio original ainda pode ser
+reconstruído!
+\end{enumerate}
+
+%How? Remember that $k$ points define a polynomial of degree $k-1$. Even if some points are wrong, there are sophisticated algorithms that use polynomial interpolation principles to find the most likely polynomial that passes through the majority of the received points, effectively ignoring the erroneous ones. Once the correct polynomial is identified, the original data coefficients can be extracted, and \textit{presto}, your data is restored, error-free!
+Como? Lembre-se de que $k$ pontos definem um polinômio de grau $k-1$. Mesmo que
+alguns pontos estejam errados, existem algoritmos sofisticados que usam
+princípios de interpolação polinomial para encontrar o polinômio mais provável
+que passa pela maioria dos pontos recebidos, ignorando efetivamente os errados.
+Uma vez que o polinômio correto é identificado, os coeficientes de dados
+originais podem ser extraídos, e \textit{voilà}, os seus dados são restaurados,
+sem erros!
+
+
+%Reed-Solomon codes are everywhere:
+Os códigos de Reed-Solomon estão em todo o lado:
+\begin{itemize}
+%\item CDs and DVDs: They're crucial for recovering music and video data from discs with scratches.
+\item CDs e DVDs: São cruciais para recuperar dados de música e vídeo de discos com arranhões.
+%\item QR Codes and Barcodes: They ensure that these codes can still be scanned even if they're partially damaged.
+\item Códigos QR: Garantem que estes códigos ainda podem ser lidos mesmo que estejam parcialmente danificados.
+%\item Digital Communication: Used in spacecraft communication, DSL, and satellite TV to combat signal interference.
+\item Comunicação Digital: Usados na comunicação de naves espaciais, DSL e TV via satélite para mitigar a interferência de sinal.
+%\item Data Storage: Employed in hard drives and solid-state drives (SSDs) to maintain data integrity.
+\item Armazenamento de Dados: Empregados em discos rígidos e unidades de estado sólido (SSDs) para manter a integridade dos dados.
+\end{itemize}
+
+
+
+%\section*{Why This Matters}
+\section*{Por que isso importa}
+
+%Polynomials might seem like abstract math concepts, but as you've seen, \emph{polynomial interpolation} is a fundamental tool that powers incredible real-world applications. From safeguarding top-secret information and ensuring financial security with Shamir's Secret Sharing to making our digital world reliable and robust through Reed-Solomon error correction, these mathematical ideas are constantly at work behind the scenes.
+Os polinômios podem parecer conceitos matemáticos abstratos, mas como você viu,
+a \emph{interpolação polinomial} é uma ferramenta fundamental que alimenta
+incríveis aplicações no mundo real. Desde a salvaguarda de informações
+ultrassecretas e a garantia da segurança financeira com a Partilha de Segredos
+de Shamir até a tornar o nosso mundo digital confiável e robusto através da
+correção de erros de Reed-Solomon, estas ideias matemáticas estão
+constantemente trabalhando nos bastidores.
+
+%Learning about these applications not only shows you the practical power of mathematics but also opens your eyes to how clever algorithms can solve complex problems. So, the next time you stream a video without glitches or scan a slightly crumpled QR code, remember the humble polynomial – it's more of a superhero than you might think!
+Aprender sobre estas aplicações não só mostra o poder prático da matemática,
+mas também abre os olhos para como algoritmos inteligentes podem resolver
+problemas complexos. Portanto, da próxima vez que assistir a um vídeo sem
+falhas ou ler um código QR ligeiramente amarrotado, lembre-se do humilde
+polinômio -- ele é mais um super-herói do que se pode pensar!
+

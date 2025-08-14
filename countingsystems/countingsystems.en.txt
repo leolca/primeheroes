@@ -1,0 +1,44 @@
+[Panel 1: Alice and Bob are sitting at their desks, with their notebooks and textbooks open. They look curious as they read about different counting systems.]
+
+Alice: "Bob, did you know that we don't have to use base 10 for counting? There are so many other bases out there!"
+
+Bob: "Really? I thought base 10 was just the natural choice because we have ten fingers."
+
+Alice: "That's true, but other cultures used different bases. For example, base 12 was common in ancient times. It's still used today to measure products in dozens or gross, and to divide hours in a day."
+
+[Panel 2: Bob is intrigued, and Alice continues to explain.]
+
+Alice: "The Babylonians used base 12, and some people think they might have used the phalanges of their fingers to count. But what's really interesting is that 12 is divisible by 2, 3, 4, and 6, making it super versatile for fractions and divisions."
+
+Bob: "Wow, that would be so handy for trade and commerce."
+
+[Panel 3: Bob continues ...]
+
+Bob: "But what about our months? Why are there 12 months in a year?"
+
+Alice: "No. That's because of the moon! There are about 12 lunar cycles, or full moons, in a year. Ancient cultures divided the year into 12 months based on these cycles."
+
+Bob: "That makes sense! So, they used the moon to measure time?"
+
+[Panel 4: The scene shifts to Alice drawing a clock on a piece of paper.]
+
+Alice: "Exactly! The ancient Egyptians divided the day and night into 12 segments each, corresponding to the 12 signs of the zodiac or hours marked by the movement of the stars. And there’s more—the ancient Sumerians and Babylonians used a base 60 system. That’s why we have 60 seconds in a minute and 360 degrees in a circle!"
+
+Bob: "Base 60? That sounds complex, but I can see how it’s useful. You can divide 60 by so many numbers."
+
+[Panel 5: Alice holds up a book about computers.]
+
+Alice: "Computers use the binary system, which is base 2. It's all 1s and 0s, and it's perfect for how computers process data. And then there's hexadecimal, which is base 16, often used in programming to represent bytes."
+
+Bob: "Binary and hexadecimal... That’s fascinating! But how do you convert numbers between these systems?"
+
+[Panel 6: Alice grabs a calculator and starts explaining the conversion process.]
+
+Alice: "It's actually not that hard once you get the hang of it. To convert a number from one base to another, you can break it down into powers of the base and then convert each part. For example, converting from base 10 to base 2 involves dividing by 2 repeatedly and keeping track of the remainders."
+
+Bob: "That sounds like a fun challenge! Let's try converting a few numbers together."
+
+[Panel 7: The scene zooms out as Alice and Bob excitedly start converting numbers from one base to another, their curiosity driving them to explore the world of different counting systems.]
+
+Narrator: "As Alice and Bob dive into the world of different counting systems, they discover the rich history and practical applications behind each one, and the logic that connects them all."
+ 
